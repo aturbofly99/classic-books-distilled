@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#0B1020"/><g font-family="Arial,'PingFang SC'">
+  <text x="90" y="85" fill="#F4F7FB" font-size="46" font-weight="700">T 型成长：广度提供连接，深度形成作品</text>
+  <rect x="170" y="190" width="1260" height="180" rx="32" fill="#152540" stroke="#62A8FF" stroke-width="4"/>
+  <text x="800" y="245" text-anchor="middle" fill="#62A8FF" font-size="32" font-weight="700">横向广度：多种解释世界的语言</text>
+  <g fill="#F4F7FB" font-size="26" text-anchor="middle"><text x="300" y="320">文学</text><text x="500" y="320">历史</text><text x="700" y="320">科学</text><text x="900" y="320">技术</text><text x="1100" y="320">艺术</text><text x="1300" y="320">社会</text></g>
+  <path d="M650 370H950V760Q800 835 650 760Z" fill="#173F3A" stroke="#5BD6A2" stroke-width="4"/>
+  <text x="800" y="450" text-anchor="middle" fill="#5BD6A2" font-size="32" font-weight="700">纵向深度</text>
+  <text x="800" y="520" text-anchor="middle" fill="#F4F7FB" font-size="27">持续兴趣</text><path d="M800 545v40" stroke="#A7B2C5" stroke-width="4"/>
+  <text x="800" y="625" text-anchor="middle" fill="#F4F7FB" font-size="27">困难练习</text><path d="M800 650v40" stroke="#A7B2C5" stroke-width="4"/>
+  <text x="800" y="735" text-anchor="middle" fill="#F4F7FB" font-size="27">真实作品</text>
+  <text x="130" y="835" fill="#FFB35C" font-size="28" font-weight="700">不是兴趣班数量</text><text x="1110" y="835" fill="#FF8EA1" font-size="28" font-weight="700">也不是过早锁定赛道</text>
+  </g></svg>

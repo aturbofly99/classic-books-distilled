@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0b1020"/>
+  <text x="400" y="50" text-anchor="middle" fill="#f8fafc" font-size="25" font-weight="700">回报率来自三种力量</text>
+  <circle cx="400" cy="220" r="78" fill="#172033" stroke="#f8fafc" stroke-width="3"/><text x="400" y="210" text-anchor="middle" fill="#f8fafc" font-size="20" font-weight="700">股东回报</text><text x="400" y="245" text-anchor="middle" fill="#94a3b8" font-size="14">收益 × 效率 × 杠杆</text>
+  <rect x="55" y="125" width="200" height="190" rx="18" fill="#172033" stroke="#60a5fa" stroke-width="3"/><text x="155" y="170" text-anchor="middle" fill="#60a5fa" font-size="21" font-weight="700">销售利润率</text><text x="155" y="215" text-anchor="middle" fill="#cbd5e1" font-size="15">定价 · 成本 · 费用</text><text x="155" y="255" text-anchor="middle" fill="#94a3b8" font-size="14">每元收入赚多少</text>
+  <rect x="545" y="95" width="200" height="150" rx="18" fill="#172033" stroke="#34d399" stroke-width="3"/><text x="645" y="140" text-anchor="middle" fill="#34d399" font-size="21" font-weight="700">资产周转率</text><text x="645" y="182" text-anchor="middle" fill="#cbd5e1" font-size="15">营运与产能效率</text><text x="645" y="215" text-anchor="middle" fill="#94a3b8" font-size="14">每元资产产多少收入</text>
+  <rect x="545" y="275" width="200" height="120" rx="18" fill="#172033" stroke="#f59e0b" stroke-width="3"/><text x="645" y="317" text-anchor="middle" fill="#f59e0b" font-size="21" font-weight="700">财务杠杆</text><text x="645" y="355" text-anchor="middle" fill="#cbd5e1" font-size="15">放大回报，也放大风险</text>
+  <path d="M255 220H320M478 195L545 170M470 265L545 320" stroke="#94a3b8" stroke-width="3" fill="none"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#0B1020"/><g font-family="Arial,'PingFang SC'">
+  <text x="90" y="80" fill="#F4F7FB" font-size="46" font-weight="700">父母介入矩阵：补足缺口，不夺走所有权</text>
+  <line x1="300" y1="740" x2="1420" y2="740" stroke="#A7B2C5" stroke-width="4"/><line x1="300" y1="740" x2="300" y2="170" stroke="#A7B2C5" stroke-width="4"/>
+  <rect x="320" y="190" width="520" height="250" fill="#17362F"/><rect x="860" y="190" width="520" height="250" fill="#33263A"/><rect x="320" y="460" width="520" height="250" fill="#232B38"/><rect x="860" y="460" width="520" height="250" fill="#2C2A20"/>
+  <g text-anchor="middle"><text x="580" y="270" fill="#5BD6A2" font-size="34" font-weight="700">脚手架</text><text x="580" y="325" fill="#F4F7FB" font-size="25">给资源、工具与示范</text><text x="580" y="370" fill="#F4F7FB" font-size="25">目标和关键决定仍属孩子</text>
+  <text x="1120" y="270" fill="#FF8EA1" font-size="34" font-weight="700">代办</text><text x="1120" y="325" fill="#F4F7FB" font-size="25">投入很多，也决定很多</text><text x="1120" y="370" fill="#F4F7FB" font-size="25">漂亮成品属于成人</text>
+  <text x="580" y="540" fill="#A7B2C5" font-size="34" font-weight="700">旁观</text><text x="580" y="595" fill="#F4F7FB" font-size="25">低风险、孩子已有能力时可用</text>
+  <text x="1120" y="540" fill="#FFB35C" font-size="34" font-weight="700">命令</text><text x="1120" y="595" fill="#F4F7FB" font-size="25">要求服从，却不给必要支持</text></g>
+  <text x="860" y="820" text-anchor="middle" fill="#A7B2C5" font-size="27">控制程度：低 ←————————→ 高</text><text x="155" y="470" text-anchor="middle" fill="#A7B2C5" font-size="27" transform="rotate(-90 155 470)">支持程度：低 ←————→ 高</text>
+  </g></svg>

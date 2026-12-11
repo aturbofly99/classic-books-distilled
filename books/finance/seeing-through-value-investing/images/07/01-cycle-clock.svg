@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <text x="100" y="105" font-size="48" font-weight="700" fill="#152238" font-family="Arial,'PingFang SC',sans-serif">周期企业的利润钟摆</text>
+  <text x="100" y="155" font-size="24" fill="#5C6675" font-family="Arial,'PingFang SC',sans-serif">好利润会制造供给，坏利润会迫使供给退出</text>
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#3B6E8F"/></marker></defs>
+  <circle cx="800" cy="500" r="275" fill="none" stroke="#C8CFD5" stroke-width="18"/>
+  <g fill="none" stroke="#3B6E8F" stroke-width="6" marker-end="url(#a)"><path d="M800 225 A275 275 0 0 1 1045 375"/><path d="M1075 500 A275 275 0 0 1 930 735"/><path d="M800 775 A275 275 0 0 1 555 625"/><path d="M525 500 A275 275 0 0 1 670 265"/></g>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <circle cx="800" cy="235" r="105" fill="#DCEBE5"/><text x="800" y="225" font-size="30" font-weight="700" fill="#152238">价格回升</text><text x="800" y="268" font-size="20" fill="#5C6675">库存下降</text>
+    <circle cx="1065" cy="500" r="105" fill="#F0E6D2"/><text x="1065" y="490" font-size="30" font-weight="700" fill="#152238">利润高点</text><text x="1065" y="533" font-size="20" fill="#5C6675">扩产加速</text>
+    <circle cx="800" cy="765" r="105" fill="#EBC3C0"/><text x="800" y="755" font-size="30" font-weight="700" fill="#152238">供给过剩</text><text x="800" y="798" font-size="20" fill="#5C6675">价格下跌</text>
+    <circle cx="535" cy="500" r="105" fill="#DDE9EE"/><text x="535" y="490" font-size="30" font-weight="700" fill="#152238">产能退出</text><text x="535" y="533" font-size="20" fill="#5C6675">资本开支收缩</text>
+    <circle cx="800" cy="500" r="125" fill="#152238"/><text x="800" y="485" font-size="37" font-weight="700" fill="#F7F4EC">低 PE</text><text x="800" y="535" font-size="23" fill="#F0C36A">可能正处利润高点</text>
+  </g>
+</svg>

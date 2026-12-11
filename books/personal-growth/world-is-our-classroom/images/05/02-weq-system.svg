@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#0B1020"/><g font-family="Arial,'PingFang SC'">
+  <text x="90" y="85" fill="#F4F7FB" font-size="46" font-weight="700">众商：从“谁对谁错”看见合作系统</text>
+  <circle cx="800" cy="450" r="160" fill="#17362F" stroke="#5BD6A2" stroke-width="5"/><text x="800" y="430" text-anchor="middle" fill="#5BD6A2" font-size="48" font-weight="700">WeQ</text><text x="800" y="485" text-anchor="middle" fill="#F4F7FB" font-size="25">系统能否继续工作？</text>
+  <g fill="#152540" stroke="#62A8FF" stroke-width="3"><rect x="130" y="190" width="360" height="150" rx="28"/><rect x="1110" y="190" width="360" height="150" rx="28"/><rect x="130" y="590" width="360" height="150" rx="28"/><rect x="1110" y="590" width="360" height="150" rx="28"/></g>
+  <g text-anchor="middle"><text x="310" y="250" fill="#FFB35C" font-size="30" font-weight="700">各方目标</text><text x="310" y="300" fill="#F4F7FB" font-size="23">谁真正需要什么？</text><text x="1290" y="250" fill="#FFB35C" font-size="30" font-weight="700">信息流</text><text x="1290" y="300" fill="#F4F7FB" font-size="23">误解在哪里产生？</text><text x="310" y="650" fill="#FF8EA1" font-size="30" font-weight="700">规则与权力</text><text x="310" y="700" fill="#F4F7FB" font-size="23">谁能决定、谁在承担？</text><text x="1290" y="650" fill="#5BD6A2" font-size="30" font-weight="700">责任与修复</text><text x="1290" y="700" fill="#F4F7FB" font-size="23">后果怎样被弥补？</text></g>
+  <g stroke="#A7B2C5" stroke-width="4"><path d="M490 310L680 400"/><path d="M1110 310L920 400"/><path d="M490 650L680 505"/><path d="M1110 650L920 505"/></g>
+  <text x="800" y="825" text-anchor="middle" fill="#A7B2C5" font-size="25">系统视角不取消个人责任，而是让责任变得可执行、可修复</text>
+  </g></svg>

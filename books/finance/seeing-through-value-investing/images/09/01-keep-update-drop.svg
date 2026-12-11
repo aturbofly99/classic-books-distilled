@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <text x="100" y="105" font-size="48" font-weight="700" fill="#152238" font-family="Arial,'PingFang SC',sans-serif">旧案例要分三层更新</text>
+  <text x="100" y="155" font-size="24" fill="#5C6675" font-family="Arial,'PingFang SC',sans-serif">方法比结论活得更久，证据必须随时间刷新</text>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <rect x="100" y="235" width="430" height="500" rx="30" fill="#DCEBE5" stroke="#2C7A6B" stroke-width="4"/><text x="315" y="315" text-anchor="middle" font-size="36" font-weight="700" fill="#2C7A6B">保留</text><text x="145" y="385" font-size="25" fill="#152238">• 所有权与现金流</text><text x="145" y="440" font-size="25" fill="#152238">• 三表交叉验证</text><text x="145" y="495" font-size="25" fill="#152238">• 行业因果链</text><text x="145" y="550" font-size="25" fill="#152238">• 价格与安全边际</text><text x="145" y="605" font-size="25" fill="#152238">• 证伪与复盘</text>
+    <rect x="585" y="235" width="430" height="500" rx="30" fill="#F0E6D2" stroke="#B58A45" stroke-width="4"/><text x="800" y="315" text-anchor="middle" font-size="36" font-weight="700" fill="#9B6E26">更新</text><text x="630" y="385" font-size="25" fill="#152238">• 市场份额与竞争</text><text x="630" y="440" font-size="25" fill="#152238">• 政策与监管</text><text x="630" y="495" font-size="25" fill="#152238">• 财务与估值</text><text x="630" y="550" font-size="25" fill="#152238">• 技术路线</text><text x="630" y="605" font-size="25" fill="#152238">• 管理层与治理</text>
+    <rect x="1070" y="235" width="430" height="500" rx="30" fill="#EBC3C0" stroke="#B84B4B" stroke-width="4"/><text x="1285" y="315" text-anchor="middle" font-size="36" font-weight="700" fill="#B84B4B">舍弃</text><text x="1115" y="385" font-size="25" fill="#152238">• 固定阈值即真理</text><text x="1115" y="440" font-size="25" fill="#152238">• 精确预测底部</text><text x="1115" y="495" font-size="25" fill="#152238">• 个股必然回归</text><text x="1115" y="550" font-size="25" fill="#152238">• 龙头永远不变</text><text x="1115" y="605" font-size="25" fill="#152238">• 后视镜评判研究</text>
+  </g>
+  <rect x="420" y="785" width="760" height="65" rx="20" fill="#152238"/><text x="800" y="827" text-anchor="middle" font-size="27" fill="#F7F4EC" font-family="Arial,'PingFang SC',sans-serif">稳定的是问题，变化的是答案</text>
+</svg>

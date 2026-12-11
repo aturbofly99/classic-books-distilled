@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <text x="90" y="105" font-size="54" font-weight="700" fill="#17324d">需求弹性取决于“能不能调整”</text>
+    <text x="92" y="155" font-size="25" fill="#5e6b78">价格变化相同，数量反应可以完全不同</text>
+    <g text-anchor="middle">
+      <rect x="90" y="250" width="440" height="390" rx="32" fill="#f4e3d4"/>
+      <text x="310" y="325" font-size="36" font-weight="700" fill="#17324d">替代可能</text><text x="310" y="382" font-size="25" fill="#5e6b78">替代品越多</text><text x="310" y="425" font-size="25" fill="#5e6b78">转换成本越低</text><path d="M180 515H420" stroke="#d97736" stroke-width="14"/><circle cx="410" cy="515" r="28" fill="#d97736"/><text x="310" y="585" font-size="27" font-weight="700" fill="#d97736">数量反应更大</text>
+      <rect x="580" y="250" width="440" height="390" rx="32" fill="#dce8f3"/>
+      <text x="800" y="325" font-size="36" font-weight="700" fill="#17324d">预算占比</text><text x="800" y="382" font-size="25" fill="#5e6b78">支出越重要</text><text x="800" y="425" font-size="25" fill="#5e6b78">越值得搜寻和调整</text><path d="M670 515H910" stroke="#2f6b8a" stroke-width="14"/><circle cx="900" cy="515" r="28" fill="#2f6b8a"/><text x="800" y="585" font-size="27" font-weight="700" fill="#2f6b8a">数量反应更大</text>
+      <rect x="1070" y="250" width="440" height="390" rx="32" fill="#e7eadf"/>
+      <text x="1290" y="325" font-size="36" font-weight="700" fill="#17324d">调整时间</text><text x="1290" y="382" font-size="25" fill="#5e6b78">时间越长</text><text x="1290" y="425" font-size="25" fill="#5e6b78">技术和习惯越能改变</text><path d="M1160 515H1400" stroke="#2d7d6e" stroke-width="14"/><circle cx="1390" cy="515" r="28" fill="#2d7d6e"/><text x="1290" y="585" font-size="27" font-weight="700" fill="#2d7d6e">长期反应更大</text>
+    </g>
+    <rect x="260" y="700" width="1080" height="100" rx="28" fill="#17324d"/>
+    <text x="800" y="763" text-anchor="middle" font-size="30" font-weight="700" fill="white">弹性不是商品的固定标签，而是商品 × 人群 × 时间 × 情境</text>
+  </g>
+</svg>

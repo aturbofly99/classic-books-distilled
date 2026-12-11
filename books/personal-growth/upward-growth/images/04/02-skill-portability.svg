@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="110" y="95" font-family="Arial,'PingFang SC',sans-serif" font-size="46" font-weight="700" fill="#243447">能力选择：需求高不等于迁移性高</text>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <line x1="260" y1="730" x2="1420" y2="730" stroke="#243447" stroke-width="5"/><line x1="260" y1="730" x2="260" y2="190" stroke="#243447" stroke-width="5"/>
+    <line x1="840" y1="190" x2="840" y2="730" stroke="#C8C2B7" stroke-width="3" stroke-dasharray="10 10"/><line x1="260" y1="460" x2="1420" y2="460" stroke="#C8C2B7" stroke-width="3" stroke-dasharray="10 10"/>
+    <rect x="285" y="215" width="530" height="220" rx="24" fill="#E7B56D"/><text x="550" y="290" text-anchor="middle" font-size="32" font-weight="700" fill="#5F3B12">高需求 · 低迁移</text><text x="550" y="350" text-anchor="middle" font-size="24" fill="#5F3B12">建立外部证明，预防平台绑定</text>
+    <rect x="865" y="215" width="530" height="220" rx="24" fill="#567C73"/><text x="1130" y="290" text-anchor="middle" font-size="32" font-weight="700" fill="#FFFFFF">高需求 · 高迁移</text><text x="1130" y="350" text-anchor="middle" font-size="24" fill="#E9F1EE">深技能 + 通用能力的组合</text>
+    <rect x="285" y="485" width="530" height="220" rx="24" fill="#E8ECF1"/><text x="550" y="560" text-anchor="middle" font-size="32" font-weight="700" fill="#52606D">低需求 · 低迁移</text><text x="550" y="620" text-anchor="middle" font-size="24" fill="#52606D">尽快缩小投入或寻找出口</text>
+    <rect x="865" y="485" width="530" height="220" rx="24" fill="#DCEAE5"/><text x="1130" y="560" text-anchor="middle" font-size="32" font-weight="700" fill="#28594D">低需求 · 高迁移</text><text x="1130" y="620" text-anchor="middle" font-size="24" fill="#28594D">寻找具体场景，不停留在标签</text>
+    <text x="840" y="825" text-anchor="middle" font-size="27" fill="#243447">迁移性 →</text><text x="105" y="460" text-anchor="middle" transform="rotate(-90 105 460)" font-size="27" fill="#243447">市场需求 →</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#0B1020"/><g font-family="Arial,'PingFang SC'">
+  <text x="90" y="85" fill="#F4F7FB" font-size="46" font-weight="700">自律 3D：管理时间、风险与方向</text>
+  <g><circle cx="400" cy="420" r="235" fill="#2C2A20" stroke="#FFB35C" stroke-width="5"/><circle cx="800" cy="420" r="235" fill="#33263A" stroke="#FF8EA1" stroke-width="5"/><circle cx="1200" cy="420" r="235" fill="#17362F" stroke="#5BD6A2" stroke-width="5"/></g>
+  <g text-anchor="middle"><text x="400" y="340" fill="#FFB35C" font-size="44" font-weight="700">Delayed</text><text x="400" y="405" fill="#F4F7FB" font-size="30" font-weight="700">延迟回报</text><text x="400" y="465" fill="#A7B2C5" font-size="24">把长期目标拆成可见阶段</text><text x="400" y="520" fill="#F4F7FB" font-size="25">慢，不等于没有反馈</text>
+  <text x="800" y="340" fill="#FF8EA1" font-size="44" font-weight="700">Dangerous</text><text x="800" y="405" fill="#F4F7FB" font-size="30" font-weight="700">适度风险</text><text x="800" y="465" fill="#A7B2C5" font-size="24">小剂量 · 可逆 · 可求助</text><text x="800" y="520" fill="#F4F7FB" font-size="25">安全来自识别与应对</text>
+  <text x="1200" y="340" fill="#5BD6A2" font-size="44" font-weight="700">Direction</text><text x="1200" y="405" fill="#F4F7FB" font-size="30" font-weight="700">方向感</text><text x="1200" y="465" fill="#A7B2C5" font-size="24">明确目标、边界与检查点</text><text x="1200" y="520" fill="#F4F7FB" font-size="25">路线由孩子逐渐决定</text></g>
+  <rect x="270" y="735" width="1060" height="80" rx="22" fill="#152540"/><text x="800" y="786" text-anchor="middle" fill="#F4F7FB" font-size="29" font-weight="700">自律的终点是自我调节，不是永久服从外部监督</text>
+  </g></svg>

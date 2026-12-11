@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="110" y="100" font-family="Arial,'PingFang SC',sans-serif" font-size="48" font-weight="700" fill="#243447">可持续计划有三档，并自带重启协议</text>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <rect x="150" y="560" width="360" height="170" rx="28" fill="#DCEAE5"/><text x="330" y="625" text-anchor="middle" font-size="36" font-weight="700" fill="#28594D">保底档</text><text x="330" y="680" text-anchor="middle" font-size="25" fill="#52606D">差状态也能完成</text>
+    <rect x="620" y="385" width="360" height="345" rx="28" fill="#A9C9BF"/><text x="800" y="465" text-anchor="middle" font-size="36" font-weight="700" fill="#243447">标准档</text><text x="800" y="520" text-anchor="middle" font-size="25" fill="#52606D">普通一天的正常量</text>
+    <rect x="1090" y="220" width="360" height="510" rx="28" fill="#567C73"/><text x="1270" y="310" text-anchor="middle" font-size="36" font-weight="700" fill="#FFFFFF">扩展档</text><text x="1270" y="365" text-anchor="middle" font-size="25" fill="#E9F1EE">状态好时自由加量</text>
+    <path d="M130 775H1470" stroke="#243447" stroke-width="5"/>
+    <rect x="480" y="125" width="640" height="110" rx="28" fill="#243447"/>
+    <text x="800" y="175" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF">中断后：不补债、不惩罚</text><text x="800" y="210" text-anchor="middle" font-size="23" fill="#D9E2EC">下一次回到保底档，再重新爬坡</text>
+    <path d="M620 195 C420 220 320 360 330 545" fill="none" stroke="#B65C54" stroke-width="5" stroke-dasharray="12 10"/>
+  </g>
+</svg>

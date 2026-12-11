@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <text x="100" y="105" font-size="48" font-weight="700" fill="#152238" font-family="Arial,'PingFang SC',sans-serif">从宏观叙事走到公司现金流</text>
+  <text x="100" y="155" font-size="24" fill="#5C6675" font-family="Arial,'PingFang SC',sans-serif">每一层都要回答：这个变量怎样传导？</text>
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#3B6E8F"/></marker></defs>
+  <g stroke="#3B6E8F" stroke-width="5" fill="none" marker-end="url(#a)"><path d="M310 365 H500"/><path d="M710 365 H880"/><path d="M1090 365 H1260"/></g>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <rect x="100" y="265" width="210" height="200" rx="24" fill="#DDE9EE"/><text x="205" y="335" font-size="31" font-weight="700" fill="#152238">外部变量</text><text x="205" y="385" font-size="21" fill="#5C6675">人口 · 政策</text><text x="205" y="420" font-size="21" fill="#5C6675">利率 · 技术</text>
+    <rect x="500" y="265" width="210" height="200" rx="24" fill="#DCEBE5"/><text x="605" y="335" font-size="31" font-weight="700" fill="#152238">行业结构</text><text x="605" y="385" font-size="21" fill="#5C6675">供需 · 价格</text><text x="605" y="420" font-size="21" fill="#5C6675">竞争 · 产能</text>
+    <rect x="880" y="265" width="210" height="200" rx="24" fill="#F0E6D2"/><text x="985" y="335" font-size="31" font-weight="700" fill="#152238">企业位置</text><text x="985" y="385" font-size="21" fill="#5C6675">份额 · 成本</text><text x="985" y="420" font-size="21" fill="#5C6675">品牌 · 组织</text>
+    <rect x="1260" y="265" width="230" height="200" rx="24" fill="#152238"/><text x="1375" y="335" font-size="31" font-weight="700" fill="#F7F4EC">股东现金流</text><text x="1375" y="385" font-size="21" fill="#BFD3DF">利润 · 再投资</text><text x="1375" y="420" font-size="21" fill="#BFD3DF">分红 · 融资</text>
+  </g>
+  <path d="M205 575 H1375" stroke="#B84B4B" stroke-width="4" stroke-dasharray="14 12"/>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle" fill="#B84B4B"><text x="205" y="635" font-size="22">变量变了？</text><text x="605" y="635" font-size="22">利润池变了？</text><text x="985" y="635" font-size="22">优势变了？</text><text x="1375" y="635" font-size="22">估值假设变了？</text></g>
+  <text x="800" y="765" text-anchor="middle" font-size="29" font-weight="700" fill="#152238" font-family="Arial,'PingFang SC',sans-serif">证伪条件必须沿着同一条链向前追溯</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#62A8FF"/></marker></defs><rect width="1600" height="900" fill="#0B1020"/><g font-family="Arial,'PingFang SC'">
+  <text x="90" y="85" fill="#F4F7FB" font-size="46" font-weight="700">协作不是平均分工，而是让共同任务持续运转</text>
+  <g fill="#152540" stroke="#62A8FF" stroke-width="3"><rect x="110" y="300" width="250" height="160" rx="28"/><rect x="390" y="300" width="250" height="160" rx="28"/><rect x="670" y="300" width="250" height="160" rx="28"/><rect x="950" y="300" width="250" height="160" rx="28"/><rect x="1230" y="300" width="250" height="160" rx="28"/></g>
+  <g text-anchor="middle"><text x="235" y="365" fill="#FFB35C" font-size="29" font-weight="700">共同目标</text><text x="235" y="415" fill="#F4F7FB" font-size="22">成功标准一致</text><text x="515" y="365" fill="#FFB35C" font-size="29" font-weight="700">透明分工</text><text x="515" y="415" fill="#F4F7FB" font-size="22">责任与资源可见</text><text x="795" y="365" fill="#5BD6A2" font-size="29" font-weight="700">同步行动</text><text x="795" y="415" fill="#F4F7FB" font-size="22">信息不断流动</text><text x="1075" y="365" fill="#5BD6A2" font-size="29" font-weight="700">处理冲突</text><text x="1075" y="415" fill="#F4F7FB" font-size="22">回到事实与规则</text><text x="1355" y="365" fill="#FF8EA1" font-size="29" font-weight="700">共同复盘</text><text x="1355" y="415" fill="#F4F7FB" font-size="22">成果与成员都增长</text></g>
+  <g stroke="#62A8FF" stroke-width="5" marker-end="url(#a)"><path d="M360 380h20"/><path d="M640 380h20"/><path d="M920 380h20"/><path d="M1200 380h20"/></g>
+  <path d="M1355 500C1355 710 235 710 235 500" fill="none" stroke="#5BD6A2" stroke-width="5" stroke-dasharray="13 9" marker-end="url(#a)"/>
+  <text x="800" y="690" text-anchor="middle" fill="#5BD6A2" font-size="29" font-weight="700">领导力的检验：没有领导者盯着，系统还能否继续？</text>
+  <text x="800" y="790" text-anchor="middle" fill="#A7B2C5" font-size="25">既看任务结果，也看参与是否公平、成员是否获得新能力</text>
+  </g></svg>

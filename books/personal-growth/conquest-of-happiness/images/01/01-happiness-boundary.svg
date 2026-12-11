@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#0f172a"/><text x="100" y="105" fill="#f8fafc" font-size="46" font-weight="700" font-family="PingFang SC,sans-serif">罗素讨论的，不是所有不幸</text>
+  <rect x="100" y="175" width="650" height="560" rx="28" fill="#3f1d2e" stroke="#fb7185" stroke-width="4"/><text x="150" y="245" fill="#fecdd3" font-size="34" font-weight="700" font-family="PingFang SC,sans-serif">书外：重大外部苦难</text>
+  <text x="155" y="325" fill="#fff1f2" font-size="29" font-family="PingFang SC,sans-serif"><tspan x="155" dy="0">贫困、战争与经济剥削</tspan><tspan x="155" dy="70">严重疾病与重大创伤</tspan><tspan x="155" dy="70">安全、住房和医疗缺失</tspan><tspan x="155" dy="70">需要资源、制度与专业支持</tspan></text>
+  <rect x="850" y="175" width="650" height="560" rx="28" fill="#113b3a" stroke="#2dd4bf" stroke-width="4"/><text x="900" y="245" fill="#99f6e4" font-size="34" font-weight="700" font-family="PingFang SC,sans-serif">书内：可避免的日常不幸</text>
+  <text x="905" y="325" fill="#f0fdfa" font-size="29" font-family="PingFang SC,sans-serif"><tspan x="905" dy="0">竞争、妒忌与舆论恐惧</tspan><tspan x="905" dy="70">无聊、刺激依赖与焦虑</tspan><tspan x="905" dy="70">负罪感和过度自我关注</tspan><tspan x="905" dy="70">仍有个人调整的行动空间</tspan></text>
+  <text x="800" y="825" text-anchor="middle" fill="#94a3b8" font-size="27" font-family="PingFang SC,sans-serif">心理练习不能替代对真实伤害的处理</text>
+</svg>

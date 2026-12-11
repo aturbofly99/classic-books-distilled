@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#0B1020"/><g font-family="Arial,'PingFang SC'">
+  <text x="90" y="80" fill="#F4F7FB" font-size="46" font-weight="700">挑战能否促进成长，取决于期待与支持的组合</text>
+  <line x1="300" y1="740" x2="1420" y2="740" stroke="#A7B2C5" stroke-width="4"/><line x1="300" y1="740" x2="300" y2="170" stroke="#A7B2C5" stroke-width="4"/>
+  <rect x="320" y="190" width="520" height="250" fill="#17362F"/><rect x="860" y="190" width="520" height="250" fill="#33263A"/><rect x="320" y="460" width="520" height="250" fill="#232B38"/><rect x="860" y="460" width="520" height="250" fill="#2C2A20"/>
+  <g text-anchor="middle"><text x="580" y="270" fill="#5BD6A2" font-size="34" font-weight="700">明智支持</text><text x="580" y="325" fill="#F4F7FB" font-size="25">温暖、解释、脚手架</text><text x="580" y="370" fill="#F4F7FB" font-size="25">挑战随能力增加</text><text x="1120" y="270" fill="#FF8EA1" font-size="34" font-weight="700">苛刻</text><text x="1120" y="325" fill="#F4F7FB" font-size="25">只要求结果</text><text x="1120" y="370" fill="#F4F7FB" font-size="25">失败被解释为态度问题</text><text x="580" y="540" fill="#A7B2C5" font-size="34" font-weight="700">忽视</text><text x="580" y="595" fill="#F4F7FB" font-size="25">既无方向，也无帮助</text><text x="1120" y="540" fill="#FFB35C" font-size="34" font-weight="700">包办</text><text x="1120" y="595" fill="#F4F7FB" font-size="25">成人不断救场</text><text x="1120" y="640" fill="#F4F7FB" font-size="25">孩子没有承担后果</text></g>
+  <text x="860" y="820" text-anchor="middle" fill="#A7B2C5" font-size="27">支持程度：低 ←————————→ 高</text><text x="155" y="470" text-anchor="middle" fill="#A7B2C5" font-size="27" transform="rotate(-90 155 470)">期待程度：低 ←————→ 高</text>
+  </g></svg>

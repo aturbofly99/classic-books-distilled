@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">欧元区的共同货币与分散财政</title>
+  <desc id="desc">经济实力不同的成员共用货币和利率，各自保留财政与选票；弱成员受冲击后难以单独贬值，援助和紧缩都需要政治协商。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2 2 L10 6 L2 10" fill="none" stroke="#475569" stroke-width="2"/></marker>
+    <style>.bg{fill:#f7f8fb}.title{font:700 52px -apple-system,BlinkMacSystemFont,'Noto Sans CJK SC',sans-serif;fill:#172033}.sub{font:28px -apple-system,BlinkMacSystemFont,'Noto Sans CJK SC',sans-serif;fill:#475569}.box{fill:#fff;stroke:#cbd5e1;stroke-width:3;rx:22}.common{fill:#e7efff;stroke:#5680d4}.national{fill:#f2ecff;stroke:#8a69bc}.pressure{fill:#fff0e9;stroke:#dd7a50}.txt{font:700 34px -apple-system,BlinkMacSystemFont,'Noto Sans CJK SC',sans-serif;fill:#172033}.small{font:26px -apple-system,BlinkMacSystemFont,'Noto Sans CJK SC',sans-serif;fill:#475569}.line{fill:none;stroke:#475569;stroke-width:4;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect class="bg" width="1600" height="900"/>
+  <text class="title" x="90" y="110">同一货币，不等于同一财政国家</text>
+  <text class="sub" x="92" y="164">李光耀讨论欧元危机时的制度约束</text>
+  <rect class="box common" x="95" y="270" width="380" height="185"/>
+  <text class="txt" x="145" y="340">共同货币与利率</text><text class="small" x="145" y="398">各国不能单独贬值</text>
+  <rect class="box national" x="95" y="540" width="380" height="185"/>
+  <text class="txt" x="145" y="610">各国财政与选票</text><text class="small" x="145" y="668">税收、预算仍由本国决定</text>
+  <rect class="box pressure" x="610" y="385" width="380" height="200"/>
+  <text class="txt" x="660" y="460">成员遭遇冲击</text><text class="small" x="660" y="520">债务、失业或银行危机</text>
+  <rect class="box pressure" x="1125" y="270" width="380" height="185"/>
+  <text class="txt" x="1175" y="340">内部调整</text><text class="small" x="1175" y="398">紧缩与收入下降</text>
+  <rect class="box national" x="1125" y="540" width="380" height="185"/>
+  <text class="txt" x="1175" y="610">成员间谈判</text><text class="small" x="1175" y="668">援助条件与损失分担</text>
+  <path class="line" d="M475 360 C540 360 550 440 600 455"/><path class="line" d="M475 630 C540 630 550 545 600 520"/><path class="line" d="M990 455 C1050 435 1050 370 1115 360"/><path class="line" d="M990 520 C1050 540 1050 620 1115 630"/>
+  <text class="small" x="91" y="830">财政整合、退出货币联盟或持续妥协，都是政治选择；机制不能直接预测结局。</text>
+</svg>

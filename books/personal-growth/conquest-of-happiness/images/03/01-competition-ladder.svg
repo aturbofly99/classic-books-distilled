@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#0f172a"/><text x="100" y="105" fill="#fff" font-size="46" font-weight="700" font-family="PingFang SC,sans-serif">竞争怎样从需要升级为无终点排名</text>
+  <path d="M180 720 H1450" stroke="#334155" stroke-width="12"/>
+  <rect x="150" y="560" width="300" height="160" rx="20" fill="#064e3b"/><text x="300" y="625" text-anchor="middle" fill="#a7f3d0" font-size="32" font-weight="700" font-family="PingFang SC,sans-serif">基本需要</text><text x="300" y="675" text-anchor="middle" fill="#d1fae5" font-size="26" font-family="PingFang SC,sans-serif">温饱 · 安全</text>
+  <rect x="480" y="430" width="300" height="290" rx="20" fill="#164e63"/><text x="630" y="500" text-anchor="middle" fill="#a5f3fc" font-size="32" font-weight="700" font-family="PingFang SC,sans-serif">改善生活</text><text x="630" y="555" text-anchor="middle" fill="#cffafe" font-size="26" font-family="PingFang SC,sans-serif">能力 · 余裕</text>
+  <rect x="810" y="300" width="300" height="420" rx="20" fill="#4c1d95"/><text x="960" y="375" text-anchor="middle" fill="#ddd6fe" font-size="32" font-weight="700" font-family="PingFang SC,sans-serif">超过邻人</text><text x="960" y="430" text-anchor="middle" fill="#ede9fe" font-size="26" font-family="PingFang SC,sans-serif">地位 · 展示</text>
+  <rect x="1140" y="170" width="300" height="550" rx="20" fill="#7f1d1d"/><text x="1290" y="245" text-anchor="middle" fill="#fecaca" font-size="32" font-weight="700" font-family="PingFang SC,sans-serif">证明自我</text><text x="1290" y="300" text-anchor="middle" fill="#fee2e2" font-size="26" font-family="PingFang SC,sans-serif">没有“足够”</text>
+  <text x="800" y="820" text-anchor="middle" fill="#cbd5e1" font-size="29" font-family="PingFang SC,sans-serif">收入可以满足需要；排名却会不断更换参照群体</text>
+</svg>

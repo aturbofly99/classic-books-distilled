@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#62A8FF"/></marker></defs>
+  <rect width="1600" height="900" fill="#0B1020"/><g font-family="Arial,'PingFang SC'">
+  <text x="90" y="85" fill="#F4F7FB" font-size="46" font-weight="700">信息只有经过五次加工，才会成为自己的知识</text>
+  <g fill="#152540" stroke="#62A8FF" stroke-width="3"><rect x="80" y="300" width="250" height="170" rx="28"/><rect x="380" y="300" width="250" height="170" rx="28"/><rect x="680" y="300" width="250" height="170" rx="28"/><rect x="980" y="300" width="250" height="170" rx="28"/><rect x="1280" y="300" width="250" height="170" rx="28"/></g>
+  <g text-anchor="middle"><text x="205" y="370" fill="#FFB35C" font-size="31" font-weight="700">阅读</text><text x="205" y="420" fill="#F4F7FB" font-size="24">获得材料</text>
+  <text x="505" y="370" fill="#FFB35C" font-size="31" font-weight="700">思考</text><text x="505" y="420" fill="#F4F7FB" font-size="24">形成问题</text>
+  <text x="805" y="370" fill="#5BD6A2" font-size="31" font-weight="700">讨论</text><text x="805" y="420" fill="#F4F7FB" font-size="24">遭遇异见</text>
+  <text x="1105" y="370" fill="#5BD6A2" font-size="31" font-weight="700">实践</text><text x="1105" y="420" fill="#F4F7FB" font-size="24">接受现实检验</text>
+  <text x="1405" y="370" fill="#FF8EA1" font-size="31" font-weight="700">公开表达</text><text x="1405" y="420" fill="#F4F7FB" font-size="24">对听众负责</text></g>
+  <g stroke="#62A8FF" stroke-width="5" marker-end="url(#a)"><path d="M330 385h40"/><path d="M630 385h40"/><path d="M930 385h40"/><path d="M1230 385h40"/></g>
+  <path d="M1405 500C1405 720 205 720 205 500" fill="none" stroke="#5BD6A2" stroke-width="5" stroke-dasharray="14 10" marker-end="url(#a)"/>
+  <text x="800" y="690" text-anchor="middle" fill="#5BD6A2" font-size="29" font-weight="700">反馈回到下一轮阅读：修正问题、证据与表达</text>
+  <text x="800" y="795" text-anchor="middle" fill="#A7B2C5" font-size="25">只输入，容易产生“我懂了”的错觉；输出与实践负责暴露漏洞</text>
+  </g></svg>

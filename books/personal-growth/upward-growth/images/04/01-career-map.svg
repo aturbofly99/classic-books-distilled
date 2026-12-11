@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="110" y="100" font-family="Arial,'PingFang SC',sans-serif" font-size="48" font-weight="700" fill="#243447">“选专业”其实包含五个不同决策</text>
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#567C73"/></marker></defs>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <g fill="#DCEAE5" stroke="#567C73" stroke-width="3"><rect x="90" y="315" width="240" height="180" rx="26"/><rect x="385" y="315" width="240" height="180" rx="26"/><rect x="680" y="315" width="240" height="180" rx="26"/><rect x="975" y="315" width="240" height="180" rx="26"/><rect x="1270" y="315" width="240" height="180" rx="26"/></g>
+    <g fill="#243447" font-size="34" font-weight="700"><text x="210" y="385">学校</text><text x="505" y="385">专业</text><text x="800" y="385">城市</text><text x="1095" y="385">行业</text><text x="1390" y="385">岗位</text></g>
+    <g fill="#667085" font-size="22"><text x="210" y="435">信号·同伴·网络</text><text x="505" y="435">基础·资格</text><text x="800" y="435">密度·成本</text><text x="1095" y="435">需求·利润</text><text x="1390" y="435">任务·反馈</text></g>
+    <g stroke="#567C73" stroke-width="5" marker-end="url(#a)"><path d="M332 405H375"/><path d="M627 405H670"/><path d="M922 405H965"/><path d="M1217 405H1260"/></g>
+    <rect x="350" y="650" width="900" height="95" rx="24" fill="#243447"/>
+    <text x="800" y="708" font-size="29" font-weight="700" fill="#FFFFFF">决策目标：增加未来选项，而不是一次押中终身答案</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">新加坡的开放收益与内部压力</title>
+  <desc id="desc">贸易、资本和人才开放带来就业与增长，也带来外部波动、移民融入和收入差距；公共服务、住房、再分配和规则可信度影响社会信任。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2 2 L10 6 L2 10" fill="none" stroke="#475569" stroke-width="2"/></marker>
+    <style>.bg{fill:#f7f8fb}.title{font:700 52px -apple-system,BlinkMacSystemFont,'Noto Sans CJK SC',sans-serif;fill:#172033}.sub{font:28px -apple-system,BlinkMacSystemFont,'Noto Sans CJK SC',sans-serif;fill:#475569}.box{fill:#fff;stroke:#cbd5e1;stroke-width:3;rx:22}.open{fill:#e7efff;stroke:#5680d4}.benefit{fill:#e3f5ef;stroke:#369476}.risk{fill:#fff0e9;stroke:#dd7a50}.response{fill:#f2ecff;stroke:#8a69bc}.txt{font:700 34px -apple-system,BlinkMacSystemFont,'Noto Sans CJK SC',sans-serif;fill:#172033}.small{font:26px -apple-system,BlinkMacSystemFont,'Noto Sans CJK SC',sans-serif;fill:#475569}.line{fill:none;stroke:#475569;stroke-width:4;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect class="bg" width="1600" height="900"/>
+  <text class="title" x="90" y="110">开放是小国的资源，也是内部治理的考题</text>
+  <text class="sub" x="92" y="164">把李光耀的新加坡经济与人口论述放在同一张图中</text>
+  <rect class="box open" x="85" y="335" width="330" height="205"/>
+  <text class="txt" x="135" y="410">全球开放</text><text class="small" x="135" y="465">贸易 · 资本 · 人才</text>
+  <rect class="box benefit" x="565" y="240" width="410" height="180"/>
+  <text class="txt" x="615" y="312">增长与就业</text><text class="small" x="615" y="370">市场与人才来源扩大</text>
+  <rect class="box risk" x="565" y="520" width="410" height="180"/>
+  <text class="txt" x="615" y="592">内部压力</text><text class="small" x="615" y="650">波动、拥挤、收入差距</text>
+  <rect class="box response" x="1125" y="330" width="390" height="230"/>
+  <text class="txt" x="1175" y="405">治理回应</text><text class="small" x="1175" y="462">住房 · 公共服务</text><text class="small" x="1175" y="505">融入 · 再分配</text>
+  <path class="line" d="M415 390 C480 370 480 325 555 325"/><path class="line" d="M415 485 C480 505 480 610 555 610"/><path class="line" d="M975 610 C1045 610 1045 520 1115 495"/><path class="line" d="M975 325 C1045 325 1045 390 1115 405"/>
+  <text class="small" x="91" y="810">核心不是关闭开放，而是使其收益和成本都进入公共决策。</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <text x="90" y="105" font-size="54" font-weight="700" fill="#17324d">极简故事要经过证据阶梯，才能成为现实判断</text>
+    <text x="92" y="155" font-size="25" fill="#5e6b78">越往上，结论越可靠，也越少能用一句话概括</text>
+    <g text-anchor="middle">
+      <rect x="140" y="650" width="1320" height="120" rx="24" fill="#dce8f3"/><text x="800" y="705" font-size="34" font-weight="700" fill="#17324d">1　故事与直觉</text><text x="800" y="746" font-size="23" fill="#5e6b78">帮助记忆概念，但不能单独证明因果</text>
+      <rect x="300" y="500" width="1160" height="120" rx="24" fill="#f4e3d4"/><text x="880" y="555" font-size="34" font-weight="700" fill="#17324d">2　模型与假设</text><text x="880" y="596" font-size="23" fill="#5e6b78">明确偏好、约束、信息和不变条件</text>
+      <rect x="460" y="350" width="1000" height="120" rx="24" fill="#e7eadf"/><text x="960" y="405" font-size="34" font-weight="700" fill="#17324d">3　数据与反例</text><text x="960" y="446" font-size="23" fill="#5e6b78">检查关系是否稳定、是否存在替代解释</text>
+      <rect x="620" y="200" width="840" height="120" rx="24" fill="#17324d"/><text x="1040" y="255" font-size="34" font-weight="700" fill="white">4　制度与适用边界</text><text x="1040" y="296" font-size="23" fill="#dce8f3">谁获益、谁承担、能否纠错、何时失效</text>
+    </g>
+    <path d="M170 650L560 200" stroke="#d97736" stroke-width="9"/>
+    <polygon points="560,200 525,215 550,240" fill="#d97736"/>
+    <text x="240" y="430" font-size="28" font-weight="700" fill="#d97736" transform="rotate(-49 240 430)">可靠性提高</text>
+    <text x="800" y="845" text-anchor="middle" font-size="26" fill="#5e6b78">好入门书提供地图；成熟判断还需要条件、证据与反馈</text>
+  </g>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">高加林的四次位置转换</title>
+  <desc id="desc">高加林先被关系挤出教师岗位，随后借关系进入县城，再把身份焦虑转嫁给巧珍，最终因关系被揭发而回乡。</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1f2937" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#f7f3ea"/>
+  <text x="800" y="92" text-anchor="middle" font-size="48" font-weight="700" fill="#1f2937" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">一条路，四次位置转换</text>
+  <text x="800" y="140" text-anchor="middle" font-size="24" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">《人生》不是简单的善恶报应，而是受害者如何变成受益者</text>
+
+  <line x1="344" y1="402" x2="448" y2="402" stroke="#64748b" stroke-width="5" marker-end="url(#arrow)"/>
+  <line x1="728" y1="402" x2="832" y2="402" stroke="#64748b" stroke-width="5" marker-end="url(#arrow)"/>
+  <line x1="1112" y1="402" x2="1216" y2="402" stroke="#64748b" stroke-width="5" marker-end="url(#arrow)"/>
+
+  <text x="396" y="365" text-anchor="middle" font-size="20" font-weight="600" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">补偿幻觉</text>
+  <text x="780" y="365" text-anchor="middle" font-size="20" font-weight="600" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">身份重估</text>
+  <text x="1164" y="365" text-anchor="middle" font-size="20" font-weight="600" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">关系反噬</text>
+
+  <g filter="url(#shadow)">
+    <rect x="64" y="250" width="280" height="304" rx="24" fill="#ffffff" stroke="#c75b4d" stroke-width="4"/>
+    <circle cx="112" cy="302" r="24" fill="#c75b4d"/>
+    <text x="112" y="311" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">1</text>
+    <text x="148" y="311" font-size="27" font-weight="700" fill="#9f3f35" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">被挤出</text>
+    <text x="92" y="380" font-size="24" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+      <tspan x="92" dy="0">教师名额被干部</tspan>
+      <tspan x="92" dy="42">之子取代</tspan>
+    </text>
+    <rect x="92" y="478" width="118" height="42" rx="21" fill="#fae2de"/>
+    <text x="151" y="506" text-anchor="middle" font-size="21" font-weight="700" fill="#9f3f35" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">不公的受害者</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="448" y="250" width="280" height="304" rx="24" fill="#ffffff" stroke="#2f7d8c" stroke-width="4"/>
+    <circle cx="496" cy="302" r="24" fill="#2f7d8c"/>
+    <text x="496" y="311" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">2</text>
+    <text x="532" y="311" font-size="27" font-weight="700" fill="#23606c" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">被托进</text>
+    <text x="476" y="380" font-size="24" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+      <tspan x="476" dy="0">借叔父影响获得</tspan>
+      <tspan x="476" dy="42">县城工作</tspan>
+    </text>
+    <rect x="476" y="478" width="118" height="42" rx="21" fill="#dceff2"/>
+    <text x="535" y="506" text-anchor="middle" font-size="21" font-weight="700" fill="#23606c" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">不公的受益者</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="832" y="250" width="280" height="304" rx="24" fill="#ffffff" stroke="#d58b32" stroke-width="4"/>
+    <circle cx="880" cy="302" r="24" fill="#d58b32"/>
+    <text x="880" y="311" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">3</text>
+    <text x="916" y="311" font-size="27" font-weight="700" fill="#9b5f18" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">向下转嫁</text>
+    <text x="860" y="380" font-size="24" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+      <tspan x="860" dy="0">用城市身份重估</tspan>
+      <tspan x="860" dy="42">巧珍与旧生活</tspan>
+    </text>
+    <rect x="860" y="478" width="148" height="42" rx="21" fill="#faebd8"/>
+    <text x="934" y="506" text-anchor="middle" font-size="21" font-weight="700" fill="#9b5f18" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">让更弱者付账</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1216" y="250" width="280" height="304" rx="24" fill="#ffffff" stroke="#6b7280" stroke-width="4"/>
+    <circle cx="1264" cy="302" r="24" fill="#6b7280"/>
+    <text x="1264" y="311" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">4</text>
+    <text x="1300" y="311" font-size="27" font-weight="700" fill="#4b5563" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">被清退</text>
+    <text x="1244" y="380" font-size="24" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+      <tspan x="1244" dy="0">“走后门”被揭发</tspan>
+      <tspan x="1244" dy="42">沿原路回乡</tspan>
+    </text>
+    <rect x="1244" y="478" width="118" height="42" rx="21" fill="#e5e7eb"/>
+    <text x="1303" y="506" text-anchor="middle" font-size="21" font-weight="700" fill="#4b5563" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">不等于终局</text>
+  </g>
+
+  <rect x="180" y="668" width="1240" height="116" rx="24" fill="#1f2937"/>
+  <text x="800" y="716" text-anchor="middle" font-size="25" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">结构解释了他为什么渴望跨过门槛</text>
+  <text x="800" y="756" text-anchor="middle" font-size="30" font-weight="700" fill="#f6c85f" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">却不能替他承担跨过门槛之后的选择</text>
+</svg>

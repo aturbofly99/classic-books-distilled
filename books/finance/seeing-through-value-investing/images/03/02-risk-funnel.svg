@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <text x="100" y="105" font-size="48" font-weight="700" fill="#152238" font-family="Arial,'PingFang SC',sans-serif">从利润故事走到股东生存</text>
+  <text x="100" y="155" font-size="24" fill="#5C6675" font-family="Arial,'PingFang SC',sans-serif">每一层都可能把“增长”过滤成风险</text>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <polygon points="180,240 1420,240 1290,345 310,345" fill="#DDE9EE"/><text x="800" y="305" font-size="31" font-weight="700" fill="#152238">利润增长：收入、毛利与一次性收益</text>
+    <polygon points="310,365 1290,365 1165,470 435,470" fill="#E6E1CF"/><text x="800" y="430" font-size="31" font-weight="700" fill="#152238">现金验证：回款、营运资本与自由现金</text>
+    <polygon points="435,490 1165,490 1040,595 560,595" fill="#F0D8C8"/><text x="800" y="555" font-size="31" font-weight="700" fill="#152238">资产质量：应收、存货、商誉与减值</text>
+    <polygon points="560,615 1040,615 920,720 680,720" fill="#EBC3C0"/><text x="800" y="680" font-size="31" font-weight="700" fill="#152238">债务义务：到期、担保、质押与承诺</text>
+    <rect x="680" y="745" width="240" height="90" rx="22" fill="#152238"/><text x="800" y="802" font-size="30" font-weight="700" fill="#F7F4EC">股东可得价值</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0b1020"/>
+  <text x="400" y="50" text-anchor="middle" fill="#f8fafc" font-size="25" font-weight="700">战略取舍会留下不同财务指纹</text>
+  <rect x="65" y="100" width="300" height="260" rx="20" fill="#172033" stroke="#60a5fa" stroke-width="3"/>
+  <text x="215" y="150" text-anchor="middle" fill="#60a5fa" font-size="22" font-weight="700">成本领先</text><text x="215" y="200" text-anchor="middle" fill="#e2e8f0" font-size="17">低毛利 × 高周转</text><text x="215" y="245" text-anchor="middle" fill="#94a3b8" font-size="15">规模与流程效率</text><text x="215" y="278" text-anchor="middle" fill="#94a3b8" font-size="15">库存与产能利用</text><text x="215" y="311" text-anchor="middle" fill="#34d399" font-size="14">用速度补单笔收益</text>
+  <rect x="435" y="100" width="300" height="260" rx="20" fill="#172033" stroke="#f59e0b" stroke-width="3"/>
+  <text x="585" y="150" text-anchor="middle" fill="#f59e0b" font-size="22" font-weight="700">差异化</text><text x="585" y="200" text-anchor="middle" fill="#e2e8f0" font-size="17">高毛利 × 较低周转</text><text x="585" y="245" text-anchor="middle" fill="#94a3b8" font-size="15">品牌、研发与体验</text><text x="585" y="278" text-anchor="middle" fill="#94a3b8" font-size="15">营销与产品投入</text><text x="585" y="311" text-anchor="middle" fill="#34d399" font-size="14">用溢价补周转速度</text>
+  <text x="400" y="410" text-anchor="middle" fill="#f87171" font-size="16">取舍没有换来对应结果，才是战略执行失败</text>
+</svg>

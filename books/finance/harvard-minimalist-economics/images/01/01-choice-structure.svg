@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#2f6b8a"/></marker></defs>
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <text x="90" y="105" font-size="54" font-weight="700" fill="#17324d">选择不是一个瞬间，而是四层结构</text>
+    <text x="92" y="155" font-size="25" fill="#5e6b78">同一选项放进不同偏好、约束、信息和规则中，会得到不同答案</text>
+    <g text-anchor="middle">
+      <rect x="120" y="260" width="300" height="270" rx="28" fill="#dce8f3"/>
+      <circle cx="270" cy="330" r="42" fill="#2f6b8a"/><text x="270" y="342" font-size="34" fill="white">1</text>
+      <text x="270" y="420" font-size="36" font-weight="700" fill="#17324d">偏好</text><text x="270" y="466" font-size="24" fill="#5e6b78">什么值得追求？</text>
+      <rect x="475" y="260" width="300" height="270" rx="28" fill="#e7eadf"/>
+      <circle cx="625" cy="330" r="42" fill="#2d7d6e"/><text x="625" y="342" font-size="34" fill="white">2</text>
+      <text x="625" y="420" font-size="36" font-weight="700" fill="#17324d">约束</text><text x="625" y="466" font-size="24" fill="#5e6b78">时间、预算与能力</text>
+      <rect x="830" y="260" width="300" height="270" rx="28" fill="#f4e3d4"/>
+      <circle cx="980" cy="330" r="42" fill="#d97736"/><text x="980" y="342" font-size="34" fill="white">3</text>
+      <text x="980" y="420" font-size="36" font-weight="700" fill="#17324d">信息</text><text x="980" y="466" font-size="24" fill="#5e6b78">知道什么、漏掉什么？</text>
+      <rect x="1185" y="260" width="300" height="270" rx="28" fill="#eadfe6"/>
+      <circle cx="1335" cy="330" r="42" fill="#8a5b78"/><text x="1335" y="342" font-size="34" fill="white">4</text>
+      <text x="1335" y="420" font-size="36" font-weight="700" fill="#17324d">规则</text><text x="1335" y="466" font-size="24" fill="#5e6b78">允许、奖励和惩罚</text>
+    </g>
+    <path d="M270 575C270 690 625 690 750 730C875 690 1335 690 1335 575" fill="none" stroke="#2f6b8a" stroke-width="7" marker-end="url(#a)"/>
+    <rect x="565" y="680" width="470" height="105" rx="52" fill="#17324d"/>
+    <text x="800" y="747" text-anchor="middle" font-size="34" font-weight="700" fill="white">实际选择与可预期后果</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="110" y="100" font-family="Arial,'PingFang SC',sans-serif" font-size="48" font-weight="700" fill="#243447">个人的“资源边界”由什么构成？</text>
+  <text x="110" y="155" font-family="Arial,'PingFang SC',sans-serif" font-size="25" fill="#667085">技能可以扩边，但行动空间还受缓冲、关系与制度共同影响</text>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <rect x="160" y="690" width="1280" height="100" rx="22" fill="#243447"/><text x="800" y="752" font-size="30" font-weight="700" fill="#fff">制度准入：教育、信贷、资格、地域与公平竞争</text>
+    <rect x="250" y="565" width="1100" height="100" rx="22" fill="#496B66"/><text x="800" y="627" font-size="30" font-weight="700" fill="#fff">关系网络：信息、信任、介绍与合作</text>
+    <rect x="340" y="440" width="920" height="100" rx="22" fill="#70998E"/><text x="800" y="502" font-size="30" font-weight="700" fill="#fff">缓冲资本：现金、住房、保险与失败承受力</text>
+    <rect x="430" y="315" width="740" height="100" rx="22" fill="#A9C9BF"/><text x="800" y="377" font-size="30" font-weight="700" fill="#243447">基础能力：语言、数理、工具与判断</text>
+    <rect x="520" y="190" width="560" height="100" rx="22" fill="#DCEAE5"/><text x="800" y="252" font-size="30" font-weight="700" fill="#243447">身体与时间：健康、照护与可支配精力</text>
+  </g>
+</svg>

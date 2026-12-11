@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#0B1020"/><g font-family="Arial,'PingFang SC'">
+  <text x="90" y="82" fill="#F4F7FB" font-size="46" font-weight="700">全人教育冰山：越难测量，越决定长期方向</text>
+  <path d="M0 300H1600V900H0Z" fill="#102A42"/><path d="M800 170L1110 745H490Z" fill="#18233A" stroke="#8AB4F8" stroke-width="4"/>
+  <path d="M673 300H927L1010 455H590Z" fill="#22405A"/><path d="M590 455H1010L1088 600H512Z" fill="#173F3A"/><path d="M512 600H1088L1110 745H490Z" fill="#33263A"/>
+  <line x1="0" y1="300" x2="1600" y2="300" stroke="#62A8FF" stroke-width="5"/><text x="1200" y="282" fill="#8AB4F8" font-size="25">容易考试、排名、展示</text>
+  <text x="800" y="255" text-anchor="middle" fill="#FFB35C" font-size="34" font-weight="700">知识与技能</text>
+  <text x="800" y="395" text-anchor="middle" fill="#F4F7FB" font-size="30" font-weight="700">阅读 · 表达 · 信息处理</text>
+  <text x="800" y="535" text-anchor="middle" fill="#5BD6A2" font-size="30" font-weight="700">迁移 · 创造 · 协作 · 自我调节</text>
+  <text x="800" y="680" text-anchor="middle" fill="#FF8EA1" font-size="30" font-weight="700">善良 · 诚实 · 责任 · 幸福观</text>
+  <text x="150" y="410" fill="#A7B2C5" font-size="25">可见结果</text><text x="150" y="470" fill="#F4F7FB" font-size="29">“学会了什么”</text>
+  <text x="1220" y="540" fill="#A7B2C5" font-size="25">长期能力</text><text x="1220" y="600" fill="#F4F7FB" font-size="29">“能用来做什么”</text>
+  <text x="120" y="730" fill="#A7B2C5" font-size="25">最终边界</text><text x="120" y="790" fill="#F4F7FB" font-size="29">“为什么、为谁使用”</text>
+  </g></svg>

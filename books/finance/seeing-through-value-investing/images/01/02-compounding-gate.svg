@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <text x="100" y="105" font-size="48" font-weight="700" fill="#152238" font-family="Arial,'PingFang SC',sans-serif">复利成立前，先过三道门</text>
+  <text x="100" y="155" font-size="24" fill="#5C6675" font-family="Arial,'PingFang SC',sans-serif">时间只会放大底层机制，不会自动修复差资产</text>
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#2C7A6B"/></marker></defs>
+  <path d="M120 650 C430 650 420 260 720 320 S1070 620 1450 215" fill="none" stroke="#2C7A6B" stroke-width="16" marker-end="url(#a)"/>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <rect x="220" y="290" width="290" height="165" rx="24" fill="#DDE9EE" stroke="#3B6E8F" stroke-width="3"/><text x="365" y="355" font-size="32" font-weight="700" fill="#152238">资产质量</text><text x="365" y="405" font-size="23" fill="#5C6675">能否持续创造现金</text>
+    <rect x="650" y="475" width="300" height="165" rx="24" fill="#DCEBE5" stroke="#2C7A6B" stroke-width="3"/><text x="800" y="540" font-size="32" font-weight="700" fill="#152238">再投资空间</text><text x="800" y="590" font-size="23" fill="#5C6675">新增资本仍有回报</text>
+    <rect x="1090" y="290" width="300" height="165" rx="24" fill="#F0E6D2" stroke="#B58A45" stroke-width="3"/><text x="1240" y="355" font-size="32" font-weight="700" fill="#152238">生存能力</text><text x="1240" y="405" font-size="23" fill="#5C6675">回撤与债务不致出局</text>
+    <text x="1320" y="160" font-size="32" font-weight="700" fill="#2C7A6B">价值累积</text>
+  </g>
+  <path d="M180 720 H1420" stroke="#B84B4B" stroke-width="5" stroke-dasharray="16 12"/>
+  <text x="800" y="790" text-anchor="middle" font-size="27" fill="#B84B4B" font-family="Arial,'PingFang SC',sans-serif">任一门失守：亏损、稀释或被迫卖出会中断复利</text>
+</svg>

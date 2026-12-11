@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <text x="90" y="105" font-size="54" font-weight="700" fill="#17324d">囚徒困境：个人安全策略造成集体较差结果</text>
+    <text x="92" y="155" font-size="25" fill="#5e6b78">数字是示意收益：左为甲，右为乙；越大越好</text>
+    <text x="830" y="218" text-anchor="middle" font-size="30" font-weight="700" fill="#17324d">乙的选择</text>
+    <text x="250" y="485" text-anchor="middle" font-size="30" font-weight="700" fill="#17324d" transform="rotate(-90 250 485)">甲的选择</text>
+    <g text-anchor="middle">
+      <rect x="410" y="245" width="420" height="80" fill="#dce8f3"/><text x="620" y="298" font-size="28" font-weight="700" fill="#17324d">合作</text>
+      <rect x="840" y="245" width="420" height="80" fill="#f4e3d4"/><text x="1050" y="298" font-size="28" font-weight="700" fill="#17324d">背叛</text>
+      <rect x="320" y="335" width="80" height="200" fill="#dce8f3"/><text x="360" y="445" font-size="27" font-weight="700" fill="#17324d" transform="rotate(-90 360 445)">合作</text>
+      <rect x="320" y="545" width="80" height="200" fill="#f4e3d4"/><text x="360" y="655" font-size="27" font-weight="700" fill="#17324d" transform="rotate(-90 360 655)">背叛</text>
+      <rect x="410" y="335" width="420" height="200" fill="#e7eadf" stroke="#2d7d6e" stroke-width="7"/><text x="620" y="420" font-size="42" font-weight="700" fill="#17324d">3，3</text><text x="620" y="475" font-size="23" fill="#2d7d6e">集体较优</text>
+      <rect x="840" y="335" width="420" height="200" fill="#fff" stroke="#d1d6da" stroke-width="3"/><text x="1050" y="420" font-size="42" font-weight="700" fill="#17324d">0，5</text><text x="1050" y="475" font-size="23" fill="#5e6b78">乙占优</text>
+      <rect x="410" y="545" width="420" height="200" fill="#fff" stroke="#d1d6da" stroke-width="3"/><text x="620" y="630" font-size="42" font-weight="700" fill="#17324d">5，0</text><text x="620" y="685" font-size="23" fill="#5e6b78">甲占优</text>
+      <rect x="840" y="545" width="420" height="200" fill="#f1d9d7" stroke="#b64b4b" stroke-width="7"/><text x="1050" y="630" font-size="42" font-weight="700" fill="#17324d">1，1</text><text x="1050" y="685" font-size="23" fill="#b64b4b">稳定但集体较差</text>
+    </g>
+    <text x="800" y="825" text-anchor="middle" font-size="26" fill="#5e6b78">改变重复次数、可见性、惩罚或承诺，才能改变均衡</text>
+  </g>
+</svg>

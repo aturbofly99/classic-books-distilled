@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#62A8FF"/></marker></defs><rect width="1600" height="900" fill="#0B1020"/><g font-family="Arial,'PingFang SC'">
+  <text x="90" y="85" fill="#F4F7FB" font-size="46" font-weight="700">真实项目把分科知识重新组织成行动能力</text>
+  <circle cx="800" cy="450" r="150" fill="#243044" stroke="#FFB35C" stroke-width="5"/><text x="800" y="425" text-anchor="middle" fill="#FFB35C" font-size="34" font-weight="700">真实问题</text><text x="800" y="480" text-anchor="middle" fill="#F4F7FB" font-size="25">完整、受限制、有受众</text>
+  <g fill="#152540" stroke="#62A8FF" stroke-width="3"><rect x="120" y="185" width="300" height="120" rx="24"/><rect x="1180" y="185" width="300" height="120" rx="24"/><rect x="120" y="610" width="300" height="120" rx="24"/><rect x="1180" y="610" width="300" height="120" rx="24"/></g>
+  <g fill="#F4F7FB" font-size="28" text-anchor="middle"><text x="270" y="255">数学 · 预算 · 数据</text><text x="1330" y="255">语言 · 调研 · 表达</text><text x="270" y="680">科学 · 技术 · 试验</text><text x="1330" y="680">艺术 · 设计 · 体验</text></g>
+  <g fill="none" stroke="#62A8FF" stroke-width="5" marker-end="url(#a)"><path d="M420 270L670 385"/><path d="M1180 270L930 385"/><path d="M420 650L670 515"/><path d="M1180 650L930 515"/></g>
+  <path d="M650 790H950" stroke="#5BD6A2" stroke-width="6" marker-end="url(#a)"/><text x="800" y="775" text-anchor="middle" fill="#5BD6A2" font-size="29" font-weight="700">迁移证据</text><text x="800" y="840" text-anchor="middle" fill="#A7B2C5" font-size="24">能否在新情境中选择、组合并解释这些知识？</text>
+  </g></svg>

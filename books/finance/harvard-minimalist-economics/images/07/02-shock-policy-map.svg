@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <text x="90" y="105" font-size="54" font-weight="700" fill="#17324d">先识别冲击，再选择稳定工具</text>
+    <text x="92" y="155" font-size="25" fill="#5e6b78">同样表现为增长下降，病因与政策可能相反</text>
+    <g text-anchor="middle">
+      <rect x="90" y="235" width="690" height="245" rx="32" fill="#dce8f3"/>
+      <text x="435" y="300" font-size="36" font-weight="700" fill="#17324d">需求冲击</text><text x="435" y="350" font-size="24" fill="#5e6b78">消费、投资或出口骤降</text><text x="435" y="400" font-size="25" font-weight="700" fill="#2f6b8a">财政支出 · 降息 · 自动稳定器</text><text x="435" y="444" font-size="21" fill="#5e6b78">约束：时滞、债务、预期与产能</text>
+      <rect x="820" y="235" width="690" height="245" rx="32" fill="#f4e3d4"/>
+      <text x="1165" y="300" font-size="36" font-weight="700" fill="#17324d">供给冲击</text><text x="1165" y="350" font-size="24" fill="#5e6b78">能源、灾害、成本与产能受损</text><text x="1165" y="400" font-size="25" font-weight="700" fill="#d97736">修复供给 · 定向缓冲 · 稳定预期</text><text x="1165" y="444" font-size="21" fill="#5e6b78">约束：刺激需求可能加重通胀</text>
+      <rect x="90" y="520" width="690" height="245" rx="32" fill="#f1d9d7"/>
+      <text x="435" y="585" font-size="36" font-weight="700" fill="#17324d">金融冲击</text><text x="435" y="635" font-size="24" fill="#5e6b78">挤兑、抵押品缩水、信用冻结</text><text x="435" y="685" font-size="25" font-weight="700" fill="#b64b4b">流动性 · 重组资本 · 隔离风险</text><text x="435" y="729" font-size="21" fill="#5e6b78">约束：救助可能制造道德风险</text>
+      <rect x="820" y="520" width="690" height="245" rx="32" fill="#e7eadf"/>
+      <text x="1165" y="585" font-size="36" font-weight="700" fill="#17324d">结构冲击</text><text x="1165" y="635" font-size="24" fill="#5e6b78">人口、生产率、产业与制度变化</text><text x="1165" y="685" font-size="25" font-weight="700" fill="#2d7d6e">教育 · 创新 · 竞争 · 社会保障</text><text x="1165" y="729" font-size="21" fill="#5e6b78">约束：短期总量工具无法替代改革</text>
+    </g>
+    <text x="800" y="835" text-anchor="middle" font-size="26" fill="#5e6b78">政策不是按钮：传导路径、分配后果和退出条件同样重要</text>
+  </g>
+</svg>

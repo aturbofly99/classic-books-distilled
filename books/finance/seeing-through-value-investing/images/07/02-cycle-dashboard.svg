@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <text x="100" y="105" font-size="48" font-weight="700" fill="#152238" font-family="Arial,'PingFang SC',sans-serif">周期研究要看五项联动</text>
+  <text x="100" y="155" font-size="24" fill="#5C6675" font-family="Arial,'PingFang SC',sans-serif">单个指标不能宣布拐点，组合关系才有意义</text>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <g transform="translate(210,250)"><circle cx="100" cy="100" r="100" fill="#DDE9EE"/><path d="M35 120 A70 70 0 0 1 165 120" fill="none" stroke="#3B6E8F" stroke-width="14"/><line x1="100" y1="120" x2="145" y2="76" stroke="#152238" stroke-width="7"/><text x="100" y="250" font-size="29" font-weight="700" fill="#152238">产品价格</text><text x="100" y="285" font-size="20" fill="#5C6675">涨跌与持续时间</text></g>
+    <g transform="translate(560,250)"><circle cx="100" cy="100" r="100" fill="#DCEBE5"/><path d="M35 120 A70 70 0 0 1 165 120" fill="none" stroke="#2C7A6B" stroke-width="14"/><line x1="100" y1="120" x2="65" y2="82" stroke="#152238" stroke-width="7"/><text x="100" y="250" font-size="29" font-weight="700" fill="#152238">库存</text><text x="100" y="285" font-size="20" fill="#5C6675">去化还是堆积</text></g>
+    <g transform="translate(910,250)"><circle cx="100" cy="100" r="100" fill="#F0E6D2"/><path d="M35 120 A70 70 0 0 1 165 120" fill="none" stroke="#B58A45" stroke-width="14"/><line x1="100" y1="120" x2="128" y2="66" stroke="#152238" stroke-width="7"/><text x="100" y="250" font-size="29" font-weight="700" fill="#152238">产能利用</text><text x="100" y="285" font-size="20" fill="#5C6675">闲置还是紧张</text></g>
+    <g transform="translate(1260,250)"><circle cx="100" cy="100" r="100" fill="#EBC3C0"/><path d="M35 120 A70 70 0 0 1 165 120" fill="none" stroke="#B84B4B" stroke-width="14"/><line x1="100" y1="120" x2="150" y2="92" stroke="#152238" stroke-width="7"/><text x="100" y="250" font-size="29" font-weight="700" fill="#152238">资本开支</text><text x="100" y="285" font-size="20" fill="#5C6675">扩张还是退出</text></g>
+    <rect x="390" y="650" width="820" height="135" rx="28" fill="#152238"/><text x="800" y="707" font-size="30" font-weight="700" fill="#F7F4EC">第五项：资产负债表</text><text x="800" y="752" font-size="22" fill="#BFD3DF">现金与债务决定公司能否等到下一轮</text>
+  </g>
+</svg>

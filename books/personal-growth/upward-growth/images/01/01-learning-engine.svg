@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="110" y="105" font-family="Arial,'PingFang SC',sans-serif" font-size="48" font-weight="700" fill="#243447">学习不是输入，而是一个闭环</text>
+  <text x="110" y="160" font-family="Arial,'PingFang SC',sans-serif" font-size="25" fill="#667085">每一轮都把信息变成更容易调用的能力</text>
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#567C73"/></marker></defs>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <g fill="#DCEAE5" stroke="#567C73" stroke-width="3">
+      <rect x="110" y="340" width="220" height="150" rx="26"/><rect x="400" y="340" width="220" height="150" rx="26"/><rect x="690" y="340" width="220" height="150" rx="26"/><rect x="980" y="340" width="220" height="150" rx="26"/><rect x="1270" y="340" width="220" height="150" rx="26"/>
+    </g>
+    <g fill="#243447" font-size="32" font-weight="700"><text x="220" y="407">输入</text><text x="510" y="407">主动提取</text><text x="800" y="407">反馈</text><text x="1090" y="407">连接</text><text x="1380" y="407">迁移</text></g>
+    <g fill="#667085" font-size="22"><text x="220" y="452">材料与问题</text><text x="510" y="452">合上资料复述</text><text x="800" y="452">定位具体缺口</text><text x="1090" y="452">接到旧知识</text><text x="1380" y="452">换场景再用</text></g>
+  </g>
+  <g stroke="#567C73" stroke-width="5" marker-end="url(#a)"><path d="M332 415H390"/><path d="M622 415H680"/><path d="M912 415H970"/><path d="M1202 415H1260"/><path d="M1380 505 C1380 690 220 690 220 505" fill="none"/></g>
+  <rect x="385" y="690" width="830" height="90" rx="24" fill="#243447"/>
+  <text x="800" y="746" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">复利的单位不是“读过”，而是“完成一个有效回合”</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <text x="100" y="105" font-size="48" font-weight="700" fill="#152238" font-family="Arial,'PingFang SC',sans-serif">决策前先过四道否决门</text>
+  <text x="100" y="155" font-size="24" fill="#5C6675" font-family="Arial,'PingFang SC',sans-serif">清单不是加分表，而是防止致命遗漏</text>
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#2C7A6B"/></marker></defs>
+  <path d="M145 500 H1450" stroke="#2C7A6B" stroke-width="8" marker-end="url(#a)"/>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <g transform="translate(165,245)"><rect width="280" height="400" rx="28" fill="#DDE9EE" stroke="#3B6E8F" stroke-width="3"/><text x="140" y="75" font-size="30" font-weight="700" fill="#152238">看得懂吗？</text><text x="140" y="135" font-size="22" fill="#5C6675">收入与利润来源</text><text x="140" y="175" font-size="22" fill="#5C6675">是否可解释</text><circle cx="140" cy="300" r="55" fill="#B84B4B"/><text x="140" y="313" font-size="44" fill="#fff">×</text></g>
+    <g transform="translate(495,245)"><rect width="280" height="400" rx="28" fill="#DCEBE5" stroke="#2C7A6B" stroke-width="3"/><text x="140" y="75" font-size="30" font-weight="700" fill="#152238">能核实吗？</text><text x="140" y="135" font-size="22" fill="#5C6675">公开资料与现场</text><text x="140" y="175" font-size="22" fill="#5C6675">能否互相验证</text><circle cx="140" cy="300" r="55" fill="#B84B4B"/><text x="140" y="313" font-size="44" fill="#fff">×</text></g>
+    <g transform="translate(825,245)"><rect width="280" height="400" rx="28" fill="#F0E6D2" stroke="#B58A45" stroke-width="3"/><text x="140" y="75" font-size="30" font-weight="700" fill="#152238">会永久损失吗？</text><text x="140" y="135" font-size="22" fill="#5C6675">债务 · 稀释</text><text x="140" y="175" font-size="22" fill="#5C6675">担保 · 流动性</text><circle cx="140" cy="300" r="55" fill="#B84B4B"/><text x="140" y="313" font-size="44" fill="#fff">×</text></g>
+    <g transform="translate(1155,245)"><rect width="280" height="400" rx="28" fill="#E8E2F0" stroke="#6F5A8A" stroke-width="3"/><text x="140" y="75" font-size="30" font-weight="700" fill="#152238">治理可信么？</text><text x="140" y="135" font-size="22" fill="#5C6675">利益一致</text><text x="140" y="175" font-size="22" fill="#5C6675">坏消息是否坦诚</text><circle cx="140" cy="300" r="55" fill="#B84B4B"/><text x="140" y="313" font-size="44" fill="#fff">×</text></g>
+  </g>
+  <rect x="560" y="740" width="480" height="85" rx="24" fill="#152238"/><text x="800" y="794" text-anchor="middle" font-size="28" fill="#F7F4EC" font-family="Arial,'PingFang SC',sans-serif">任一命中：放弃或继续研究</text>
+</svg>

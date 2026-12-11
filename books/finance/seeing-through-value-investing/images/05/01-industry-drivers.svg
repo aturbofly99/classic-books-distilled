@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <text x="100" y="105" font-size="48" font-weight="700" fill="#152238" font-family="Arial,'PingFang SC',sans-serif">行业利润由四类变量共同决定</text>
+  <text x="100" y="155" font-size="24" fill="#5C6675" font-family="Arial,'PingFang SC',sans-serif">规模和增速只是结果，先找到驱动链</text>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <rect x="120" y="235" width="610" height="205" rx="28" fill="#DDE9EE" stroke="#3B6E8F" stroke-width="3"/><text x="425" y="305" font-size="34" font-weight="700" fill="#152238">需求</text><text x="425" y="360" font-size="24" fill="#5C6675">谁付款 · 为什么复购 · 替代方案</text><text x="425" y="405" font-size="22" fill="#3B6E8F">人口、收入、场景、技术</text>
+    <rect x="870" y="235" width="610" height="205" rx="28" fill="#DCEBE5" stroke="#2C7A6B" stroke-width="3"/><text x="1175" y="305" font-size="34" font-weight="700" fill="#152238">供给</text><text x="1175" y="360" font-size="24" fill="#5C6675">扩产周期 · 退出成本 · 产能纪律</text><text x="1175" y="405" font-size="22" fill="#2C7A6B">牌照、资源、资本、组织</text>
+    <rect x="120" y="505" width="610" height="205" rx="28" fill="#F0E6D2" stroke="#B58A45" stroke-width="3"/><text x="425" y="575" font-size="34" font-weight="700" fill="#152238">价格</text><text x="425" y="630" font-size="24" fill="#5C6675">品牌 · 成本 · 竞争 · 监管</text><text x="425" y="675" font-size="22" fill="#9B6E26">谁拥有议价权？</text>
+    <rect x="870" y="505" width="610" height="205" rx="28" fill="#E8E2F0" stroke="#6F5A8A" stroke-width="3"/><text x="1175" y="575" font-size="34" font-weight="700" fill="#152238">资本回报</text><text x="1175" y="630" font-size="24" fill="#5C6675">周转 · 杠杆 · 再投资 · 现金</text><text x="1175" y="675" font-size="22" fill="#6F5A8A">增长是否真正创造价值？</text>
+  </g>
+  <rect x="460" y="765" width="680" height="70" rx="20" fill="#152238"/><text x="800" y="810" text-anchor="middle" font-size="28" fill="#F7F4EC" font-family="Arial,'PingFang SC',sans-serif">行业地图 = 变量之间的因果关系</text>
+</svg>

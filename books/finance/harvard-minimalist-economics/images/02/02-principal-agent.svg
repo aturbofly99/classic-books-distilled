@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#2f6b8a"/></marker><marker id="r" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#b64b4b"/></marker></defs>
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <text x="90" y="105" font-size="54" font-weight="700" fill="#17324d">委托—代理问题：信息、行动与后果分离</text>
+    <g text-anchor="middle">
+      <rect x="120" y="300" width="350" height="220" rx="30" fill="#dce8f3"/><text x="295" y="378" font-size="38" font-weight="700" fill="#17324d">委托人</text><text x="295" y="430" font-size="24" fill="#5e6b78">设定目标、提供资源</text><text x="295" y="470" font-size="24" fill="#5e6b78">但难以持续观察</text>
+      <rect x="625" y="250" width="350" height="320" rx="30" fill="#f4e3d4"/><text x="800" y="345" font-size="38" font-weight="700" fill="#17324d">代理人</text><text x="800" y="400" font-size="24" fill="#5e6b78">掌握行动与具体信息</text><text x="800" y="445" font-size="24" fill="#5e6b78">自身目标不完全相同</text><rect x="690" y="480" width="220" height="55" rx="27" fill="#d97736"/><text x="800" y="517" font-size="22" fill="white">信息优势</text>
+      <rect x="1130" y="300" width="350" height="220" rx="30" fill="#e7eadf"/><text x="1305" y="378" font-size="38" font-weight="700" fill="#17324d">结果承担者</text><text x="1305" y="430" font-size="24" fill="#5e6b78">股东、客户、公众</text><text x="1305" y="470" font-size="24" fill="#5e6b78">收益与损失可能外溢</text>
+    </g>
+    <path d="M470 350H610" stroke="#2f6b8a" stroke-width="7" marker-end="url(#a)"/><text x="540" y="325" text-anchor="middle" font-size="22" fill="#2f6b8a">合同与授权</text>
+    <path d="M975 350H1115" stroke="#2f6b8a" stroke-width="7" marker-end="url(#a)"/><text x="1045" y="325" text-anchor="middle" font-size="22" fill="#2f6b8a">行动与产出</text>
+    <path d="M800 590C800 735 340 740 295 535" fill="none" stroke="#b64b4b" stroke-width="6" stroke-dasharray="16 12" marker-end="url(#r)"/><text x="550" y="720" text-anchor="middle" font-size="24" fill="#b64b4b">努力难观察，指标可能被操纵</text>
+    <path d="M800 590C800 735 1260 740 1305 535" fill="none" stroke="#b64b4b" stroke-width="6" stroke-dasharray="16 12" marker-end="url(#r)"/><text x="1050" y="720" text-anchor="middle" font-size="24" fill="#b64b4b">风险可被转嫁，道德风险出现</text>
+  </g>
+</svg>

@@ -8,8 +8,10 @@
 | [《步步争先》](how-to-win-in-a-winner-take-all-world/) | 复合能力、数据思维与职业选择 | 5 篇已完成 |
 | [《个人品牌打造》](personal-brand-building/) | 定位、产品、流量、营销与交付 | 7 篇已完成 |
 | [《做难而正确的事》](fall-in-love-with-the-problem-not-the-solution/) | 问题验证、产品市场契合、增长、团队与退出 | 7 篇已完成 |
+| [《低风险创业》](low-risk-entrepreneurship/) | 需求洞察、MVP、反脆弱、团队、口碑与指数增长 | 7 篇已完成 |
 | [《细节：如何轻松影响他人》](the-small-big/) | 社会影响、行为设计、说服伦理与决策偏差 | 7 篇已完成 |
 | [《茅台传》](maotai-biography/) | 企业史、传统工艺、品牌战略、渠道与消费心智 | 9 篇已完成 |
+| [《刷新：重新发现商业与未来》](hit-refresh/) | 领导力、组织文化、云转型、生态合作与科技责任 | 8 篇已完成 |
 
 [返回项目首页](../../README.md)
 

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="110" y="100" font-family="Arial,'PingFang SC',sans-serif" font-size="48" font-weight="700" fill="#243447">怎样给生活加入“可承受的不确定性”？</text>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <rect x="110" y="210" width="960" height="500" rx="38" fill="#DCEAE5" stroke="#567C73" stroke-width="4"/>
+    <text x="590" y="295" text-anchor="middle" font-size="40" font-weight="700" fill="#28594D">安全底盘 · 80%</text>
+    <g font-size="28" fill="#40554F"><text x="220" y="390">• 基本收入与生活支出</text><text x="220" y="455">• 睡眠、健康与家庭责任</text><text x="220" y="520">• 核心技能与稳定交付</text><text x="220" y="585">• 不押上生存资本</text></g>
+    <rect x="1130" y="210" width="360" height="500" rx="38" fill="#E7B56D"/>
+    <text x="1310" y="295" text-anchor="middle" font-size="40" font-weight="700" fill="#5F3B12">试验仓 · 20%</text>
+    <g font-size="27" fill="#5F3B12"><text x="1200" y="390">小项目</text><text x="1200" y="455">新连接</text><text x="1200" y="520">公开作品</text><text x="1200" y="585">跨界尝试</text></g>
+    <rect x="380" y="760" width="840" height="80" rx="20" fill="#243447"/>
+    <text x="800" y="811" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF">试验标准：损失封顶 · 周期较短 · 反馈真实 · 成功可加码</text>
+  </g>
+</svg>

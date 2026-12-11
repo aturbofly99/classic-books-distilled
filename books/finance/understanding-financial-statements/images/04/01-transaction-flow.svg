@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0b1020"/>
+  <text x="400" y="48" text-anchor="middle" fill="#f8fafc" font-size="25" font-weight="700">一笔交易怎样穿过三张报表</text>
+  <rect x="45" y="90" width="710" height="285" rx="18" fill="#121a2b" stroke="#334155" stroke-width="2"/>
+  <text x="130" y="130" text-anchor="middle" fill="#f8fafc" font-size="17" font-weight="700">交易</text><text x="330" y="130" text-anchor="middle" fill="#60a5fa" font-size="17" font-weight="700">资产负债表</text><text x="510" y="130" text-anchor="middle" fill="#34d399" font-size="17" font-weight="700">利润表</text><text x="680" y="130" text-anchor="middle" fill="#f59e0b" font-size="17" font-weight="700">现金流量表</text>
+  <g fill="#cbd5e1" font-size="14" text-anchor="middle" font-family="sans-serif">
+    <text x="130" y="185">股东投入</text><text x="330" y="185">现金↑ 权益↑</text><text x="510" y="185">不变</text><text x="680" y="185">融资流入</text>
+    <text x="130" y="235">赊销商品</text><text x="330" y="235">应收↑ 存货↓</text><text x="510" y="235">收入与利润↑</text><text x="680" y="235">暂不变</text>
+    <text x="130" y="285">购买设备</text><text x="330" y="285">现金↓ 固资↑</text><text x="510" y="285">未来逐期折旧</text><text x="680" y="285">投资流出</text>
+    <text x="130" y="335">客户回款</text><text x="330" y="335">现金↑ 应收↓</text><text x="510" y="335">不再确认利润</text><text x="680" y="335">经营流入</text>
+  </g>
+  <path d="M225 145V355M420 145V355M595 145V355" stroke="#334155"/>
+</svg>

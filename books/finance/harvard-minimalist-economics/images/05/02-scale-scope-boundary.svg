@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <text x="90" y="105" font-size="54" font-weight="700" fill="#17324d">扩张同时创造效率与复杂度</text>
+    <text x="92" y="155" font-size="25" fill="#5e6b78">最优边界不是最大规模，而是新增协同仍超过新增协调成本</text>
+    <line x1="180" y1="700" x2="1430" y2="700" stroke="#17324d" stroke-width="5"/><line x1="180" y1="700" x2="180" y2="220" stroke="#17324d" stroke-width="5"/>
+    <text x="1400" y="755" text-anchor="end" font-size="25" fill="#5e6b78">规模 / 业务范围</text><text x="110" y="250" transform="rotate(-90 110 250)" font-size="25" fill="#5e6b78">单位成本与组织负担</text>
+    <path d="M230 300C470 430 690 610 820 610C1010 600 1190 420 1380 260" fill="none" stroke="#2d7d6e" stroke-width="11"/>
+    <path d="M230 290C480 330 700 420 820 500C1010 630 1190 675 1380 690" fill="none" stroke="#2f6b8a" stroke-width="11"/>
+    <path d="M230 650C500 640 690 560 820 460C1020 305 1200 260 1380 235" fill="none" stroke="#b64b4b" stroke-width="11"/>
+    <circle cx="820" cy="610" r="22" fill="#d97736"/><line x1="820" y1="610" x2="820" y2="700" stroke="#d97736" stroke-width="5" stroke-dasharray="14 10"/>
+    <rect x="665" y="740" width="310" height="70" rx="35" fill="#d97736"/><text x="820" y="786" text-anchor="middle" font-size="27" font-weight="700" fill="white">可持续边界</text>
+    <g font-size="24"><line x1="1060" y1="275" x2="1120" y2="275" stroke="#b64b4b" stroke-width="10"/><text x="1140" y="284" fill="#5e6b78">协调复杂度上升</text><line x1="1060" y1="330" x2="1120" y2="330" stroke="#2f6b8a" stroke-width="10"/><text x="1140" y="339" fill="#5e6b78">固定成本被摊薄</text><line x1="1060" y1="385" x2="1120" y2="385" stroke="#2d7d6e" stroke-width="10"/><text x="1140" y="394" fill="#5e6b78">总成本先降后升</text></g>
+  </g>
+</svg>

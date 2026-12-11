@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <text x="100" y="105" font-size="48" font-weight="700" fill="#152238" font-family="Arial,'PingFang SC',sans-serif">护城河需要三角验证</text>
+  <text x="100" y="155" font-size="24" fill="#5C6675" font-family="Arial,'PingFang SC',sans-serif">涨价测试只是入口，持续证据必须来自三个方向</text>
+  <polygon points="800,205 1280,690 320,690" fill="#E8EEF0" stroke="#3B6E8F" stroke-width="6"/>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <circle cx="800" cy="255" r="135" fill="#DDE9EE" stroke="#3B6E8F" stroke-width="3"/><text x="800" y="240" font-size="32" font-weight="700" fill="#152238">客户行为</text><text x="800" y="285" font-size="22" fill="#5C6675">复购与留存未恶化</text>
+    <circle cx="400" cy="650" r="135" fill="#DCEBE5" stroke="#2C7A6B" stroke-width="3"/><text x="400" y="635" font-size="32" font-weight="700" fill="#152238">单位经济</text><text x="400" y="680" font-size="22" fill="#5C6675">现金与资本回报</text>
+    <circle cx="1200" cy="650" r="135" fill="#F0E6D2" stroke="#B58A45" stroke-width="3"/><text x="1200" y="635" font-size="32" font-weight="700" fill="#152238">复制难度</text><text x="1200" y="680" font-size="22" fill="#5C6675">对手难以绕开</text>
+    <circle cx="800" cy="525" r="125" fill="#152238"/><text x="800" y="515" font-size="39" font-weight="700" fill="#F7F4EC">可持续优势</text><text x="800" y="565" font-size="22" fill="#BFD3DF">三项同时成立</text>
+  </g>
+</svg>

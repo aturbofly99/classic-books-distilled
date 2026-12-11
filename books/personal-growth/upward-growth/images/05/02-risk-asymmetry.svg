@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="110" y="100" font-family="Arial,'PingFang SC',sans-serif" font-size="48" font-weight="700" fill="#243447">同样使用杠杆，风险结构并不相同</text>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <rect x="120" y="205" width="610" height="520" rx="34" fill="#F5DED7"/>
+    <text x="425" y="290" text-anchor="middle" font-size="38" font-weight="700" fill="#8B3A3A">集中风险</text>
+    <g font-size="28" fill="#6F2C2C"><text x="220" y="385">• 收入绑定一个雇主</text><text x="220" y="450">• 资产集中在一套房或一地</text><text x="220" y="515">• 融资贵、期限短</text><text x="220" y="580">• 下跌时可能被迫退出</text><text x="220" y="645">• 损失直接影响生活</text></g>
+    <rect x="870" y="205" width="610" height="520" rx="34" fill="#DCEAE5"/>
+    <text x="1175" y="290" text-anchor="middle" font-size="38" font-weight="700" fill="#28594D">分散与隔离</text>
+    <g font-size="28" fill="#28594D"><text x="970" y="385">• 多资产、多地区配置</text><text x="970" y="450">• 抵押物与稳定现金流</text><text x="970" y="515">• 融资便宜、期限更长</text><text x="970" y="580">• 法律实体隔离部分损失</text><text x="970" y="645">• 有能力等待周期恢复</text></g>
+    <rect x="350" y="775" width="900" height="78" rx="20" fill="#243447"/><text x="800" y="825" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF">不要复制杠杆倍数；先检查融资条件、损失上限与退出权</text>
+  </g>
+</svg>

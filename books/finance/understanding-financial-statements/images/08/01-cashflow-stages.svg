@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0b1020"/>
+  <text x="400" y="48" text-anchor="middle" fill="#f8fafc" font-size="25" font-weight="700">现金流正负号要结合企业阶段</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="40" y="100" width="170" height="260" rx="16" fill="#172033" stroke="#60a5fa" stroke-width="3"/><text x="125" y="145" fill="#60a5fa" font-size="19" font-weight="700">早期投入</text><text x="125" y="195" fill="#cbd5e1" font-size="15">经营 −</text><text x="125" y="230" fill="#cbd5e1" font-size="15">投资 −</text><text x="125" y="265" fill="#34d399" font-size="15">融资 +</text><text x="125" y="315" fill="#94a3b8" font-size="13">验证模式与融资耐力</text>
+    <rect x="225" y="100" width="170" height="260" rx="16" fill="#172033" stroke="#34d399" stroke-width="3"/><text x="310" y="145" fill="#34d399" font-size="19" font-weight="700">健康扩张</text><text x="310" y="195" fill="#34d399" font-size="15">经营 +</text><text x="310" y="230" fill="#cbd5e1" font-size="15">投资 −</text><text x="310" y="265" fill="#cbd5e1" font-size="15">融资 ±</text><text x="310" y="315" fill="#94a3b8" font-size="13">造血支持有纪律扩张</text>
+    <rect x="410" y="100" width="170" height="260" rx="16" fill="#172033" stroke="#f59e0b" stroke-width="3"/><text x="495" y="145" fill="#f59e0b" font-size="19" font-weight="700">成熟回收</text><text x="495" y="195" fill="#34d399" font-size="15">经营 +</text><text x="495" y="230" fill="#cbd5e1" font-size="15">投资 ±</text><text x="495" y="265" fill="#cbd5e1" font-size="15">融资 −</text><text x="495" y="315" fill="#94a3b8" font-size="13">还债、分红或回购</text>
+    <rect x="595" y="100" width="165" height="260" rx="16" fill="#172033" stroke="#fb7185" stroke-width="3"/><text x="678" y="145" fill="#fb7185" font-size="19" font-weight="700">危机求生</text><text x="678" y="195" fill="#fb7185" font-size="15">经营 −</text><text x="678" y="230" fill="#f59e0b" font-size="15">投资 +</text><text x="678" y="265" fill="#34d399" font-size="15">融资 +</text><text x="678" y="315" fill="#94a3b8" font-size="13">变卖资产并依赖输血</text>
+  </g>
+  <text x="400" y="410" text-anchor="middle" fill="#94a3b8" font-size="15">组合只能提出假设，还需验证现金来源、规模与持续性</text>
+</svg>

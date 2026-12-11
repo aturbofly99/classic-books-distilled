@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0b1020"/>
+  <text x="400" y="50" text-anchor="middle" fill="#f8fafc" font-size="25" font-weight="700">资产负债表：钱去了哪里，从哪里来</text>
+  <rect x="55" y="95" width="300" height="270" rx="20" fill="#172033" stroke="#60a5fa" stroke-width="3"/>
+  <text x="205" y="140" text-anchor="middle" fill="#60a5fa" font-size="22" font-weight="700">资产｜资源去向</text>
+  <text x="205" y="190" text-anchor="middle" fill="#e2e8f0" font-size="17">流动资产</text><text x="205" y="220" text-anchor="middle" fill="#94a3b8" font-size="14">现金 · 应收 · 存货</text>
+  <text x="205" y="270" text-anchor="middle" fill="#e2e8f0" font-size="17">非流动资产</text><text x="205" y="300" text-anchor="middle" fill="#94a3b8" font-size="14">固定资产 · 投资 · 无形资产</text>
+  <text x="400" y="235" text-anchor="middle" fill="#f8fafc" font-size="34" font-weight="700">=</text>
+  <rect x="445" y="95" width="300" height="270" rx="20" fill="#172033" stroke="#34d399" stroke-width="3"/>
+  <text x="595" y="140" text-anchor="middle" fill="#34d399" font-size="22" font-weight="700">负债 + 权益｜资金来源</text>
+  <text x="595" y="190" text-anchor="middle" fill="#e2e8f0" font-size="17">债权人资金</text><text x="595" y="220" text-anchor="middle" fill="#94a3b8" font-size="14">短期负债 · 长期负债</text>
+  <text x="595" y="270" text-anchor="middle" fill="#e2e8f0" font-size="17">股东资金</text><text x="595" y="300" text-anchor="middle" fill="#94a3b8" font-size="14">股本 · 公积 · 留存收益</text>
+  <text x="400" y="410" text-anchor="middle" fill="#f59e0b" font-size="16">恒等式说明来源与去向完整，不说明资产一定优质</text>
+</svg>

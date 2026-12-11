@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">强中央的两条治理路径</title>
+  <desc id="desc">中央协调和干预能够快速解决冲突，但若日常规则缺乏可信度，地方问题可能不断回到中央；稳定的契约与监督能减少重复干预。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2 2 L10 6 L2 10" fill="none" stroke="#475569" stroke-width="2"/></marker>
+    <style>
+      .bg{fill:#f7f8fb}.title{font:700 52px -apple-system,BlinkMacSystemFont,'Noto Sans CJK SC',sans-serif;fill:#172033}.sub{font:28px -apple-system,BlinkMacSystemFont,'Noto Sans CJK SC',sans-serif;fill:#475569}.box{fill:#fff;stroke:#cbd5e1;stroke-width:3;rx:22}.power{fill:#e7efff;stroke:#5680d4}.risk{fill:#fff0e9;stroke:#dd7a50}.rule{fill:#e3f5ef;stroke:#369476}.txt{font:700 34px -apple-system,BlinkMacSystemFont,'Noto Sans CJK SC',sans-serif;fill:#172033}.small{font:26px -apple-system,BlinkMacSystemFont,'Noto Sans CJK SC',sans-serif;fill:#475569}.line{fill:none;stroke:#475569;stroke-width:4;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="900"/>
+  <text class="title" x="90" y="110">强中央的能力，也会暴露规则的缺口</text>
+  <text class="sub" x="92" y="164">依据李光耀对乌坎事件、地方腐败与合同执行的讨论重构</text>
+  <rect class="box power" x="95" y="280" width="360" height="220"/>
+  <text class="txt" x="145" y="350">中央协调能力</text><text class="small" x="145" y="405">动员、改革、纠偏</text><text class="small" x="145" y="447">处理突发冲突</text>
+  <rect class="box risk" x="625" y="245" width="370" height="210"/>
+  <text class="txt" x="675" y="315">逐案上级介入</text><text class="small" x="675" y="370">可解决眼前问题</text><text class="small" x="675" y="410">却难保证每次兑现</text>
+  <rect class="box rule" x="625" y="545" width="370" height="210"/>
+  <text class="txt" x="675" y="615">建立日常规则</text><text class="small" x="675" y="670">契约、监督、救济</text><text class="small" x="675" y="710">跨越个人与任期</text>
+  <rect class="box risk" x="1165" y="245" width="345" height="210"/>
+  <text class="txt" x="1215" y="315">地方代理问题</text><text class="small" x="1215" y="370">关系与腐败反复</text><text class="small" x="1215" y="410">侵蚀长期信任</text>
+  <rect class="box rule" x="1165" y="545" width="345" height="210"/>
+  <text class="txt" x="1215" y="615">可信的预期</text><text class="small" x="1215" y="670">居民和企业更敢</text><text class="small" x="1215" y="710">作长期决定</text>
+  <path class="line" d="M455 345 H615"/><path class="line" d="M455 455 C510 545 545 630 615 650"/><path class="line" d="M995 350 H1155"/><path class="line" d="M995 650 H1155"/>
+  <text class="small" x="91" y="835">图中的两条路径可以并存；关键问题是纠偏能否转化为可预期的制度。</text>
+</svg>

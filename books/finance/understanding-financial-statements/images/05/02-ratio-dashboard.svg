@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0b1020"/>
+  <text x="400" y="48" text-anchor="middle" fill="#f8fafc" font-size="25" font-weight="700">财务比率不是答案，而是四组问题</text>
+  <g font-family="sans-serif">
+    <rect x="55" y="90" width="320" height="125" rx="16" fill="#172033" stroke="#60a5fa" stroke-width="3"/><text x="90" y="130" fill="#60a5fa" font-size="20" font-weight="700">盈利能力</text><text x="90" y="165" fill="#cbd5e1" font-size="15">每元收入、资产、资本赚多少？</text><text x="90" y="192" fill="#94a3b8" font-size="13">毛利率 · 净利率 · 资产报酬率</text>
+    <rect x="425" y="90" width="320" height="125" rx="16" fill="#172033" stroke="#34d399" stroke-width="3"/><text x="460" y="130" fill="#34d399" font-size="20" font-weight="700">营运能力</text><text x="460" y="165" fill="#cbd5e1" font-size="15">资产转成收入的速度多快？</text><text x="460" y="192" fill="#94a3b8" font-size="13">应收 · 存货 · 总资产周转</text>
+    <rect x="55" y="245" width="320" height="125" rx="16" fill="#172033" stroke="#f59e0b" stroke-width="3"/><text x="90" y="285" fill="#f59e0b" font-size="20" font-weight="700">短期偿债</text><text x="90" y="320" fill="#cbd5e1" font-size="15">近期资产能否覆盖近期义务？</text><text x="90" y="347" fill="#94a3b8" font-size="13">流动比率 · 速动比率 · 经营现金</text>
+    <rect x="425" y="245" width="320" height="125" rx="16" fill="#172033" stroke="#fb7185" stroke-width="3"/><text x="460" y="285" fill="#fb7185" font-size="20" font-weight="700">长期偿债</text><text x="460" y="320" fill="#cbd5e1" font-size="15">债务规模、期限与利息可承受吗？</text><text x="460" y="347" fill="#94a3b8" font-size="13">负债率 · 利息保障 · 到期结构</text>
+  </g>
+</svg>

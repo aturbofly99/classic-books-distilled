@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0b1020"/>
+  <defs><marker id="e" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/></marker></defs>
+  <text x="400" y="48" text-anchor="middle" fill="#f8fafc" font-size="25" font-weight="700">利润高于现金时，沿差异寻找原因</text>
+  <rect x="275" y="85" width="250" height="80" rx="16" fill="#172033" stroke="#f59e0b" stroke-width="3"/><text x="400" y="120" text-anchor="middle" fill="#f59e0b" font-size="19" font-weight="700">净利润 ＞ 经营现金流</text><text x="400" y="145" text-anchor="middle" fill="#cbd5e1" font-size="13">先看营运资本与非现金项目</text>
+  <rect x="45" y="245" width="200" height="125" rx="16" fill="#172033" stroke="#60a5fa" stroke-width="3"/><text x="145" y="285" text-anchor="middle" fill="#60a5fa" font-size="18" font-weight="700">应收增加</text><text x="145" y="320" text-anchor="middle" fill="#cbd5e1" font-size="14">增长还是回款恶化？</text><text x="145" y="347" text-anchor="middle" fill="#94a3b8" font-size="12">查客户、账龄、坏账</text>
+  <rect x="300" y="245" width="200" height="125" rx="16" fill="#172033" stroke="#34d399" stroke-width="3"/><text x="400" y="285" text-anchor="middle" fill="#34d399" font-size="18" font-weight="700">存货增加</text><text x="400" y="320" text-anchor="middle" fill="#cbd5e1" font-size="14">备货还是滞销？</text><text x="400" y="347" text-anchor="middle" fill="#94a3b8" font-size="12">查周转、跌价与订单</text>
+  <rect x="555" y="245" width="200" height="125" rx="16" fill="#172033" stroke="#fb7185" stroke-width="3"/><text x="655" y="285" text-anchor="middle" fill="#fb7185" font-size="18" font-weight="700">非现金与应付</text><text x="655" y="320" text-anchor="middle" fill="#cbd5e1" font-size="14">折旧、减值、占款变化</text><text x="655" y="347" text-anchor="middle" fill="#94a3b8" font-size="12">查可持续性与反转</text>
+  <path d="M400 165V205M400 205L145 240M400 205V240M400 205L655 240" stroke="#94a3b8" stroke-width="3" fill="none" marker-end="url(#e)"/>
+  <text x="400" y="418" text-anchor="middle" fill="#f87171" font-size="15">差异不是罪证；无法解释、持续扩大且难以回收，才是风险</text>
+</svg>

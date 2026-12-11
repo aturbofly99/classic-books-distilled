@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <text x="100" y="105" font-size="48" font-weight="700" fill="#152238" font-family="Arial,'PingFang SC',sans-serif">主动选股前，先检验机会成本</text>
+  <text x="100" y="155" font-size="24" fill="#5C6675" font-family="Arial,'PingFang SC',sans-serif">喜欢研究不等于应该把全部财务目标押在研究上</text>
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#3B6E8F"/></marker></defs>
+  <g stroke="#3B6E8F" stroke-width="5" fill="none" marker-end="url(#a)"><path d="M800 315 V390 H450 V455"/><path d="M800 390 H1150 V455"/><path d="M450 605 V690"/><path d="M1150 605 V690"/></g>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <rect x="500" y="205" width="600" height="110" rx="28" fill="#152238"/><text x="800" y="275" font-size="32" font-weight="700" fill="#F7F4EC">能否长期读财报、记录并证伪？</text>
+    <text x="545" y="375" font-size="24" fill="#2C7A6B">能</text><text x="1055" y="375" font-size="24" fill="#B84B4B">不能 / 不愿</text>
+    <rect x="210" y="455" width="480" height="150" rx="26" fill="#DCEBE5" stroke="#2C7A6B" stroke-width="3"/><text x="450" y="515" font-size="30" font-weight="700" fill="#152238">是否有可验证能力圈？</text><text x="450" y="560" font-size="21" fill="#5C6675">并能承受长期偏离基准</text>
+    <rect x="910" y="455" width="480" height="150" rx="26" fill="#DDE9EE" stroke="#3B6E8F" stroke-width="3"/><text x="1150" y="515" font-size="30" font-weight="700" fill="#152238">广泛分散、低成本</text><text x="1150" y="560" font-size="21" fill="#5C6675">把时间留给工作与生活</text>
+    <rect x="210" y="690" width="480" height="120" rx="26" fill="#F0E6D2"/><text x="450" y="740" font-size="29" font-weight="700" fill="#152238">核心—卫星或主动组合</text><text x="450" y="780" font-size="21" fill="#5C6675">仓位服从证据与风险</text>
+    <rect x="910" y="690" width="480" height="120" rx="26" fill="#E8E2F0"/><text x="1150" y="740" font-size="29" font-weight="700" fill="#152238">指数 / 多资产配置</text><text x="1150" y="780" font-size="21" fill="#5C6675">定期再平衡与费用控制</text>
+  </g>
+</svg>

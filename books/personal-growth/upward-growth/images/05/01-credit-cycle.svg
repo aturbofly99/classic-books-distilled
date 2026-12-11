@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="110" y="100" font-family="Arial,'PingFang SC',sans-serif" font-size="48" font-weight="700" fill="#243447">信用周期：同一套反馈，方向相反</text>
+  <defs><marker id="g" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#567C73"/></marker><marker id="r" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#B65C54"/></marker></defs>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <text x="800" y="190" font-size="32" font-weight="700" fill="#28594D">上行：抵押物与信心互相强化</text>
+    <g fill="#DCEAE5" stroke="#567C73" stroke-width="3"><rect x="100" y="245" width="260" height="105" rx="22"/><rect x="480" y="245" width="260" height="105" rx="22"/><rect x="860" y="245" width="260" height="105" rx="22"/><rect x="1240" y="245" width="260" height="105" rx="22"/></g>
+    <g font-size="26" fill="#28594D"><text x="230" y="308">信贷扩张</text><text x="610" y="308">投资与需求增加</text><text x="990" y="308">收入与资产上涨</text><text x="1370" y="308">更易继续借款</text></g>
+    <g stroke="#567C73" stroke-width="5" marker-end="url(#g)"><path d="M362 297H468"/><path d="M742 297H848"/><path d="M1122 297H1228"/></g>
+    <text x="800" y="510" font-size="32" font-weight="700" fill="#8B3A3A">下行：现金流与抵押物同步恶化</text>
+    <g fill="#F5DED7" stroke="#B65C54" stroke-width="3"><rect x="100" y="565" width="260" height="105" rx="22"/><rect x="480" y="565" width="260" height="105" rx="22"/><rect x="860" y="565" width="260" height="105" rx="22"/><rect x="1240" y="565" width="260" height="105" rx="22"/></g>
+    <g font-size="26" fill="#6F2C2C"><text x="230" y="628">现金流不足</text><text x="610" y="628">被迫出售资产</text><text x="990" y="628">价格与抵押物缩水</text><text x="1370" y="628">信贷继续收紧</text></g>
+    <g stroke="#B65C54" stroke-width="5" marker-end="url(#r)"><path d="M362 617H468"/><path d="M742 617H848"/><path d="M1122 617H1228"/></g>
+    <rect x="340" y="755" width="920" height="82" rx="20" fill="#243447"/><text x="800" y="807" font-size="28" font-weight="700" fill="#FFFFFF">债务常是冲击放大器，但不是所有危机的唯一源头</text>
+  </g>
+</svg>

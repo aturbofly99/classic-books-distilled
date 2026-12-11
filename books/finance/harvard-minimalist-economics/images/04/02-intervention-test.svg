@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#17324d"/></marker></defs>
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <text x="90" y="105" font-size="54" font-weight="700" fill="#17324d">干预不是单边判断，而是双重比较</text>
+    <text x="92" y="155" font-size="25" fill="#5e6b78">存在市场失败，只证明需要寻找工具，不证明任何工具都会成功</text>
+    <g text-anchor="middle">
+      <rect x="105" y="250" width="540" height="350" rx="32" fill="#f1d9d7"/>
+      <text x="375" y="325" font-size="38" font-weight="700" fill="#8f3333">不干预的损失</text>
+      <text x="375" y="395" font-size="26" fill="#5e6b78">外部性 · 公共品不足</text><text x="375" y="445" font-size="26" fill="#5e6b78">信息不对称 · 市场势力</text><text x="375" y="495" font-size="26" fill="#5e6b78">产权不清 · 交易成本</text>
+      <rect x="955" y="250" width="540" height="350" rx="32" fill="#f4e3d4"/>
+      <text x="1225" y="325" font-size="38" font-weight="700" fill="#a65321">干预的成本</text>
+      <text x="1225" y="395" font-size="26" fill="#5e6b78">信息不足 · 执行成本</text><text x="1225" y="445" font-size="26" fill="#5e6b78">寻租俘获 · 指标扭曲</text><text x="1225" y="495" font-size="26" fill="#5e6b78">僵化标准 · 退出困难</text>
+    </g>
+    <path d="M665 425H935" stroke="#17324d" stroke-width="8" marker-end="url(#a)"/>
+    <text x="800" y="392" text-anchor="middle" font-size="25" fill="#17324d">比较可行制度</text>
+    <rect x="420" y="690" width="760" height="110" rx="30" fill="#17324d"/>
+    <text x="800" y="738" text-anchor="middle" font-size="28" font-weight="700" fill="white">选择净改善最大、可纠错、可退出的方案</text>
+    <text x="800" y="777" text-anchor="middle" font-size="22" fill="#dce8f3">税、补贴、产权、披露、公共供给或保持现状</text>
+    <path d="M375 600C375 670 610 700 610 680" fill="none" stroke="#2f6b8a" stroke-width="6"/><path d="M1225 600C1225 670 990 700 990 680" fill="none" stroke="#2f6b8a" stroke-width="6"/>
+  </g>
+</svg>

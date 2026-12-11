@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="110" y="100" font-family="Arial,'PingFang SC',sans-serif" font-size="48" font-weight="700" fill="#243447">破局不是更用力，而是改变反馈方向</text>
+  <defs><marker id="g" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#567C73"/></marker><marker id="r" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#B65C54"/></marker></defs>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <text x="390" y="190" text-anchor="middle" font-size="32" font-weight="700" fill="#8B3A3A">困住人的负反馈</text>
+    <g fill="#F5DED7" stroke="#B65C54" stroke-width="3"><rect x="160" y="255" width="250" height="100" rx="22"/><rect x="370" y="445" width="250" height="100" rx="22"/><rect x="160" y="635" width="250" height="100" rx="22"/></g>
+    <g text-anchor="middle" font-size="26" fill="#6F2C2C"><text x="285" y="317">收入与缓冲不足</text><text x="495" y="507">只能选短期方案</text><text x="285" y="697">健康与能力受损</text></g>
+    <g stroke="#B65C54" stroke-width="5" fill="none" marker-end="url(#r)"><path d="M330 355L430 435"/><path d="M435 545L330 625"/><path d="M160 685 C40 600 40 340 150 305"/></g>
+    <text x="1170" y="190" text-anchor="middle" font-size="32" font-weight="700" fill="#28594D">外部连接后的正反馈</text>
+    <g fill="#DCEAE5" stroke="#567C73" stroke-width="3"><rect x="950" y="255" width="280" height="100" rx="22"/><rect x="1160" y="445" width="280" height="100" rx="22"/><rect x="950" y="635" width="280" height="100" rx="22"/></g>
+    <g text-anchor="middle" font-size="25" fill="#28594D"><text x="1090" y="305">资产转移 / 补救教育</text><text x="1090" y="337">新市场 / 新连接</text><text x="1300" y="507">选择与收入增加</text><text x="1090" y="697">缓冲与能力扩大</text></g>
+    <g stroke="#567C73" stroke-width="5" fill="none" marker-end="url(#g)"><path d="M1170 355L1260 435"/><path d="M1255 545L1140 625"/><path d="M950 685 C820 600 820 340 940 305"/></g>
+    <path d="M700 245V735" stroke="#C8C2B7" stroke-width="3" stroke-dasharray="12 12"/>
+  </g>
+</svg>

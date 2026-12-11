@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="110" y="105" font-family="Arial,'PingFang SC',sans-serif" font-size="48" font-weight="700" fill="#243447">什么难度最适合练习？</text>
+  <text x="110" y="160" font-family="Arial,'PingFang SC',sans-serif" font-size="25" fill="#667085">有效区间不是最痛苦，而是错误可见、反馈可用、仍能重做</text>
+  <g font-family="Arial,'PingFang SC',sans-serif">
+    <rect x="110" y="275" width="410" height="390" rx="34" fill="#E8ECF1"/>
+    <rect x="595" y="235" width="410" height="470" rx="34" fill="#DCEAE5" stroke="#567C73" stroke-width="5"/>
+    <rect x="1080" y="275" width="410" height="390" rx="34" fill="#F5DED7"/>
+    <text x="315" y="355" text-anchor="middle" font-size="38" font-weight="700" fill="#52606D">舒适重复</text>
+    <text x="800" y="325" text-anchor="middle" font-size="38" font-weight="700" fill="#28594D">可修正挑战</text>
+    <text x="1285" y="355" text-anchor="middle" font-size="38" font-weight="700" fill="#8B3A3A">失控挫败</text>
+    <g font-size="27" fill="#52606D"><text x="180" y="435">• 很少产生新错误</text><text x="180" y="485">• 结果稳定但停滞</text><text x="180" y="535">• 容易形成熟练错觉</text></g>
+    <g font-size="27" fill="#28594D"><text x="660" y="415">• 会失败，但能定位</text><text x="660" y="470">• 提示后可以重做</text><text x="660" y="525">• 下一轮只改一处</text><text x="660" y="580">• 成功率逐步提高</text></g>
+    <g font-size="27" fill="#8B3A3A"><text x="1150" y="435">• 错误过多无法归因</text><text x="1150" y="485">• 反馈变成身份威胁</text><text x="1150" y="535">• 只剩坚持或放弃</text></g>
+    <path d="M180 760 H1420" stroke="#243447" stroke-width="5"/>
+    <path d="M180 760 l18 -12 v24z" fill="#243447"/><path d="M1420 760 l-18 -12 v24z" fill="#243447"/>
+    <text x="180" y="820" font-size="24" fill="#667085">低挑战</text><text x="1420" y="820" text-anchor="end" font-size="24" fill="#667085">高挑战</text>
+  </g>
+</svg>

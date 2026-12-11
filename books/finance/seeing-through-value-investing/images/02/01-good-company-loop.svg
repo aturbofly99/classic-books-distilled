@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EC"/>
+  <text x="100" y="105" font-size="48" font-weight="700" fill="#152238" font-family="Arial,'PingFang SC',sans-serif">好公司必须闭合价值循环</text>
+  <text x="100" y="155" font-size="24" fill="#5C6675" font-family="Arial,'PingFang SC',sans-serif">标签不是护城河，能重复运行的机制才是</text>
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#3B6E8F"/></marker></defs>
+  <g fill="none" stroke="#3B6E8F" stroke-width="5" marker-end="url(#a)"><path d="M550 270 C760 160 980 190 1090 340"/><path d="M1150 430 C1110 640 930 715 750 670"/><path d="M640 650 C430 610 390 460 470 345"/></g>
+  <g font-family="Arial,'PingFang SC',sans-serif" text-anchor="middle">
+    <circle cx="500" cy="300" r="145" fill="#DDE9EE" stroke="#3B6E8F" stroke-width="3"/><text x="500" y="285" font-size="34" font-weight="700" fill="#152238">真实需求</text><text x="500" y="335" font-size="22" fill="#5C6675">复购 · 付费 · 替代</text>
+    <circle cx="1130" cy="390" r="145" fill="#F0E6D2" stroke="#B58A45" stroke-width="3"/><text x="1130" y="375" font-size="34" font-weight="700" fill="#152238">竞争优势</text><text x="1130" y="425" font-size="22" fill="#5C6675">品牌 · 成本 · 转换</text>
+    <circle cx="720" cy="670" r="145" fill="#DCEBE5" stroke="#2C7A6B" stroke-width="3"/><text x="720" y="655" font-size="34" font-weight="700" fill="#152238">现金回报</text><text x="720" y="705" font-size="22" fill="#5C6675">利润 · 周转 · 现金</text>
+    <circle cx="800" cy="430" r="130" fill="#152238"/><text x="800" y="420" font-size="38" font-weight="700" fill="#F7F4EC">组织能力</text><text x="800" y="470" font-size="22" fill="#BFD3DF">维护并更新循环</text>
+  </g>
+</svg>

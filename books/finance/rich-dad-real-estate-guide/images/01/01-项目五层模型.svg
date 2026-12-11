@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+  <title id="t">房地产投资的五层项目模型</title><desc id="d">从市场需求、物业资产、日常运营、资本结构到退出路径，五层共同决定项目成败。</desc>
+  <rect width="1600" height="900" fill="#f7f3ea"/><text x="800" y="82" text-anchor="middle" font-size="44" font-weight="700" fill="#263238">房子只是载体，项目由五层共同成立</text>
+  <g font-size="30" text-anchor="middle" fill="#263238"><rect x="240" y="160" width="1120" height="105" rx="22" fill="#d8e8ef"/><text x="800" y="225">1　需求：谁使用、为什么付费、能持续多久</text><rect x="300" y="285" width="1000" height="105" rx="22" fill="#c5dde8"/><text x="800" y="350">2　资产：产权、位置、建筑、用途、改造潜力</text><rect x="360" y="410" width="880" height="105" rx="22" fill="#afd0de"/><text x="800" y="475">3　运营：获客、租约、收款、维护、费用</text><rect x="420" y="535" width="760" height="105" rx="22" fill="#f0d7b2"/><text x="800" y="600">4　资本：债务、权益、期限、储备</text><rect x="480" y="660" width="640" height="105" rx="22" fill="#e5bd91"/><text x="800" y="725">5　退出：持有、再融资、分拆、出售</text></g>
+  <text x="800" y="835" text-anchor="middle" font-size="28" fill="#7a442b">任何一层只靠想象，整项投资就只是故事</text>
+</svg>
