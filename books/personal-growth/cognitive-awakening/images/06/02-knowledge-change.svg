@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect width="1600" height="900" fill="#0B1020"/>
+  <text x="100" y="95" fill="#F4F7FB" font-size="46" font-family="Arial,'PingFang SC'" font-weight="700">知道很多，不等于改变发生</text>
+  <g font-family="Arial,'PingFang SC'" text-anchor="middle">
+    <path d="M180 220H1420L1240 370H360Z" fill="#172238" stroke="#62A8FF" stroke-width="3"/><text x="800" y="305" fill="#62A8FF" font-size="34" font-weight="700">学习量：读过、听过、收藏过</text>
+    <path d="M360 390H1240L1100 530H500Z" fill="#211E35" stroke="#B692FF" stroke-width="3"/><text x="800" y="475" fill="#B692FF" font-size="34" font-weight="700">思考量：解释、比较、形成假设</text>
+    <path d="M500 550H1100L985 680H615Z" fill="#2A251B" stroke="#FFB35C" stroke-width="3"/><text x="800" y="630" fill="#FFB35C" font-size="34" font-weight="700">行动量：作品、测试、真实使用</text>
+    <path d="M615 700H985L900 820H700Z" fill="#183047" stroke="#5BD6A2" stroke-width="4"/><text x="800" y="770" fill="#5BD6A2" font-size="34" font-weight="700">改变量</text>
+    <text x="800" y="865" fill="#F4F7FB" font-size="26">价值顺序：改变量 ＞ 行动量 ＞ 思考量 ＞ 学习量</text>
+  </g></svg>

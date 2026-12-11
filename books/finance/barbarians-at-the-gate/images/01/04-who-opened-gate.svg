@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#171717"/>
+  <text x="110" y="110" fill="#b68a52" font-size="25" font-family="PingFang SC, sans-serif" letter-spacing="4">WHO OPENED THE GATE?</text>
+  <text x="110" y="175" fill="#f4ead8" font-size="52" font-weight="700" font-family="PingFang SC, sans-serif">真正的“野蛮人”，不只站在门外</text>
+  <g font-family="PingFang SC, sans-serif" text-anchor="middle">
+    <polygon points="800,285 360,690 1240,690" fill="#211f1c" stroke="#554431" stroke-width="3"/>
+    <circle cx="800" cy="405" r="112" fill="#3b3024" stroke="#b68a52" stroke-width="4"/>
+    <text x="800" y="388" fill="#fff0d7" font-size="33" font-weight="700">目标公司</text><text x="800" y="434" fill="#c7b298" font-size="22">现金流 · 信息 · 控制权</text>
+    <circle cx="800" cy="270" r="98" fill="#47231d" stroke="#d35b47" stroke-width="4"/>
+    <text x="800" y="258" fill="#fff0e8" font-size="29">内部管理层</text><text x="800" y="296" fill="#efb2a5" font-size="20">控制信息，追求控制权</text>
+    <circle cx="330" cy="705" r="98" fill="#2a2825" stroke="#b68a52" stroke-width="4"/>
+    <text x="330" y="693" fill="#fff0d7" font-size="29">外部收购者</text><text x="330" y="731" fill="#cbb697" font-size="20">承担债务，重估资产</text>
+    <circle cx="1270" cy="705" r="98" fill="#2a2825" stroke="#b68a52" stroke-width="4"/>
+    <text x="1270" y="693" fill="#fff0d7" font-size="29">华尔街中介</text><text x="1270" y="731" fill="#cbb697" font-size="20">从规模与复杂度获利</text>
+    <text x="800" y="835" fill="#d9c9b7" font-size="27">判断标准：谁控制信息？谁承担风险？谁决定价格？谁获得收益？</text>
+  </g>
+</svg>

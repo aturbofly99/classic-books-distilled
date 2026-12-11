@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f4ec"/>
+  <text x="100" y="95" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#17324d">分税制之后：收入向上集中，事务仍在地方落地</text>
+  <rect x="110" y="190" width="390" height="180" rx="24" fill="#17324d"/>
+  <text x="305" y="255" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="700" fill="white">中央财政能力增强</text>
+  <text x="305" y="305" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22" fill="#dfe9ef">宏观调控 · 全国项目</text>
+  <text x="305" y="340" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22" fill="#dfe9ef">跨地区再分配</text>
+  <rect x="605" y="190" width="390" height="180" rx="24" fill="#d96c4b"/>
+  <text x="800" y="255" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="700" fill="white">地方支出责任庞大</text>
+  <text x="800" y="305" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22" fill="#fff3ee">教育医疗 · 社保治安</text>
+  <text x="800" y="340" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22" fill="#fff3ee">招商建设 · 环保治理</text>
+  <rect x="1100" y="190" width="390" height="180" rx="24" fill="#5c8d7e"/>
+  <text x="1295" y="255" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="700" fill="white">地区税基差异巨大</text>
+  <text x="1295" y="305" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22" fill="#eff8f4">产业与人口集聚</text>
+  <text x="1295" y="340" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22" fill="#eff8f4">流入地强、流出地弱</text>
+  <path d="M305 370V480M800 370V480M1295 370V480" stroke="#8a98a3" stroke-width="5"/>
+  <rect x="180" y="485" width="1240" height="95" rx="24" fill="#ffffff" stroke="#b8c5cf" stroke-width="3"/>
+  <text x="800" y="543" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700" fill="#17324d">纵向不平衡 + 横向不平衡</text>
+  <path d="M800 580V660" stroke="#8a98a3" stroke-width="5"/>
+  <rect x="115" y="675" width="410" height="125" rx="22" fill="#f0dfb9"/>
+  <rect x="595" y="675" width="410" height="125" rx="22" fill="#dce9e4"/>
+  <rect x="1075" y="675" width="410" height="125" rx="22" fill="#f4d7ce"/>
+  <text x="320" y="727" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="700" fill="#77551f">转移支付</text>
+  <text x="320" y="767" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#77551f">维持服务，也带来控制与自主难题</text>
+  <text x="800" y="727" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="700" fill="#285b4c">土地与非税收入</text>
+  <text x="800" y="767" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#285b4c">金额大、可支配，但波动强</text>
+  <text x="1280" y="727" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="700" fill="#8f3f2c">融资与项目扩张</text>
+  <text x="1280" y="767" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#8f3f2c">把未来资源提前到今天</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#68717d"/></marker></defs>
+  <rect width="1600" height="900" fill="#f6f2e9"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="100" y="105" font-size="48" font-weight="700" fill="#222831">一笔陋规交易，谁获益，谁买单？</text>
+    <text x="100" y="155" font-size="24" fill="#68717d">交易双方局部双赢，成本由没有进入交易的第三方承担</text>
+    <circle cx="800" cy="420" r="140" fill="#222831"/>
+    <text x="800" y="405" text-anchor="middle" font-size="35" font-weight="700" fill="#fff">隐蔽交易</text><text x="800" y="452" text-anchor="middle" font-size="23" fill="#dfe4e8">礼物 · 通融 · 保护</text>
+    <g text-anchor="middle"><g transform="translate(170 255)"><rect width="350" height="205" rx="30" fill="#355c7d"/><text x="175" y="70" font-size="32" font-weight="700" fill="#fff">下级 / 办事者</text><text x="175" y="120" font-size="22" fill="#dce7ef">获得安全与通行</text><text x="175" y="155" font-size="22" fill="#dce7ef">降低被挑错风险</text></g><g transform="translate(1080 255)"><rect width="350" height="205" rx="30" fill="#6d5b7b"/><text x="175" y="70" font-size="32" font-weight="700" fill="#fff">上级 / 裁量者</text><text x="175" y="120" font-size="22" fill="#e7dfea">获得财物与忠诚</text><text x="175" y="155" font-size="22" fill="#e7dfea">维持关系网络</text></g><g transform="translate(535 650)"><rect width="530" height="150" rx="30" fill="#a34f55"/><text x="265" y="60" font-size="32" font-weight="700" fill="#fff">百姓 · 国库 · 圈外竞争者</text><text x="265" y="108" font-size="22" fill="#f3dfe1">承担加收、挤占与不公平机会</text></g></g>
+    <path d="M520 355 C620 320 665 335 695 360" fill="none" stroke="#68717d" stroke-width="6" marker-end="url(#a)"/><text x="610" y="305" text-anchor="middle" font-size="22" fill="#68717d">送礼、服从</text>
+    <path d="M1080 410 C980 455 940 455 915 450" fill="none" stroke="#68717d" stroke-width="6" marker-end="url(#a)"/><text x="1000" y="505" text-anchor="middle" font-size="22" fill="#68717d">通融、保护</text>
+    <path d="M735 555 C700 605 700 625 720 650" fill="none" stroke="#a34f55" stroke-width="6" marker-end="url(#a)"/><path d="M865 555 C900 605 900 625 880 650" fill="none" stroke="#a34f55" stroke-width="6" marker-end="url(#a)"/>
+    <text x="800" y="615" text-anchor="middle" font-size="22" fill="#a34f55">外部化成本</text>
+    <text x="800" y="860" text-anchor="middle" font-size="26" font-weight="700" fill="#222831">只看交易双方：提高效率　把第三方算进来：转嫁损失</text>
+  </g>
+</svg>

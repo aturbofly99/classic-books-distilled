@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect width="1600" height="900" fill="#0B1020"/>
+  <text x="100" y="95" fill="#F4F7FB" font-size="46" font-family="Arial,'PingFang SC'" font-weight="700">成长发生在舒适区边缘</text>
+  <g font-family="Arial,'PingFang SC'">
+    <circle cx="800" cy="480" r="330" fill="#241B2A" stroke="#FF6B7A" stroke-width="4"/><circle cx="800" cy="480" r="235" fill="#183047" stroke="#5BD6A2" stroke-width="6"/><circle cx="800" cy="480" r="125" fill="#172238" stroke="#62A8FF" stroke-width="4"/>
+    <text x="800" y="455" text-anchor="middle" fill="#62A8FF" font-size="34" font-weight="700">舒适区</text><text x="800" y="500" text-anchor="middle" fill="#F4F7FB" font-size="23">熟练、低错误、低增长</text>
+    <text x="800" y="300" text-anchor="middle" fill="#5BD6A2" font-size="36" font-weight="700">拉伸区</text><text x="800" y="345" text-anchor="middle" fill="#F4F7FB" font-size="23">需要专注 · 错误可理解 · 努力后能完成</text>
+    <text x="800" y="765" text-anchor="middle" fill="#FF6B7A" font-size="36" font-weight="700">困难区</text><text x="800" y="810" text-anchor="middle" fill="#F4F7FB" font-size="23">错误太多 · 无从调整 · 容易放弃</text>
+    <rect x="90" y="290" width="310" height="320" rx="28" fill="#121A2B"/><text x="245" y="355" text-anchor="middle" fill="#A7B2C5" font-size="25">调整难度的旋钮</text><text x="135" y="420" fill="#F4F7FB" font-size="24">• 拆小任务</text><text x="135" y="470" fill="#F4F7FB" font-size="24">• 缩短一轮</text><text x="135" y="520" fill="#F4F7FB" font-size="24">• 增加示例</text><text x="135" y="570" fill="#F4F7FB" font-size="24">• 寻求反馈</text>
+    <rect x="1200" y="290" width="310" height="320" rx="28" fill="#121A2B"/><text x="1355" y="355" text-anchor="middle" fill="#5BD6A2" font-size="25">判断信号</text><text x="1245" y="420" fill="#F4F7FB" font-size="24">能指出错误</text><text x="1245" y="470" fill="#F4F7FB" font-size="24">能看到进步</text><text x="1245" y="520" fill="#F4F7FB" font-size="24">仍需集中注意</text><text x="1245" y="570" fill="#F4F7FB" font-size="24">愿意再来一轮</text>
+  </g></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#171717"/>
+  <text x="110" y="110" fill="#b68a52" font-size="25" font-family="PingFang SC, sans-serif" letter-spacing="4">TWO STORIES, ONE LOW PRICE</text>
+  <text x="110" y="175" fill="#f4ead8" font-size="52" font-weight="700" font-family="PingFang SC, sans-serif">“被低估”，还是“没有经营好”？</text>
+  <g font-family="PingFang SC, sans-serif">
+    <rect x="110" y="275" width="640" height="430" rx="25" fill="#211f1c" stroke="#635039" stroke-width="2"/>
+    <text x="430" y="338" text-anchor="middle" fill="#e4c58d" font-size="31" font-weight="700">管理层的叙事</text>
+    <text x="180" y="415" fill="#eee4d6" font-size="28">优秀品牌</text><text x="180" y="483" fill="#eee4d6" font-size="28">稳定现金流</text><text x="180" y="551" fill="#eee4d6" font-size="28">市场短视</text>
+    <text x="430" y="640" text-anchor="middle" fill="#b68a52" font-size="34">公司只是暂时被误解</text>
+    <g fill="#b68a52"><circle cx="150" cy="405" r="8"/><circle cx="150" cy="473" r="8"/><circle cx="150" cy="541" r="8"/></g>
+    <rect x="850" y="275" width="640" height="430" rx="25" fill="#241b1a" stroke="#7a3d34" stroke-width="2"/>
+    <text x="1170" y="338" text-anchor="middle" fill="#ef9d8d" font-size="31" font-weight="700">收购者的叙事</text>
+    <text x="920" y="415" fill="#eee4d6" font-size="28">资产可拆分</text><text x="920" y="483" fill="#eee4d6" font-size="28">成本可削减</text><text x="920" y="551" fill="#eee4d6" font-size="28">治理有折价</text>
+    <text x="1170" y="640" text-anchor="middle" fill="#df725e" font-size="34">控制权本身具有价值</text>
+    <g fill="#d35b47"><circle cx="890" cy="405" r="8"/><circle cx="890" cy="473" r="8"/><circle cx="890" cy="541" r="8"/></g>
+    <rect x="560" y="742" width="480" height="76" rx="38" fill="#3e3023" stroke="#b68a52" stroke-width="2"/>
+    <text x="800" y="790" text-anchor="middle" fill="#fff0d7" font-size="29">同一低股价，通向两种责任判断</text>
+  </g>
+</svg>

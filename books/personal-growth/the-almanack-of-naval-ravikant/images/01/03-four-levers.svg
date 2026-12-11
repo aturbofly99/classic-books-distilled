@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">四种杠杆的差异</title>
+  <desc id="desc">矩阵比较劳动力、资本、代码和媒体是否需要许可，以及复制成本高低。</desc>
+  <defs><linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#08131d"/></linearGradient></defs>
+  <rect width="1600" height="900" fill="url(#bg3)"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="100" y="105" fill="#f8fafc" font-size="52" font-weight="700">四种杠杆：许可门槛与复制成本</text>
+    <text x="100" y="155" fill="#94a3b8" font-size="25">代码与媒体让个人先创造、后寻找受众，但并没有消除竞争与平台依赖</text>
+
+    <line x1="250" y1="710" x2="1450" y2="710" stroke="#64748b" stroke-width="3"/>
+    <path d="M1450 710l-18-10v20z" fill="#64748b"/>
+    <text x="850" y="790" text-anchor="middle" fill="#cbd5e1" font-size="27">复制成本：高  →  低</text>
+    <line x1="250" y1="710" x2="250" y2="215" stroke="#64748b" stroke-width="3"/>
+    <path d="M250 215l-10 18h20z" fill="#64748b"/>
+    <text x="115" y="470" transform="rotate(-90 115 470)" text-anchor="middle" fill="#cbd5e1" font-size="27">外部许可：少  →  多</text>
+
+    <line x1="850" y1="230" x2="850" y2="710" stroke="#334155" stroke-width="2" stroke-dasharray="9 9"/>
+    <line x1="250" y1="465" x2="1450" y2="465" stroke="#334155" stroke-width="2" stroke-dasharray="9 9"/>
+
+    <rect x="360" y="285" width="310" height="160" rx="26" fill="#1e293b" stroke="#60a5fa" stroke-width="3"/>
+    <text x="515" y="350" text-anchor="middle" fill="#93c5fd" font-size="35" font-weight="700">劳动力</text>
+    <text x="515" y="395" text-anchor="middle" fill="#cbd5e1" font-size="22">需要招募、管理与协作</text>
+
+    <rect x="690" y="245" width="310" height="160" rx="26" fill="#312b25" stroke="#fbbf24" stroke-width="3"/>
+    <text x="845" y="310" text-anchor="middle" fill="#fde68a" font-size="35" font-weight="700">资本</text>
+    <text x="845" y="355" text-anchor="middle" fill="#cbd5e1" font-size="22">需要信用、投资人与制度</text>
+
+    <rect x="940" y="505" width="310" height="160" rx="26" fill="#102d2e" stroke="#2dd4bf" stroke-width="3"/>
+    <text x="1095" y="570" text-anchor="middle" fill="#5eead4" font-size="35" font-weight="700">代码</text>
+    <text x="1095" y="615" text-anchor="middle" fill="#cbd5e1" font-size="22">写一次，可服务大量用户</text>
+
+    <rect x="1200" y="475" width="300" height="160" rx="26" fill="#29233a" stroke="#a78bfa" stroke-width="3"/>
+    <text x="1350" y="540" text-anchor="middle" fill="#c4b5fd" font-size="35" font-weight="700">媒体</text>
+    <text x="1350" y="585" text-anchor="middle" fill="#cbd5e1" font-size="22">创作一次，可反复传播</text>
+
+    <rect x="330" y="745" width="1140" height="85" rx="42" fill="#271c25" stroke="#fb7185" stroke-width="2"/>
+    <text x="900" y="798" text-anchor="middle" fill="#fecdd3" font-size="24">“无需许可”不等于没有门槛：注意力、平台规则、算力、数据与赢家通吃仍会限制个人</text>
+  </g>
+</svg>

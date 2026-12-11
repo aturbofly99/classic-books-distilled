@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f6f2e9"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="100" y="105" font-size="48" font-weight="700" fill="#222831">使用“潜规则”框架前，先做边界检查</text>
+    <text x="100" y="155" font-size="24" fill="#68717d">一个好概念若解释一切，就会失去辨识力</text>
+    <g transform="translate(100 235)"><rect width="660" height="500" rx="32" fill="#fff" stroke="#4f7c6b" stroke-width="4"/><text x="330" y="75" text-anchor="middle" font-size="35" font-weight="700" fill="#4f7c6b">适合使用</text><g font-size="25" fill="#343b44"><text x="70" y="150">✓ 实际行为与公开规则长期背离</text><text x="70" y="215">✓ 参与者知道“不照做”的现实惩罚</text><text x="70" y="280">✓ 做法依靠隐蔽和关系维持</text><text x="70" y="345">✓ 造福与伤害能力明显不对称</text><text x="70" y="410">✓ 交易成本向弱者或第三方转嫁</text></g></g>
+    <g transform="translate(840 235)"><rect width="660" height="500" rx="32" fill="#fff" stroke="#a34f55" stroke-width="4"/><text x="330" y="75" text-anchor="middle" font-size="35" font-weight="700" fill="#a34f55">谨慎或不适用</text><g font-size="25" fill="#343b44"><text x="70" y="150">✕ 仅仅是未成文的良性协作惯例</text><text x="70" y="215">✕ 只有一次违规，没有稳定预期</text><text x="70" y="280">✕ 用个案推断整个时代的频率</text><text x="70" y="345">✕ 忽略跨朝代、跨组织的结构差异</text><text x="70" y="410">✕ 把所有行为都还原成物质利益</text></g></g>
+    <rect x="300" y="785" width="1000" height="80" rx="40" fill="#222831"/>
+    <text x="800" y="836" text-anchor="middle" font-size="29" font-weight="700" fill="#fff">先比较权力、退出、监督与信息渠道，再做历史类比</text>
+  </g>
+</svg>

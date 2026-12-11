@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#526b7d"/></marker></defs>
+  <rect width="1600" height="900" fill="#f6f3ea"/>
+  <text x="100" y="95" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#23384d">愿景不是订单，必须经过行动与反馈</text>
+  <g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+    <rect x="600" y="155" width="400" height="120" rx="25" fill="#4c6f91"/><text x="800" y="210" text-anchor="middle" font-size="31" font-weight="700" fill="white">清晰愿景</text><text x="800" y="248" text-anchor="middle" font-size="21" fill="#eaf2f8">定义阶段结果与服务对象</text>
+    <path d="M1000 215C1170 225 1250 310 1275 390" fill="none" stroke="#526b7d" stroke-width="7" marker-end="url(#a)"/>
+    <rect x="1080" y="405" width="400" height="120" rx="25" fill="#6f8264"/><text x="1280" y="460" text-anchor="middle" font-size="31" font-weight="700" fill="white">高效行动</text><text x="1280" y="498" text-anchor="middle" font-size="21" fill="#edf5e8">交付、练习、接触真实市场</text>
+    <path d="M1280 525C1260 665 1130 730 1000 745" fill="none" stroke="#526b7d" stroke-width="7" marker-end="url(#a)"/>
+    <rect x="600" y="690" width="400" height="120" rx="25" fill="#a6664b"/><text x="800" y="745" text-anchor="middle" font-size="31" font-weight="700" fill="white">事实反馈</text><text x="800" y="783" text-anchor="middle" font-size="21" fill="#fff0e9">需求、成本、结果、风险</text>
+    <path d="M600 750C425 730 340 640 325 540" fill="none" stroke="#526b7d" stroke-width="7" marker-end="url(#a)"/>
+    <rect x="120" y="405" width="400" height="120" rx="25" fill="#8a6a91"/><text x="320" y="460" text-anchor="middle" font-size="31" font-weight="700" fill="white">更新判断</text><text x="320" y="498" text-anchor="middle" font-size="21" fill="#f6edf8">保留有效动作，修正路径</text>
+    <path d="M320 405C355 290 470 225 600 215" fill="none" stroke="#526b7d" stroke-width="7" marker-end="url(#a)"/>
+    <circle cx="800" cy="470" r="120" fill="#ffffff" stroke="#d2c8b7" stroke-width="4"/><text x="800" y="455" text-anchor="middle" font-size="27" font-weight="700" fill="#23384d">信念的合理作用</text><text x="800" y="500" text-anchor="middle" font-size="21" fill="#526b7d">维持尝试，不取消纠错</text>
+  </g>
+</svg>

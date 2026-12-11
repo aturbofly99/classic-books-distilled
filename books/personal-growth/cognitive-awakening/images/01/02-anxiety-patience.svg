@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="currentColor"/></marker></defs><rect width="1600" height="900" fill="#0B1020"/>
+  <text x="100" y="95" fill="#F4F7FB" font-size="46" font-family="Arial,'PingFang SC'" font-weight="700">同一份压力，可以进入两种循环</text>
+  <g font-family="Arial,'PingFang SC'">
+    <rect x="90" y="170" width="680" height="610" rx="32" fill="#121A2B"/><text x="430" y="230" text-anchor="middle" fill="#FF6B7A" font-size="36" font-weight="700">焦虑循环</text>
+    <g fill="#241B2A" stroke="#FF6B7A" stroke-width="2"><rect x="170" y="290" width="520" height="80" rx="18"/><rect x="170" y="420" width="520" height="80" rx="18"/><rect x="170" y="550" width="520" height="80" rx="18"/><rect x="170" y="680" width="520" height="70" rx="18"/></g>
+    <g fill="#F4F7FB" font-size="27" text-anchor="middle"><text x="430" y="340">目标过多 + 期待立刻见效</text><text x="430" y="470">注意力被结果和比较占满</text><text x="430" y="600">行动减少，转向即时安慰</text><text x="430" y="725">进展更少 → 更焦虑</text></g>
+    <g stroke="#FF6B7A" stroke-width="4" fill="none" color="#FF6B7A" marker-end="url(#a)"><path d="M430 370v45"/><path d="M430 500v45"/><path d="M430 630v45"/></g>
+    <rect x="830" y="170" width="680" height="610" rx="32" fill="#121A2B"/><text x="1170" y="230" text-anchor="middle" fill="#5BD6A2" font-size="36" font-weight="700">耐心循环</text>
+    <g fill="#142A28" stroke="#5BD6A2" stroke-width="2"><rect x="910" y="290" width="520" height="80" rx="18"/><rect x="910" y="420" width="520" height="80" rx="18"/><rect x="910" y="550" width="520" height="80" rx="18"/><rect x="910" y="680" width="520" height="70" rx="18"/></g>
+    <g fill="#F4F7FB" font-size="27" text-anchor="middle"><text x="1170" y="340">只选一个阶段目标</text><text x="1170" y="470">把下一步缩小并写清</text><text x="1170" y="600">从行动获取微小反馈</text><text x="1170" y="725">校正后重复 → 积累</text></g>
+    <g stroke="#5BD6A2" stroke-width="4" fill="none" color="#5BD6A2" marker-end="url(#a)"><path d="M1170 370v45"/><path d="M1170 500v45"/><path d="M1170 630v45"/></g>
+  </g>
+</svg>

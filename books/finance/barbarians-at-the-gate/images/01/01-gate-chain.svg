@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#171717"/>
+  <text x="110" y="110" fill="#b68a52" font-size="25" font-family="PingFang SC, sans-serif" letter-spacing="4">RJR NABISCO · 治理失效链</text>
+  <text x="110" y="175" fill="#f4ead8" font-size="52" font-weight="700" font-family="PingFang SC, sans-serif">帝国的大门，如何从内部被打开</text>
+  <text x="110" y="220" fill="#9f9a91" font-size="24" font-family="PingFang SC, sans-serif">不是一次突然袭击，而是一条逐步积累的因果链</text>
+  <line x1="175" y1="465" x2="1425" y2="465" stroke="#5b4936" stroke-width="5"/>
+  <g font-family="PingFang SC, sans-serif" text-anchor="middle">
+    <g><circle cx="210" cy="465" r="78" fill="#2b2926" stroke="#b68a52" stroke-width="4"/><text x="210" y="452" fill="#f4ead8" font-size="26">规模扩张</text><text x="210" y="487" fill="#aaa39a" font-size="20">组织更复杂</text></g>
+    <g><circle cx="505" cy="465" r="78" fill="#2b2926" stroke="#b68a52" stroke-width="4"/><text x="505" y="452" fill="#f4ead8" font-size="26">权力集中</text><text x="505" y="487" fill="#aaa39a" font-size="20">信息向上收拢</text></g>
+    <g><circle cx="800" cy="465" r="78" fill="#2b2926" stroke="#b68a52" stroke-width="4"/><text x="800" y="452" fill="#f4ead8" font-size="26">特权膨胀</text><text x="800" y="487" fill="#aaa39a" font-size="20">资源偏离股东</text></g>
+    <g><circle cx="1095" cy="465" r="78" fill="#2b2926" stroke="#d35b47" stroke-width="4"/><text x="1095" y="452" fill="#f4ead8" font-size="26">估值折价</text><text x="1095" y="487" fill="#d9aaa1" font-size="20">市场不再信任</text></g>
+    <g><circle cx="1390" cy="465" r="78" fill="#4a211d" stroke="#e66a53" stroke-width="4"/><text x="1390" y="452" fill="#fff3e6" font-size="26">收购窗口</text><text x="1390" y="487" fill="#f1b4a8" font-size="20">控制权被重估</text></g>
+  </g>
+  <g fill="#b68a52"><path d="M325 455h65v-18l35 28-35 28v-18h-65z"/><path d="M620 455h65v-18l35 28-35 28v-18h-65z"/><path d="M915 455h65v-18l35 28-35 28v-18h-65z"/><path d="M1210 455h65v-18l35 28-35 28v-18h-65z"/></g>
+  <rect x="110" y="670" width="1380" height="92" rx="16" fill="#221f1c" stroke="#4e4235"/>
+  <text x="800" y="727" text-anchor="middle" fill="#e5d8c5" font-size="29" font-family="PingFang SC, sans-serif">经营安全 ≠ 控制权安全：好资产 + 弱治理 + 低估值，会吸引控制权资本</text>
+  <text x="110" y="840" fill="#736d65" font-size="18" font-family="PingFang SC, sans-serif">《门口的野蛮人》系列 · 01</text>
+</svg>

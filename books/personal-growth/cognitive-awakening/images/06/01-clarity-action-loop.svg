@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#5BD6A2"/></marker></defs><rect width="1600" height="900" fill="#0B1020"/>
+  <text x="100" y="95" fill="#F4F7FB" font-size="46" font-family="Arial,'PingFang SC'" font-weight="700">清晰与行动互相增强</text>
+  <g font-family="Arial,'PingFang SC'" text-anchor="middle">
+    <rect x="120" y="310" width="330" height="220" rx="34" fill="#121A2B" stroke="#62A8FF" stroke-width="4"/><text x="285" y="390" fill="#62A8FF" font-size="36" font-weight="700">目标变清晰</text><text x="285" y="445" fill="#F4F7FB" font-size="24">最重要的不确定是什么？</text><text x="285" y="485" fill="#F4F7FB" font-size="24">下一步做到什么程度？</text>
+    <rect x="635" y="310" width="330" height="220" rx="34" fill="#121A2B" stroke="#FFB35C" stroke-width="4"/><text x="800" y="390" fill="#FFB35C" font-size="36" font-weight="700">小步行动</text><text x="800" y="445" fill="#F4F7FB" font-size="24">低成本进入现实</text><text x="800" y="485" fill="#F4F7FB" font-size="24">不是等完整答案</text>
+    <rect x="1150" y="310" width="330" height="220" rx="34" fill="#121A2B" stroke="#5BD6A2" stroke-width="4"/><text x="1315" y="390" fill="#5BD6A2" font-size="36" font-weight="700">获得反馈</text><text x="1315" y="445" fill="#F4F7FB" font-size="24">哪里成立？哪里错误？</text><text x="1315" y="485" fill="#F4F7FB" font-size="24">继续、调整或停止</text>
+    <g stroke="#5BD6A2" stroke-width="6" fill="none" marker-end="url(#a)"><path d="M460 420h160"/><path d="M975 420h160"/><path d="M1315 550c0 240-1030 240-1030 0"/></g>
+    <text x="800" y="725" fill="#5BD6A2" font-size="30" font-weight="700">反馈减少下一轮不确定 → 行动越来越容易启动</text>
+  </g></svg>

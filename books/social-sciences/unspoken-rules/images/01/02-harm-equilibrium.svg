@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#68717d"/></marker></defs>
+  <rect width="1600" height="900" fill="#f6f2e9"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="100" y="105" font-size="48" font-weight="700" fill="#222831">从合法伤害权到“第二等公平”</text>
+    <text x="100" y="155" font-size="24" fill="#68717d">可怕的不是一次索取，而是索取变成稳定、可预测、可复制的循环</text>
+    <g transform="translate(105 270)"><rect width="300" height="190" rx="26" fill="#355c7d"/><text x="150" y="76" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">裁量空间</text><text x="150" y="125" text-anchor="middle" font-size="22" fill="#dce7ef">准或不准 · 快或慢</text><text x="150" y="158" text-anchor="middle" font-size="22" fill="#dce7ef">轻处或重处</text></g>
+    <g transform="translate(475 270)"><rect width="300" height="190" rx="26" fill="#a34f55"/><text x="150" y="76" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">伤害可定价</text><text x="150" y="125" text-anchor="middle" font-size="22" fill="#f3dfe1">当事人花钱</text><text x="150" y="158" text-anchor="middle" font-size="22" fill="#f3dfe1">购买正常待遇</text></g>
+    <g transform="translate(845 270)"><rect width="300" height="190" rx="26" fill="#c17c3a"/><text x="150" y="76" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">反抗成本高</text><text x="150" y="125" text-anchor="middle" font-size="22" fill="#fae7d3">申诉昂贵 · 成功率低</text><text x="150" y="158" text-anchor="middle" font-size="22" fill="#fae7d3">出头者可能受罚</text></g>
+    <g transform="translate(1215 270)"><rect width="280" height="190" rx="26" fill="#4f7c6b"/><text x="140" y="76" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">固定“尺寸”</text><text x="140" y="125" text-anchor="middle" font-size="22" fill="#ddede7">侵害变得可预测</text><text x="140" y="158" text-anchor="middle" font-size="22" fill="#ddede7">双方冲突减少</text></g>
+    <path d="M405 365 H465" stroke="#68717d" stroke-width="6" marker-end="url(#a)"/><path d="M775 365 H835" stroke="#68717d" stroke-width="6" marker-end="url(#a)"/><path d="M1145 365 H1205" stroke="#68717d" stroke-width="6" marker-end="url(#a)"/>
+    <path d="M1355 475 C1355 655 260 655 260 475" fill="none" stroke="#68717d" stroke-width="5" stroke-dasharray="14 12" marker-end="url(#a)"/>
+    <rect x="410" y="600" width="780" height="125" rx="30" fill="#fff" stroke="#d8cdbb" stroke-width="3"/>
+    <text x="800" y="655" text-anchor="middle" font-size="32" font-weight="700" fill="#222831">第二等公平 = 给不公定一个可承受的价格</text>
+    <text x="800" y="700" text-anchor="middle" font-size="23" fill="#68717d">它减少任意伤害，也让侵害获得更长寿命</text>
+    <text x="800" y="815" text-anchor="middle" font-size="24" fill="#68717d">稳定 ≠ 正当　沉默 ≠ 同意　可预测 ≠ 公平</text>
+  </g>
+</svg>

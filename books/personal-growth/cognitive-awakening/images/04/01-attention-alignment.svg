@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#A7B2C5"/></marker></defs><rect width="1600" height="900" fill="#0B1020"/>
+  <text x="100" y="95" fill="#F4F7FB" font-size="46" font-family="Arial,'PingFang SC'" font-weight="700">专注：让身体、感受、目标和反馈重新对齐</text>
+  <g font-family="Arial,'PingFang SC'">
+    <rect x="100" y="200" width="570" height="550" rx="34" fill="#121A2B"/><text x="385" y="270" text-anchor="middle" fill="#FF6B7A" font-size="36" font-weight="700">身心分离</text>
+    <circle cx="270" cy="430" r="105" fill="#241B2A" stroke="#FF6B7A" stroke-width="3"/><text x="270" y="420" text-anchor="middle" fill="#F4F7FB" font-size="28">身体</text><text x="270" y="460" text-anchor="middle" fill="#A7B2C5" font-size="22">正在写报告</text>
+    <circle cx="500" cy="570" r="105" fill="#241B2A" stroke="#FFB35C" stroke-width="3"/><text x="500" y="560" text-anchor="middle" fill="#F4F7FB" font-size="28">感受</text><text x="500" y="600" text-anchor="middle" fill="#A7B2C5" font-size="22">担心未来评价</text>
+    <path d="M330 510L440 490" stroke="#FF6B7A" stroke-width="4" stroke-dasharray="12 10"/>
+    <path d="M705 475h180" stroke="#A7B2C5" stroke-width="5" marker-end="url(#a)"/><text x="795" y="440" text-anchor="middle" fill="#5BD6A2" font-size="24">用身体感受返回当下</text>
+    <rect x="930" y="200" width="570" height="550" rx="34" fill="#121A2B"/><text x="1215" y="270" text-anchor="middle" fill="#5BD6A2" font-size="36" font-weight="700">身心合一</text>
+    <circle cx="1215" cy="475" r="190" fill="#183047" stroke="#5BD6A2" stroke-width="4"/><text x="1215" y="405" text-anchor="middle" fill="#F4F7FB" font-size="28">身体在行动</text><text x="1215" y="455" text-anchor="middle" fill="#F4F7FB" font-size="28">感受在过程</text><text x="1215" y="505" text-anchor="middle" fill="#F4F7FB" font-size="28">目标在眼前</text><text x="1215" y="555" text-anchor="middle" fill="#F4F7FB" font-size="28">反馈在当下</text><text x="1215" y="625" text-anchor="middle" fill="#5BD6A2" font-size="24">行动本身开始提供满足</text>
+  </g></svg>

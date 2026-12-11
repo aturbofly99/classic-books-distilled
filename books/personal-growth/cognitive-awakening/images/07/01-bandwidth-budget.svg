@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect width="1600" height="900" fill="#0B1020"/>
+  <text x="100" y="95" fill="#F4F7FB" font-size="46" font-family="Arial,'PingFang SC'" font-weight="700">心智带宽是一份有限预算</text>
+  <g font-family="Arial,'PingFang SC'">
+    <text x="120" y="205" fill="#FF6B7A" font-size="32" font-weight="700">过载状态</text><rect x="120" y="245" width="1360" height="150" rx="25" fill="#121A2B"/>
+    <rect x="130" y="255" width="430" height="130" rx="18" fill="#4A2230"/><rect x="570" y="255" width="360" height="130" rx="18" fill="#3D2B22"/><rect x="940" y="255" width="300" height="130" rx="18" fill="#28213D"/><rect x="1250" y="255" width="220" height="130" rx="18" fill="#183047"/>
+    <g fill="#F4F7FB" font-size="25" text-anchor="middle"><text x="345" y="330">紧迫稀缺</text><text x="750" y="330">未决任务</text><text x="1090" y="330">情绪反刍</text><text x="1360" y="330">可用判断</text></g>
+    <text x="120" y="505" fill="#5BD6A2" font-size="32" font-weight="700">恢复状态</text><rect x="120" y="545" width="1360" height="150" rx="25" fill="#121A2B"/>
+    <rect x="130" y="555" width="250" height="130" rx="18" fill="#4A2230"/><rect x="390" y="555" width="250" height="130" rx="18" fill="#3D2B22"/><rect x="650" y="555" width="220" height="130" rx="18" fill="#28213D"/><rect x="880" y="555" width="590" height="130" rx="18" fill="#183047" stroke="#5BD6A2" stroke-width="3"/>
+    <g fill="#F4F7FB" font-size="25" text-anchor="middle"><text x="255" y="630">必要压力</text><text x="515" y="630">单一重点</text><text x="760" y="630">可容纳情绪</text><text x="1175" y="630">计划 · 自控 · 长期选择</text></g>
+    <text x="800" y="790" text-anchor="middle" fill="#A7B2C5" font-size="27">外部化任务、减少目标、延迟不可逆决定、求助，都在释放带宽</text>
+  </g></svg>

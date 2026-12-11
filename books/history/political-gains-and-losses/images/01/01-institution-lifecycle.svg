@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#536a7b"/></marker></defs>
+  <rect width="1600" height="900" fill="#f7f2e8"/>
+  <text x="100" y="95" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#243b53">判断制度得失，要看完整生命周期</text>
+  <text x="100" y="140" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="23" fill="#657786">同一机制在不同阶段可能先是答案，后来成为问题</text>
+  <g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+    <rect x="95" y="270" width="290" height="230" rx="25" fill="#315b7d"/><text x="240" y="345" text-anchor="middle" font-size="30" font-weight="700" fill="white">现实难题</text><text x="240" y="400" text-anchor="middle" font-size="21" fill="#e5eef5">战争、土地、人口</text><text x="240" y="438" text-anchor="middle" font-size="21" fill="#e5eef5">信息、财政、继承</text>
+    <path d="M385 385H490" stroke="#536a7b" stroke-width="7" marker-end="url(#a)"/>
+    <rect x="505" y="270" width="290" height="230" rx="25" fill="#b56b45"/><text x="650" y="345" text-anchor="middle" font-size="30" font-weight="700" fill="white">制度回应</text><text x="650" y="400" text-anchor="middle" font-size="21" fill="#fff1e8">建立职位和流程</text><text x="650" y="438" text-anchor="middle" font-size="21" fill="#fff1e8">分配权力与负担</text>
+    <path d="M795 385H900" stroke="#536a7b" stroke-width="7" marker-end="url(#a)"/>
+    <rect x="915" y="270" width="290" height="230" rx="25" fill="#557f6d"/><text x="1060" y="345" text-anchor="middle" font-size="30" font-weight="700" fill="white">形成收益</text><text x="1060" y="400" text-anchor="middle" font-size="21" fill="#ecf6f1">秩序、效率、开放</text><text x="1060" y="438" text-anchor="middle" font-size="21" fill="#ecf6f1">稳定、动员、整合</text>
+    <path d="M1205 385H1310" stroke="#536a7b" stroke-width="7" marker-end="url(#a)"/>
+    <rect x="1325" y="270" width="190" height="230" rx="25" fill="#8f4b4b"/><text x="1420" y="345" text-anchor="middle" font-size="30" font-weight="700" fill="white">环境变化</text><text x="1420" y="400" text-anchor="middle" font-size="20" fill="#faecec">条件松动</text><text x="1420" y="438" text-anchor="middle" font-size="20" fill="#faecec">积习与变形</text>
+    <path d="M1420 500C1420 690 1110 700 900 700" fill="none" stroke="#8f4b4b" stroke-width="7" marker-end="url(#a)"/>
+    <rect x="350" y="625" width="535" height="145" rx="25" fill="#ffffff" stroke="#8f4b4b" stroke-width="4"/><text x="617" y="685" text-anchor="middle" font-size="30" font-weight="700" fill="#8f4b4b">原来的“得”转化为新的“失”</text><text x="617" y="728" text-anchor="middle" font-size="21" fill="#657786">改革的对象不是古人的动机，而是已经变化的条件</text>
+  </g>
+</svg>

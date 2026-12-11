@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#49637a"/></marker></defs>
+  <rect width="1600" height="900" fill="#f7f4ec"/>
+  <text x="100" y="95" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#17324d">土地金融：用未来城市为今天融资</text>
+  <g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+    <rect x="610" y="160" width="380" height="120" rx="24" fill="#d96c4b"/><text x="800" y="215" text-anchor="middle" font-size="29" font-weight="700" fill="white">土地储备与资产注入</text><text x="800" y="252" text-anchor="middle" font-size="20" fill="#fff3ee">地方政府 / 城投公司</text>
+    <rect x="1080" y="335" width="380" height="120" rx="24" fill="#17324d"/><text x="1270" y="390" text-anchor="middle" font-size="29" font-weight="700" fill="white">银行贷款与债券</text><text x="1270" y="427" text-anchor="middle" font-size="20" fill="#dfe9ef">土地、财政与隐性信用</text>
+    <rect x="940" y="610" width="380" height="120" rx="24" fill="#5c8d7e"/><text x="1130" y="665" text-anchor="middle" font-size="29" font-weight="700" fill="white">道路、园区、地铁</text><text x="1130" y="702" text-anchor="middle" font-size="20" fill="#eff8f4">基础设施先行</text>
+    <rect x="280" y="610" width="380" height="120" rx="24" fill="#b68432"/><text x="470" y="665" text-anchor="middle" font-size="29" font-weight="700" fill="white">企业与人口进入</text><text x="470" y="702" text-anchor="middle" font-size="20" fill="#fff7e9">税基、就业与住房需求</text>
+    <rect x="140" y="335" width="380" height="120" rx="24" fill="#806594"/><text x="330" y="390" text-anchor="middle" font-size="29" font-weight="700" fill="white">土地升值与出让</text><text x="330" y="427" text-anchor="middle" font-size="20" fill="#f5edf9">偿债，并支持下一轮融资</text>
+    <path d="M990 220C1120 240 1210 275 1250 330" fill="none" stroke="#49637a" stroke-width="6" marker-end="url(#b)"/>
+    <path d="M1270 455C1280 525 1240 570 1180 605" fill="none" stroke="#49637a" stroke-width="6" marker-end="url(#b)"/>
+    <path d="M940 680H670" fill="none" stroke="#49637a" stroke-width="6" marker-end="url(#b)"/>
+    <path d="M420 610C350 560 325 515 325 460" fill="none" stroke="#49637a" stroke-width="6" marker-end="url(#b)"/>
+    <path d="M500 345C575 275 650 240 705 230" fill="none" stroke="#49637a" stroke-width="6" marker-end="url(#b)"/>
+    <rect x="585" y="385" width="430" height="120" rx="20" fill="#ffffff" stroke="#d96c4b" stroke-width="3"/>
+    <text x="800" y="432" text-anchor="middle" font-size="26" font-weight="700" fill="#8f3f2c">循环成立的隐含前提</text>
+    <text x="800" y="473" text-anchor="middle" font-size="20" fill="#617180">人口流入 · 地价上涨 · 信贷可续 · 项目有回报</text>
+    <text x="800" y="830" text-anchor="middle" font-size="22" fill="#8f3f2c">任一前提逆转，土地收入下降与再融资收紧就会互相放大</text>
+  </g>
+</svg>

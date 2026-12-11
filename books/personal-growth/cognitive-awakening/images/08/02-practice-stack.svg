@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect width="1600" height="900" fill="#0B1020"/>
+  <text x="100" y="95" fill="#F4F7FB" font-size="46" font-family="Arial,'PingFang SC'" font-weight="700">从习惯动作，到稳定觉知</text>
+  <g font-family="Arial,'PingFang SC'" text-anchor="middle">
+    <path d="M200 730H1400L1280 570H320Z" fill="#172238" stroke="#62A8FF" stroke-width="3"/><text x="800" y="655" fill="#62A8FF" font-size="34" font-weight="700">生理底座：睡眠 · 运动 · 恢复</text>
+    <path d="M320 550H1280L1160 390H440Z" fill="#211E35" stroke="#B692FF" stroke-width="3"/><text x="800" y="475" fill="#B692FF" font-size="34" font-weight="700">日常容器：自主时段 · 环境设计 · 最小行动</text>
+    <path d="M440 370H1160L1040 210H560Z" fill="#2A251B" stroke="#FFB35C" stroke-width="3"/><text x="800" y="295" fill="#FFB35C" font-size="34" font-weight="700">认知循环：输入 · 加工 · 输出 · 反馈</text>
+    <rect x="620" y="115" width="360" height="110" rx="28" fill="#183047" stroke="#5BD6A2" stroke-width="4"/><text x="800" y="185" fill="#5BD6A2" font-size="34" font-weight="700">觉知与选择</text>
+    <text x="800" y="820" fill="#F4F7FB" font-size="27">上层依赖下层：牺牲睡眠追求“自律”，会掏空整个系统</text>
+  </g></svg>

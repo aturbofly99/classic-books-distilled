@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#A7B2C5"/></marker></defs><rect width="1600" height="900" fill="#0B1020"/>
+  <text x="100" y="95" fill="#F4F7FB" font-size="46" font-family="Arial,'PingFang SC'" font-weight="700">元认知：在自动反应与行动之间插入一个回路</text>
+  <g font-family="Arial,'PingFang SC'">
+    <rect x="80" y="330" width="250" height="150" rx="28" fill="#121A2B" stroke="#FFB35C" stroke-width="3"/><text x="205" y="420" text-anchor="middle" fill="#F4F7FB" font-size="32" font-weight="700">刺激</text>
+    <path d="M340 405h150" stroke="#A7B2C5" stroke-width="5" marker-end="url(#a)"/><text x="415" y="380" text-anchor="middle" fill="#A7B2C5" font-size="22">第一反应</text>
+    <rect x="500" y="300" width="270" height="210" rx="28" fill="#241B2A" stroke="#FF6B7A" stroke-width="3"/><text x="635" y="375" text-anchor="middle" fill="#FF6B7A" font-size="32" font-weight="700">念头 / 冲动</text><text x="635" y="430" text-anchor="middle" fill="#F4F7FB" font-size="24">“马上回复”</text><text x="635" y="468" text-anchor="middle" fill="#F4F7FB" font-size="24">“先逃开再说”</text>
+    <path d="M780 405h120" stroke="#B692FF" stroke-width="6" marker-end="url(#a)"/>
+    <rect x="910" y="205" width="360" height="400" rx="34" fill="#171F35" stroke="#B692FF" stroke-width="4"/><text x="1090" y="275" text-anchor="middle" fill="#B692FF" font-size="36" font-weight="700">元认知暂停</text><text x="970" y="350" fill="#F4F7FB" font-size="25">1. 我正在想什么？</text><text x="970" y="405" fill="#F4F7FB" font-size="25">2. 这是事实还是解释？</text><text x="970" y="460" fill="#F4F7FB" font-size="25">3. 它服务于哪个目标？</text><text x="970" y="515" fill="#F4F7FB" font-size="25">4. 我要继续还是调整？</text><text x="1090" y="565" text-anchor="middle" fill="#5BD6A2" font-size="24">念头不是命令</text>
+    <path d="M1280 405h100" stroke="#A7B2C5" stroke-width="5" marker-end="url(#a)"/>
+    <rect x="1390" y="330" width="150" height="150" rx="28" fill="#183047" stroke="#5BD6A2" stroke-width="3"/><text x="1465" y="420" text-anchor="middle" fill="#F4F7FB" font-size="30" font-weight="700">选择</text>
+    <path d="M1465 500C1465 750 1090 750 1090 625" fill="none" stroke="#5BD6A2" stroke-width="4" marker-end="url(#a)"/><text x="1290" y="745" text-anchor="middle" fill="#5BD6A2" font-size="24">复盘形成下一次觉察</text>
+  </g></svg>

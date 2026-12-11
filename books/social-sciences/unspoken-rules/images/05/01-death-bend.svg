@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#68717d"/></marker></defs>
+  <rect width="1600" height="900" fill="#f6f2e9"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="100" y="105" font-size="48" font-weight="700" fill="#222831">崇祯死弯：加压何时开始制造敌人</text>
+    <text x="100" y="155" font-size="24" fill="#68717d">同一项政策跨过承受阈值后，边际效果会从正转负</text>
+    <path d="M180 700 V230 M180 700 H1450" stroke="#68717d" stroke-width="5" marker-end="url(#a)"/>
+    <text x="85" y="470" transform="rotate(-90 85 470)" text-anchor="middle" font-size="24" fill="#68717d">秩序与国家能力</text><text x="820" y="790" text-anchor="middle" font-size="24" fill="#68717d">征收与强制强度 →</text>
+    <path d="M210 650 C410 430 610 300 800 330 C970 355 1080 500 1190 650 C1260 745 1340 755 1420 740" fill="none" stroke="#355c7d" stroke-width="14" stroke-linecap="round"/>
+    <line x1="820" y1="250" x2="820" y2="700" stroke="#a34f55" stroke-width="5" stroke-dasharray="14 12"/>
+    <circle cx="820" cy="335" r="18" fill="#a34f55"/>
+    <text x="820" y="220" text-anchor="middle" font-size="28" font-weight="700" fill="#a34f55">承受阈值</text>
+    <rect x="260" y="245" width="390" height="150" rx="28" fill="#fff" stroke="#4f7c6b" stroke-width="3"/><text x="455" y="300" text-anchor="middle" font-size="29" font-weight="700" fill="#4f7c6b">阈值之前</text><text x="455" y="345" text-anchor="middle" font-size="22" fill="#68717d">税收 → 军饷 → 治安改善</text><text x="455" y="378" text-anchor="middle" font-size="22" fill="#68717d">税基可能恢复</text>
+    <rect x="980" y="245" width="430" height="150" rx="28" fill="#fff" stroke="#a34f55" stroke-width="3"/><text x="1195" y="300" text-anchor="middle" font-size="29" font-weight="700" fill="#a34f55">阈值之后</text><text x="1195" y="345" text-anchor="middle" font-size="22" fill="#68717d">加征 → 破产逃亡 → 流民</text><text x="1195" y="378" text-anchor="middle" font-size="22" fill="#68717d">镇压成本继续上升</text>
+    <g font-size="21" fill="#68717d"><text x="300" y="665">财政能力上升</text><text x="1000" y="590">顺民变成流民</text><text x="1210" y="705">税基崩塌</text></g>
+    <rect x="410" y="815" width="780" height="60" rx="30" fill="#222831"/>
+    <text x="800" y="855" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">越努力征收 → 越多人反叛 → 越需要征收</text>
+  </g>
+</svg>

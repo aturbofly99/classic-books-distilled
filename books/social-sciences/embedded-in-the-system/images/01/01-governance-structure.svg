@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#49637a"/></marker></defs>
+  <rect width="1600" height="900" fill="#f7f4ec"/>
+  <text x="100" y="95" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#17324d">中央定方向，地方把资源拧成行动</text>
+  <text x="100" y="140" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="23" fill="#617180">统一权威与分散信息并存</text>
+  <rect x="555" y="200" width="490" height="145" rx="24" fill="#17324d"/>
+  <text x="800" y="258" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="700" fill="white">中央</text>
+  <text x="800" y="305" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22" fill="#dfe9ef">方向 · 规则 · 人事 · 全国性协调</text>
+  <path d="M800 345V445" stroke="#49637a" stroke-width="6" marker-end="url(#a)"/>
+  <text x="830" y="405" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21" fill="#49637a">目标、考核、转移支付</text>
+  <rect x="555" y="455" width="490" height="155" rx="24" fill="#d96c4b"/>
+  <text x="800" y="515" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="700" fill="white">地方党委政府</text>
+  <text x="800" y="563" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22" fill="#fff4ef">本地信息 · 属地责任 · 跨部门协调</text>
+  <path d="M555 530H420" stroke="#49637a" stroke-width="5" marker-end="url(#a)"/>
+  <path d="M1045 530H1180" stroke="#49637a" stroke-width="5" marker-end="url(#a)"/>
+  <rect x="105" y="445" width="305" height="170" rx="22" fill="#dce9e4" stroke="#5c8d7e" stroke-width="3"/>
+  <text x="257" y="505" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="700" fill="#285b4c">纵向“条”</text>
+  <text x="257" y="550" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21" fill="#285b4c">部委规则 · 专业监督</text>
+  <text x="257" y="585" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21" fill="#285b4c">行业标准 · 数据上报</text>
+  <rect x="1190" y="445" width="305" height="170" rx="22" fill="#f0dfb9" stroke="#b68432" stroke-width="3"/>
+  <text x="1342" y="505" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="700" fill="#77551f">横向“块”</text>
+  <text x="1342" y="550" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21" fill="#77551f">土地 · 财政 · 审批</text>
+  <text x="1342" y="585" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21" fill="#77551f">国企 · 银行 · 基建</text>
+  <path d="M800 610V700" stroke="#49637a" stroke-width="6" marker-end="url(#a)"/>
+  <rect x="350" y="715" width="900" height="105" rx="24" fill="#ffffff" stroke="#b8c5cf" stroke-width="3"/>
+  <text x="800" y="760" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="700" fill="#17324d">执行结果：公共服务 + 招商引资 + 城市建设 + 产业组织</text>
+  <text x="800" y="798" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="20" fill="#617180">优势是协调，风险是错误也会被多种资源同时放大</text>
+</svg>

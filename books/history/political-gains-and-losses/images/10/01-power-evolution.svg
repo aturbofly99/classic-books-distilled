@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f2e8"/>
+  <text x="100" y="95" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#243b53">五朝中央政府：相权递减，权力综合点向皇帝靠拢</text>
+  <text x="100" y="140" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="23" fill="#657786">这是钱穆的主线概括，不代表各朝内部从未反复</text>
+  <g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+    <line x1="170" y1="690" x2="1430" y2="690" stroke="#9aa9b5" stroke-width="5"/>
+    <g><rect x="130" y="245" width="230" height="410" rx="24" fill="#315b7d"/><text x="245" y="305" text-anchor="middle" font-size="31" font-weight="700" fill="white">汉</text><text x="245" y="370" text-anchor="middle" font-size="23" fill="#e5eef5">丞相府较完整</text><text x="245" y="415" text-anchor="middle" font-size="21" fill="#e5eef5">皇室 / 政府</text><text x="245" y="452" text-anchor="middle" font-size="21" fill="#e5eef5">初步区分</text><text x="245" y="560" text-anchor="middle" font-size="20" fill="#f6cf94">内朝开始侵入</text></g>
+    <g><rect x="410" y="300" width="230" height="355" rx="24" fill="#557f6d"/><text x="525" y="360" text-anchor="middle" font-size="31" font-weight="700" fill="white">唐</text><text x="525" y="425" text-anchor="middle" font-size="23" fill="#ecf6f1">集体宰相</text><text x="525" y="470" text-anchor="middle" font-size="21" fill="#ecf6f1">中书拟令</text><text x="525" y="507" text-anchor="middle" font-size="21" fill="#ecf6f1">门下审核</text><text x="525" y="544" text-anchor="middle" font-size="21" fill="#ecf6f1">尚书执行</text></g>
+    <g><rect x="690" y="360" width="230" height="295" rx="24" fill="#b7924b"/><text x="805" y="420" text-anchor="middle" font-size="31" font-weight="700" fill="white">宋</text><text x="805" y="485" text-anchor="middle" font-size="23" fill="#fff7e6">相权被分割</text><text x="805" y="530" text-anchor="middle" font-size="21" fill="#fff7e6">行政 / 军事</text><text x="805" y="567" text-anchor="middle" font-size="21" fill="#fff7e6">财政分立</text></g>
+    <g><rect x="970" y="420" width="230" height="235" rx="24" fill="#b56b45"/><text x="1085" y="480" text-anchor="middle" font-size="31" font-weight="700" fill="white">明</text><text x="1085" y="545" text-anchor="middle" font-size="23" fill="#fff1e8">正式废相</text><text x="1085" y="590" text-anchor="middle" font-size="21" fill="#fff1e8">内阁事实协调</text></g>
+    <g><rect x="1250" y="475" width="230" height="180" rx="24" fill="#8f4b4b"/><text x="1365" y="535" text-anchor="middle" font-size="31" font-weight="700" fill="white">清</text><text x="1365" y="598" text-anchor="middle" font-size="22" fill="#faecec">军机处近侍中枢</text></g>
+    <text x="800" y="790" text-anchor="middle" font-size="27" font-weight="700" fill="#243b53">政府仍有复杂程序，但缺少稳定、完整、独立的最高行政首脑</text>
+  </g>
+</svg>

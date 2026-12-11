@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#A7B2C5"/></marker></defs>
+  <rect width="1600" height="900" fill="#0B1020"/>
+  <text x="100" y="95" fill="#F4F7FB" font-size="46" font-family="Arial,'PingFang SC'" font-weight="700">同一个人内部的三套控制偏好</text>
+  <text x="100" y="145" fill="#A7B2C5" font-size="24" font-family="Arial,'PingFang SC'">通俗行为模型：它们彼此交织，并非三个独立脑区</text>
+  <g font-family="Arial,'PingFang SC'">
+    <rect x="100" y="220" width="410" height="410" rx="30" fill="#121A2B" stroke="#FFB35C" stroke-width="3"/>
+    <text x="305" y="295" text-anchor="middle" fill="#FFB35C" font-size="38" font-weight="700">本能系统</text><text x="305" y="345" text-anchor="middle" fill="#F4F7FB" font-size="25">快 · 省力 · 求生</text>
+    <text x="145" y="425" fill="#A7B2C5" font-size="25">偏好</text><text x="235" y="425" fill="#F4F7FB" font-size="25">即时奖赏、确定、安全</text>
+    <text x="145" y="480" fill="#A7B2C5" font-size="25">警报</text><text x="235" y="480" fill="#F4F7FB" font-size="25">困难、耗能、未知</text>
+    <text x="145" y="550" fill="#FFB35C" font-size="24">“先轻松一点，再说。”</text>
+    <rect x="595" y="220" width="410" height="410" rx="30" fill="#121A2B" stroke="#FF6B7A" stroke-width="3"/>
+    <text x="800" y="295" text-anchor="middle" fill="#FF6B7A" font-size="38" font-weight="700">情绪系统</text><text x="800" y="345" text-anchor="middle" fill="#F4F7FB" font-size="25">快 · 关系 · 感受</text>
+    <text x="640" y="425" fill="#A7B2C5" font-size="25">偏好</text><text x="730" y="425" fill="#F4F7FB" font-size="25">愉悦、归属、被认可</text>
+    <text x="640" y="480" fill="#A7B2C5" font-size="25">警报</text><text x="730" y="480" fill="#F4F7FB" font-size="25">痛苦、拒绝、羞耻</text>
+    <text x="640" y="550" fill="#FF6B7A" font-size="24">“我现在感觉不好。”</text>
+    <rect x="1090" y="220" width="410" height="410" rx="30" fill="#121A2B" stroke="#62A8FF" stroke-width="3"/>
+    <text x="1295" y="295" text-anchor="middle" fill="#62A8FF" font-size="38" font-weight="700">理智系统</text><text x="1295" y="345" text-anchor="middle" fill="#F4F7FB" font-size="25">慢 · 计划 · 推理</text>
+    <text x="1135" y="425" fill="#A7B2C5" font-size="25">擅长</text><text x="1225" y="425" fill="#F4F7FB" font-size="25">比较、规划、延迟满足</text>
+    <text x="1135" y="480" fill="#A7B2C5" font-size="25">弱点</text><text x="1225" y="480" fill="#F4F7FB" font-size="25">耗能、慢、容易疲劳</text>
+    <text x="1135" y="550" fill="#62A8FF" font-size="24">“长期看，应该这样。”</text>
+    <path d="M305 670C500 800 1100 800 1295 670" fill="none" stroke="#A7B2C5" stroke-width="3" marker-end="url(#a)"/>
+    <text x="800" y="775" text-anchor="middle" fill="#5BD6A2" font-size="30" font-weight="700">成长：让理智设计环境，让本能和情绪愿意同行</text>
+  </g>
+</svg>

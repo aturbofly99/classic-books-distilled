@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f6f2e9"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="100" y="105" font-size="48" font-weight="700" fill="#222831">新官怎样被“再教育”</text>
+    <text x="100" y="155" font-size="24" fill="#68717d">从圣贤书与法条，进入由熟手、案例和风险构成的现实课堂</text>
+    <path d="M220 240 H1380 L1040 730 H560 Z" fill="#fff" stroke="#d8cdbb" stroke-width="4"/>
+    <path d="M220 240 H1380 L1270 400 H330 Z" fill="#355c7d"/>
+    <path d="M330 400 H1270 L1160 560 H440 Z" fill="#c17c3a"/>
+    <path d="M440 560 H1160 L1040 730 H560 Z" fill="#a34f55"/>
+    <text x="800" y="315" text-anchor="middle" font-size="34" font-weight="700" fill="#fff">第一课：按明文原则办事</text>
+    <text x="800" y="365" text-anchor="middle" font-size="23" fill="#dce7ef">忠君爱民 · 依法行政 · 公私分明</text>
+    <text x="800" y="475" text-anchor="middle" font-size="34" font-weight="700" fill="#fff">第二课：熟手展示“护官符”</text>
+    <text x="800" y="525" text-anchor="middle" font-size="23" fill="#fae7d3">谁不能碰 · 谁要照顾 · 不通融会怎样</text>
+    <text x="800" y="635" text-anchor="middle" font-size="34" font-weight="700" fill="#fff">第三课：从惩罚案例中学习</text>
+    <text x="800" y="685" text-anchor="middle" font-size="23" fill="#f3dfe1">坚持者受损 · 通融者安全 · 妥协被解释为顾全大局</text>
+    <rect x="570" y="770" width="460" height="74" rx="37" fill="#222831"/>
+    <text x="800" y="818" text-anchor="middle" font-size="29" font-weight="700" fill="#fff">留下更多“适应者”</text>
+  </g>
+</svg>

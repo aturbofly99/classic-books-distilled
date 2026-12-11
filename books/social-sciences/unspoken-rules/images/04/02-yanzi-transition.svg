@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#68717d"/></marker></defs>
+  <rect width="1600" height="900" fill="#f6f2e9"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="100" y="105" font-size="48" font-weight="700" fill="#222831">“晏氏转型”：治理怎样从服务滑向输送</text>
+    <text x="100" y="155" font-size="24" fill="#68717d">上级评价信号与百姓处境脱钩时，媚上欺下会变成职业技能</text>
+    <rect x="110" y="240" width="570" height="440" rx="32" fill="#fff" stroke="#4f7c6b" stroke-width="4"/>
+    <rect x="920" y="240" width="570" height="440" rx="32" fill="#fff" stroke="#a34f55" stroke-width="4"/>
+    <text x="395" y="320" text-anchor="middle" font-size="38" font-weight="700" fill="#4f7c6b">前型：不媚上、不欺下</text>
+    <text x="1205" y="320" text-anchor="middle" font-size="38" font-weight="700" fill="#a34f55">后型：媚上、欺下</text>
+    <g font-size="25" fill="#343b44"><text x="180" y="400">• 关闭后门，拒绝贿赂</text><text x="180" y="455">• 资源用于本地民生</text><text x="180" y="510">• 百姓少挨饿</text><text x="180" y="585" fill="#a34f55">结果：上级身边人不满意</text><text x="180" y="630" fill="#a34f55">官员得到负面评价</text></g>
+    <g font-size="25" fill="#343b44"><text x="990" y="400">• 加重征收，打开后门</text><text x="990" y="455">• 资源输送权贵网络</text><text x="990" y="510">• 百姓承担成本</text><text x="990" y="585" fill="#4f7c6b">结果：上级身边人获益</text><text x="990" y="630" fill="#4f7c6b">官员得到表扬</text></g>
+    <path d="M690 460 H910" stroke="#68717d" stroke-width="8" marker-end="url(#a)"/>
+    <text x="800" y="410" text-anchor="middle" font-size="24" font-weight="700" fill="#68717d">生存压力</text><text x="800" y="505" text-anchor="middle" font-size="22" fill="#68717d">考核、请托、关系</text>
+    <rect x="405" y="750" width="790" height="90" rx="45" fill="#222831"/>
+    <text x="800" y="808" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">谁决定前途，治理就更容易向谁负责</text>
+  </g>
+</svg>

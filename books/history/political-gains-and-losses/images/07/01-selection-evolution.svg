@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#536a7b"/></marker></defs>
+  <rect width="1600" height="900" fill="#f7f2e8"/>
+  <text x="100" y="95" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#243b53">选官制度：信息越来越标准，评价越来越窄</text>
+  <g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+    <rect x="100" y="250" width="380" height="360" rx="28" fill="#315b7d"/><text x="290" y="320" text-anchor="middle" font-size="34" font-weight="700" fill="white">察举 / 乡里评价</text><text x="290" y="395" text-anchor="middle" font-size="23" fill="#e5eef5">长期品行 · 地方声誉</text><text x="290" y="445" text-anchor="middle" font-size="23" fill="#e5eef5">实践能力 · 熟人信息</text><line x1="160" y1="485" x2="420" y2="485" stroke="#91a9bb" stroke-width="2"/><text x="290" y="535" text-anchor="middle" font-size="22" fill="#f6cf94">风险：门第、恩主与关系</text>
+    <path d="M480 430H610" stroke="#536a7b" stroke-width="7" marker-end="url(#b)"/>
+    <rect x="625" y="250" width="350" height="360" rx="28" fill="#557f6d"/><text x="800" y="320" text-anchor="middle" font-size="34" font-weight="700" fill="white">科举 / 统一考试</text><text x="800" y="395" text-anchor="middle" font-size="23" fill="#ecf6f1">公开科目 · 匿名程序</text><text x="800" y="445" text-anchor="middle" font-size="23" fill="#ecf6f1">跨地区可比 · 打破世袭</text><line x1="685" y1="485" x2="915" y2="485" stroke="#9fc0b2" stroke-width="2"/><text x="800" y="535" text-anchor="middle" font-size="22" fill="#fff0bd">风险：只测可标准化能力</text>
+    <path d="M975 430H1105" stroke="#536a7b" stroke-width="7" marker-end="url(#b)"/>
+    <rect x="1120" y="250" width="380" height="360" rx="28" fill="#b56b45"/><text x="1310" y="320" text-anchor="middle" font-size="34" font-weight="700" fill="white">八股 / 高度标准化</text><text x="1310" y="395" text-anchor="middle" font-size="23" fill="#fff1e8">统一经典 · 固定文体</text><text x="1310" y="445" text-anchor="middle" font-size="23" fill="#fff1e8">评卷稳定 · 教育趋同</text><line x1="1180" y1="485" x2="1440" y2="485" stroke="#d6a88e" stroke-width="2"/><text x="1310" y="535" text-anchor="middle" font-size="22" fill="#ffe2cf">风险：应试挤压真实才能</text>
+    <rect x="260" y="700" width="1080" height="90" rx="22" fill="#ffffff" stroke="#9aa9b5" stroke-width="3"/><text x="800" y="755" text-anchor="middle" font-size="26" font-weight="700" fill="#243b53">开放程度提高 ≠ 起点完全平等 ≠ 获得现代政治权利</text>
+  </g>
+</svg>

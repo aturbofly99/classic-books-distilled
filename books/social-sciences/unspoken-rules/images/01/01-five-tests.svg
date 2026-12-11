@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f6f2e9"/>
+  <text x="100" y="105" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="48" font-weight="700" fill="#222831">怎样识别一条“潜规则”</text>
+  <text x="100" y="155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" fill="#68717d">不是所有不成文惯例都属于潜规则；五个条件必须同时观察</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <g transform="translate(100 230)"><rect width="260" height="360" rx="24" fill="#fff" stroke="#d8cdbb" stroke-width="3"/><circle cx="130" cy="70" r="38" fill="#355c7d"/><text x="130" y="82" text-anchor="middle" font-size="32" font-weight="700" fill="#fff">1</text><text x="130" y="145" text-anchor="middle" font-size="28" font-weight="700" fill="#222831">私下认可</text><text x="130" y="205" text-anchor="middle" font-size="21" fill="#56606a"><tspan x="130">参与者知道</tspan><tspan x="130" dy="34">“实际该怎么做”</tspan></text></g>
+    <g transform="translate(385 230)"><rect width="260" height="360" rx="24" fill="#fff" stroke="#d8cdbb" stroke-width="3"/><circle cx="130" cy="70" r="38" fill="#4f7c6b"/><text x="130" y="82" text-anchor="middle" font-size="32" font-weight="700" fill="#fff">2</text><text x="130" y="145" text-anchor="middle" font-size="28" font-weight="700" fill="#222831">能力生成</text><text x="130" y="205" text-anchor="middle" font-size="21" fill="#56606a"><tspan x="130">由造福与伤害</tspan><tspan x="130" dy="34">能力互动形成</tspan></text></g>
+    <g transform="translate(670 230)"><rect width="260" height="360" rx="24" fill="#fff" stroke="#d8cdbb" stroke-width="3"/><circle cx="130" cy="70" r="38" fill="#c17c3a"/><text x="130" y="82" text-anchor="middle" font-size="32" font-weight="700" fill="#fff">3</text><text x="130" y="145" text-anchor="middle" font-size="28" font-weight="700" fill="#222831">越界受罚</text><text x="130" y="205" text-anchor="middle" font-size="21" fill="#56606a"><tspan x="130">不照做会遭遇</tspan><tspan x="130" dy="34">可预期的报复</tspan></text></g>
+    <g transform="translate(955 230)"><rect width="260" height="360" rx="24" fill="#fff" stroke="#d8cdbb" stroke-width="3"/><circle cx="130" cy="70" r="38" fill="#a34f55"/><text x="130" y="82" text-anchor="middle" font-size="32" font-weight="700" fill="#fff">4</text><text x="130" y="145" text-anchor="middle" font-size="28" font-weight="700" fill="#222831">背离明规</text><text x="130" y="205" text-anchor="middle" font-size="21" fill="#56606a"><tspan x="130">侵犯公开规范</tspan><tspan x="130" dy="34">维护的利益</tspan></text></g>
+    <g transform="translate(1240 230)"><rect width="260" height="360" rx="24" fill="#fff" stroke="#d8cdbb" stroke-width="3"/><circle cx="130" cy="70" r="38" fill="#6d5b7b"/><text x="130" y="82" text-anchor="middle" font-size="32" font-weight="700" fill="#fff">5</text><text x="130" y="145" text-anchor="middle" font-size="28" font-weight="700" fill="#222831">隐蔽替换</text><text x="130" y="205" text-anchor="middle" font-size="21" fill="#56606a"><tspan x="130">屏蔽或拉入</tspan><tspan x="130" dy="34">正式规则代表</tspan></text></g>
+    <path d="M310 680 H1290" stroke="#355c7d" stroke-width="6" stroke-linecap="round"/>
+    <path d="M1290 680 l-24 -15 v30 z" fill="#355c7d"/>
+    <rect x="490" y="635" width="620" height="95" rx="48" fill="#222831"/>
+    <text x="800" y="695" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">五项同时成立：违规已经制度化</text>
+    <text x="800" y="805" text-anchor="middle" font-size="24" fill="#68717d">关键词：真实约束 · 权力不对称 · 报复 · 背离公开规范 · 隐蔽</text>
+  </g>
+</svg>

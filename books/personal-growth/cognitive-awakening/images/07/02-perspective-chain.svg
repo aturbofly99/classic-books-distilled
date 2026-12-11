@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#A7B2C5"/></marker></defs><rect width="1600" height="900" fill="#0B1020"/>
+  <text x="100" y="95" fill="#F4F7FB" font-size="46" font-family="Arial,'PingFang SC'" font-weight="700">情绪链：事实与情绪之间还有解释</text>
+  <g font-family="Arial,'PingFang SC'" text-anchor="middle">
+    <rect x="80" y="330" width="260" height="170" rx="28" fill="#121A2B" stroke="#62A8FF" stroke-width="3"/><text x="210" y="400" fill="#62A8FF" font-size="34" font-weight="700">事实</text><text x="210" y="452" fill="#F4F7FB" font-size="23">同事没打招呼</text>
+    <rect x="450" y="270" width="330" height="290" rx="28" fill="#121A2B" stroke="#B692FF" stroke-width="4"/><text x="615" y="340" fill="#B692FF" font-size="34" font-weight="700">解释 / 假设</text><text x="615" y="405" fill="#FF6B7A" font-size="24">“他在轻视我”</text><text x="615" y="455" fill="#5BD6A2" font-size="24">“他可能没看见”</text><text x="615" y="515" fill="#A7B2C5" font-size="21">第一解释 ≠ 唯一事实</text>
+    <rect x="900" y="330" width="260" height="170" rx="28" fill="#121A2B" stroke="#FF6B7A" stroke-width="3"/><text x="1030" y="400" fill="#FF6B7A" font-size="34" font-weight="700">情绪</text><text x="1030" y="452" fill="#F4F7FB" font-size="23">愤怒 / 平静</text>
+    <rect x="1270" y="330" width="260" height="170" rx="28" fill="#121A2B" stroke="#FFB35C" stroke-width="3"/><text x="1400" y="400" fill="#FFB35C" font-size="34" font-weight="700">行动</text><text x="1400" y="452" fill="#F4F7FB" font-size="23">指责 / 求证</text>
+    <g stroke="#A7B2C5" stroke-width="5" marker-end="url(#a)"><path d="M350 415h85"/><path d="M790 415h95"/><path d="M1170 415h85"/></g>
+    <path d="M1400 520C1400 720 615 760 615 580" fill="none" stroke="#5BD6A2" stroke-width="4" marker-end="url(#a)"/><text x="1000" y="730" fill="#5BD6A2" font-size="25">行动结果会反过来强化或修正解释</text>
+    <rect x="450" y="650" width="330" height="90" rx="20" fill="#183047"/><text x="615" y="705" fill="#F4F7FB" font-size="24">元认知的切入点：检查解释</text>
+  </g></svg>

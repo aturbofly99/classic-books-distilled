@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="c" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#536a7b"/></marker></defs>
+  <rect width="1600" height="900" fill="#f7f2e8"/>
+  <text x="100" y="95" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#243b53">兵役长期转型：财政成本上升，专业能力增强</text>
+  <g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+    <rect x="90" y="250" width="310" height="350" rx="26" fill="#315b7d"/><text x="245" y="320" text-anchor="middle" font-size="31" font-weight="700" fill="white">农民轮番服役</text><text x="245" y="390" text-anchor="middle" font-size="22" fill="#e5eef5">汉代兵役</text><text x="245" y="430" text-anchor="middle" font-size="22" fill="#e5eef5">唐初府兵</text><text x="245" y="515" text-anchor="middle" font-size="20" fill="#f6cf94">低货币成本</text><text x="245" y="550" text-anchor="middle" font-size="20" fill="#f6cf94">依赖土地与户籍</text>
+    <path d="M400 425H500" stroke="#536a7b" stroke-width="7" marker-end="url(#c)"/>
+    <rect x="515" y="250" width="310" height="350" rx="26" fill="#557f6d"/><text x="670" y="320" text-anchor="middle" font-size="31" font-weight="700" fill="white">国家募兵</text><text x="670" y="390" text-anchor="middle" font-size="22" fill="#ecf6f1">晚唐边镇</text><text x="670" y="430" text-anchor="middle" font-size="22" fill="#ecf6f1">宋代常备军</text><text x="670" y="515" text-anchor="middle" font-size="20" fill="#fff0bd">适合长期战争</text><text x="670" y="550" text-anchor="middle" font-size="20" fill="#fff0bd">军费与将领控制上升</text>
+    <path d="M825 425H925" stroke="#536a7b" stroke-width="7" marker-end="url(#c)"/>
+    <rect x="940" y="250" width="310" height="350" rx="26" fill="#b56b45"/><text x="1095" y="320" text-anchor="middle" font-size="31" font-weight="700" fill="white">世袭军户</text><text x="1095" y="390" text-anchor="middle" font-size="22" fill="#fff1e8">明代卫所</text><text x="1095" y="430" text-anchor="middle" font-size="22" fill="#fff1e8">清代八旗</text><text x="1095" y="515" text-anchor="middle" font-size="20" fill="#ffe2cf">兵源与身份固定</text><text x="1095" y="550" text-anchor="middle" font-size="20" fill="#ffe2cf">长期易名实分离</text>
+    <path d="M1250 425H1350" stroke="#536a7b" stroke-width="7" marker-end="url(#c)"/>
+    <rect x="1365" y="250" width="160" height="350" rx="26" fill="#8f4b4b"/><text x="1445" y="325" text-anchor="middle" font-size="29" font-weight="700" fill="white">新式军队</text><text x="1445" y="400" text-anchor="middle" font-size="20" fill="#faecec">训练</text><text x="1445" y="438" text-anchor="middle" font-size="20" fill="#faecec">装备</text><text x="1445" y="476" text-anchor="middle" font-size="20" fill="#faecec">财政</text><text x="1445" y="535" text-anchor="middle" font-size="19" fill="#ffe4e4">中央控制</text>
+    <rect x="210" y="700" width="1180" height="95" rx="22" fill="#ffffff" stroke="#9aa9b5" stroke-width="3"/><text x="800" y="757" text-anchor="middle" font-size="26" font-weight="700" fill="#243b53">军制选择始终在战斗力、财政持续性与防止军队政治化之间权衡</text>
+  </g>
+</svg>

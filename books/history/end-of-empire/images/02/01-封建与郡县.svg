@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+  <title id="t">分封与郡县的权力结构对照</title><desc id="d">左侧展示多中心世袭分封，右侧展示皇帝通过官僚层级任命地方。</desc>
+  <rect width="1600" height="900" fill="#f7f3ea"/><text x="800" y="80" text-anchor="middle" font-size="42" font-weight="700" fill="#263238">地方权力从“固有身份”变成“中央职位”</text>
+  <rect x="90" y="140" width="660" height="650" rx="24" fill="#fff" stroke="#b87333" stroke-width="4"/><rect x="850" y="140" width="660" height="650" rx="24" fill="#fff" stroke="#315b7d" stroke-width="4"/>
+  <text x="420" y="205" text-anchor="middle" font-size="34" font-weight="700" fill="#9a4f16">分封邦国</text><text x="1180" y="205" text-anchor="middle" font-size="34" font-weight="700" fill="#254e70">郡县官僚</text>
+  <circle cx="420" cy="310" r="72" fill="#f1c27d"/><text x="420" y="322" text-anchor="middle" font-size="30">周王</text>
+  <path d="M365 375L250 475M420 382V475M475 375L590 475" stroke="#9a4f16" stroke-width="8"/><g fill="#fde3bd" stroke="#b87333" stroke-width="3"><rect x="165" y="475" width="170" height="90" rx="15"/><rect x="335" y="475" width="170" height="90" rx="15"/><rect x="505" y="475" width="170" height="90" rx="15"/></g><g font-size="27" text-anchor="middle"><text x="250" y="530">诸侯邦国</text><text x="420" y="530">诸侯邦国</text><text x="590" y="530">诸侯邦国</text></g>
+  <text x="420" y="640" text-anchor="middle" font-size="26" fill="#60452f">血缘 · 封授 · 世袭</text><text x="420" y="690" text-anchor="middle" font-size="25" fill="#60452f">地方权力有自己的身份基础</text>
+  <circle cx="1180" cy="290" r="72" fill="#8db3cf"/><text x="1180" y="302" text-anchor="middle" font-size="30">皇帝</text><path d="M1180 365V445M1180 545V625" stroke="#254e70" stroke-width="10" marker-end="url(#a)"/><rect x="1045" y="445" width="270" height="100" rx="16" fill="#c9dfed"/><text x="1180" y="505" text-anchor="middle" font-size="29">中央官僚</text><rect x="980" y="625" width="400" height="100" rx="16" fill="#dcebf4"/><text x="1180" y="685" text-anchor="middle" font-size="29">郡守 · 县令</text><text x="1180" y="775" text-anchor="middle" font-size="25" fill="#344e5f">任命 · 调动 · 考核</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#254e70"/></marker></defs>
+</svg>

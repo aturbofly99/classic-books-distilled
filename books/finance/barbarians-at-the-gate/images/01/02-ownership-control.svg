@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#171717"/>
+  <text x="110" y="110" fill="#b68a52" font-size="25" font-family="PingFang SC, sans-serif" letter-spacing="4">OWNERSHIP ≠ CONTROL</text>
+  <text x="110" y="175" fill="#f4ead8" font-size="52" font-weight="700" font-family="PingFang SC, sans-serif">所有权与控制权，如何发生倒置</text>
+  <g font-family="PingFang SC, sans-serif">
+    <text x="390" y="278" text-anchor="middle" fill="#c6b18f" font-size="27">理论上的委托链</text>
+    <rect x="145" y="330" width="490" height="390" rx="24" fill="#211f1c" stroke="#5c4b37" stroke-width="2"/>
+    <g text-anchor="middle"><rect x="245" y="380" width="290" height="76" rx="13" fill="#3a3025"/><text x="390" y="429" fill="#fff0d7" font-size="29">股东｜所有权</text><path d="M390 470v42" stroke="#b68a52" stroke-width="5"/><path d="M375 500l15 22 15-22" fill="none" stroke="#b68a52" stroke-width="5"/><rect x="245" y="530" width="290" height="76" rx="13" fill="#3a3025"/><text x="390" y="579" fill="#fff0d7" font-size="29">董事会｜监督</text><path d="M390 620v42" stroke="#b68a52" stroke-width="5"/><path d="M375 650l15 22 15-22" fill="none" stroke="#b68a52" stroke-width="5"/><rect x="245" y="680" width="290" height="76" rx="13" fill="#3a3025"/><text x="390" y="729" fill="#fff0d7" font-size="29">管理层｜经营</text></g>
+    <text x="1205" y="278" text-anchor="middle" fill="#df8c7c" font-size="27">现实中的信息链</text>
+    <rect x="880" y="330" width="575" height="390" rx="24" fill="#241b1a" stroke="#7a3d34" stroke-width="2"/>
+    <circle cx="1168" cy="510" r="118" fill="#4b211c" stroke="#d35b47" stroke-width="4"/>
+    <text x="1168" y="495" text-anchor="middle" fill="#fff0e8" font-size="34" font-weight="700">管理层</text><text x="1168" y="538" text-anchor="middle" fill="#efb5a8" font-size="23">控制信息与议程</text>
+    <rect x="930" y="374" width="150" height="76" rx="14" fill="#392a25"/><text x="1005" y="421" text-anchor="middle" fill="#ead8c7" font-size="24">影响董事会</text>
+    <rect x="1254" y="374" width="150" height="76" rx="14" fill="#392a25"/><text x="1329" y="421" text-anchor="middle" fill="#ead8c7" font-size="24">支配预算</text>
+    <rect x="930" y="575" width="150" height="76" rx="14" fill="#392a25"/><text x="1005" y="622" text-anchor="middle" fill="#ead8c7" font-size="24">定义叙事</text>
+    <rect x="1254" y="575" width="150" height="76" rx="14" fill="#392a25"/><text x="1329" y="622" text-anchor="middle" fill="#ead8c7" font-size="24">配置资产</text>
+    <g stroke="#d35b47" stroke-width="3"><line x1="1085" y1="447" x2="1125" y2="455"/><line x1="1250" y1="447" x2="1210" y2="455"/><line x1="1085" y1="587" x2="1125" y2="565"/><line x1="1250" y1="587" x2="1210" y2="565"/></g>
+    <text x="800" y="810" text-anchor="middle" fill="#d9c9b7" font-size="28">监督者依赖被监督者提供信息，权力就可能沿信息流反向集中</text>
+  </g>
+</svg>

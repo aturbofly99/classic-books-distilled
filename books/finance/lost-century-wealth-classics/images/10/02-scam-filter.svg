@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f6f3ea"/>
+  <text x="100" y="95" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="700" fill="#23384d">面对高收益机会，先让它通过风险漏斗</text>
+  <g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+    <path d="M210 185H1390L1230 350H370Z" fill="#4c6f91"/><text x="800" y="255" text-anchor="middle" font-size="30" font-weight="700" fill="white">收益来源能否独立验证？资产、合同与对手方是否真实？</text>
+    <path d="M370 370H1230L1090 525H510Z" fill="#6f8264"/><text x="800" y="438" text-anchor="middle" font-size="29" font-weight="700" fill="white">风险、期限、费用和流动性是否写清？</text>
+    <path d="M510 545H1090L970 680H630Z" fill="#b48d43"/><text x="800" y="610" text-anchor="middle" font-size="28" font-weight="700" fill="white">推荐者如何获利？是否依赖拉人？</text>
+    <path d="M630 700H970L890 805H710Z" fill="#a65252"/><text x="800" y="758" text-anchor="middle" font-size="26" font-weight="700" fill="white">最坏损失可承受吗？</text>
+    <text x="800" y="855" text-anchor="middle" font-size="24" font-weight="700" fill="#a65252">任何一层说不清，都不应被“相信自己”替代</text>
+  </g>
+</svg>

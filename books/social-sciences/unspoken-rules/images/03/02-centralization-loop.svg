@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#68717d"/></marker></defs>
+  <rect width="1600" height="900" fill="#f6f2e9"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="100" y="105" font-size="48" font-weight="700" fill="#222831">集权为什么可能制造更深的信息依赖</text>
+    <text x="100" y="155" font-size="24" fill="#68717d">取消公开代理，不会取消代理需求，只会把代理推入私人关系</text>
+    <circle cx="800" cy="490" r="125" fill="#222831"/>
+    <text x="800" y="480" text-anchor="middle" font-size="35" font-weight="700" fill="#fff">最高权力</text><text x="800" y="525" text-anchor="middle" font-size="23" fill="#dfe4e8">决定权集中</text>
+    <g text-anchor="middle"><g transform="translate(250 260)"><rect width="320" height="145" rx="28" fill="#355c7d"/><text x="160" y="65" font-size="29" font-weight="700" fill="#fff">事务超出注意力</text><text x="160" y="108" font-size="21" fill="#dce7ef">必须有人筛选文件</text></g><g transform="translate(1030 260)"><rect width="320" height="145" rx="28" fill="#6d5b7b"/><text x="160" y="65" font-size="29" font-weight="700" fill="#fff">隐蔽代理扩张</text><text x="160" y="108" font-size="21" fill="#e7dfea">近侍与秘书控制入口</text></g><g transform="translate(1030 650)"><rect width="320" height="145" rx="28" fill="#a34f55"/><text x="160" y="65" font-size="29" font-weight="700" fill="#fff">信息迎合偏好</text><text x="160" y="108" font-size="21" fill="#f3dfe1">坏消息与异议减少</text></g><g transform="translate(250 650)"><rect width="320" height="145" rx="28" fill="#c17c3a"/><text x="160" y="65" font-size="29" font-weight="700" fill="#fff">误判促使再集权</text><text x="160" y="108" font-size="21" fill="#fae7d3">认为执行者不够忠诚</text></g></g>
+    <path d="M570 330 C700 250 900 250 1030 330" fill="none" stroke="#68717d" stroke-width="6" marker-end="url(#a)"/>
+    <path d="M1250 405 C1340 480 1335 600 1210 650" fill="none" stroke="#68717d" stroke-width="6" marker-end="url(#a)"/>
+    <path d="M1030 725 C900 810 700 810 570 725" fill="none" stroke="#68717d" stroke-width="6" marker-end="url(#a)"/>
+    <path d="M390 650 C260 590 270 455 350 405" fill="none" stroke="#68717d" stroke-width="6" marker-end="url(#a)"/>
+    <text x="800" y="850" text-anchor="middle" font-size="26" font-weight="700" fill="#222831">正式职位被取消 → 功能仍然存在 → 非正式掌权者更难问责</text>
+  </g>
+</svg>
