@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">末日预测遗漏的反馈</title><desc id="desc">静态外推只延长坏趋势，完整模型还要纳入价格、创新和制度反应。</desc>
+  <defs><marker id="p" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#2563eb"/></marker></defs>
+  <rect width="1600" height="900" fill="#f8fafc"/><text x="90" y="92" font-family="sans-serif" font-size="42" font-weight="700" fill="#0f172a">静态外推：坏趋势继续，人类回应被冻结</text>
+  <rect x="90" y="185" width="530" height="520" rx="30" fill="#fee2e2"/><text x="355" y="255" text-anchor="middle" font-family="sans-serif" font-size="33" font-weight="700" fill="#991b1b">简单末日模型</text><text x="160" y="345" font-family="sans-serif" font-size="27" fill="#334155">人口 / 消耗 / 污染</text><line x1="180" y1="610" x2="525" y2="340" stroke="#ef4444" stroke-width="9"/><text x="355" y="665" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#991b1b">单一直线一直延伸</text>
+  <line x1="650" y1="445" x2="815" y2="445" stroke="#2563eb" stroke-width="6" marker-end="url(#p)"/>
+  <rect x="850" y="185" width="660" height="520" rx="30" fill="#ecfdf5"/><text x="1180" y="255" text-anchor="middle" font-family="sans-serif" font-size="33" font-weight="700" fill="#166534">动态反馈模型</text>
+  <g font-family="sans-serif" text-anchor="middle"><rect x="940" y="325" width="480" height="90" rx="20" fill="#ffffff"/><text x="1180" y="382" font-size="26" fill="#1e3a8a">价格：节约 · 勘探 · 替代</text><rect x="940" y="450" width="480" height="90" rx="20" fill="#ffffff"/><text x="1180" y="507" font-size="26" fill="#0f766e">创新：新配方 · 更高效率</text><rect x="940" y="575" width="480" height="90" rx="20" fill="#ffffff"/><text x="1180" y="632" font-size="26" fill="#5b21b6">制度：标准 · 条约 · 行为改变</text></g>
+  <text x="800" y="805" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#9a3412">反馈能改变路径，但不保证总能及时、充分或公平地改变</text>
+</svg>

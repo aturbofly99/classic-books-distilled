@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">气候风险为何不是单一平均数</title><desc id="desc">气候风险由危险、暴露、脆弱性与适应能力共同决定，全球平均财富不能代表具体地区损失。</desc>
+  <defs><marker id="r" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#ef4444"/></marker></defs>
+  <rect width="1600" height="900" fill="#f8fafc"/><text x="90" y="92" font-family="sans-serif" font-size="42" font-weight="700" fill="#0f172a">气候风险 = 危险 × 暴露 × 脆弱性 − 适应能力</text>
+  <g font-family="sans-serif" text-anchor="middle"><rect x="90" y="230" width="300" height="220" rx="28" fill="#fee2e2"/><text x="240" y="300" font-size="31" font-weight="700" fill="#991b1b">危险</text><text x="240" y="355" font-size="23" fill="#334155">高温 · 洪水</text><text x="240" y="395" font-size="23" fill="#334155">海平面 · 干旱</text>
+  <rect x="450" y="230" width="300" height="220" rx="28" fill="#fef3c7"/><text x="600" y="300" font-size="31" font-weight="700" fill="#92400e">暴露</text><text x="600" y="355" font-size="23" fill="#334155">沿海人口</text><text x="600" y="395" font-size="23" fill="#334155">农田与基础设施</text>
+  <rect x="810" y="230" width="300" height="220" rx="28" fill="#ede9fe"/><text x="960" y="300" font-size="31" font-weight="700" fill="#5b21b6">脆弱性</text><text x="960" y="355" font-size="23" fill="#334155">贫困 · 不平等</text><text x="960" y="395" font-size="23" fill="#334155">生态与健康条件</text>
+  <rect x="1170" y="230" width="340" height="220" rx="28" fill="#dcfce7"/><text x="1340" y="300" font-size="31" font-weight="700" fill="#166534">适应能力</text><text x="1340" y="355" font-size="23" fill="#334155">预警 · 防洪 · 医疗</text><text x="1340" y="395" font-size="23" fill="#334155">保险 · 迁移 · 财政</text></g>
+  <g stroke="#ef4444" stroke-width="5" marker-end="url(#r)"><line x1="390" y1="340" x2="440" y2="340"/><line x1="750" y1="340" x2="800" y2="340"/></g>
+  <rect x="250" y="570" width="1100" height="150" rx="28" fill="#dbeafe"/><text x="800" y="630" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#1e3a8a">同样的全球平均升温，会产生完全不同的地方损失</text><text x="800" y="680" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#334155">富裕可降低脆弱性，但无法完整替代国土、物种、文化与硬生态边界</text>
+  <text x="800" y="810" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#9a3412">不应只问“全球净收益”，还要问谁暴露、谁有能力适应、哪些损失不可逆</text>
+</svg>

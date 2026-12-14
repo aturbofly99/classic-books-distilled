@@ -1,1 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900"><rect width="1600" height="900" fill="#f6f1e8"/><text x="100" y="110" font-size="54" font-family="sans-serif" font-weight="700" fill="#20303c">长期增长不是单一投入，而是互补系统</text><g font-family="sans-serif" text-anchor="middle"><circle cx="800" cy="450" r="155" fill="#20303c"/><text x="800" y="435" font-size="42" fill="#fff">生产率</text><text x="800" y="490" font-size="30" fill="#fff">有价值的可能性</text><circle cx="280" cy="300" r="130" fill="#d96b3b"/><text x="280" y="315" font-size="34" fill="#fff">知识技术</text><circle cx="1320" cy="300" r="130" fill="#2f7d78"/><text x="1320" y="315" font-size="34" fill="#fff">人力资本</text><circle cx="350" cy="690" r="130" fill="#cf9f2e"/><text x="350" y="705" font-size="34" fill="#fff">物质资本</text><circle cx="1250" cy="690" r="130" fill="#7d6b91"/><text x="1250" y="705" font-size="34" fill="#fff">制度开放</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#65727b"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#20303c" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#f6f1e8"/>
+  <text x="92" y="92" font-family="sans-serif" font-size="54" font-weight="700" fill="#20303c">长期增长是一套反馈系统</text>
+  <text x="94" y="140" font-family="sans-serif" font-size="25" fill="#66727a">没有单一投入保证增长；规则决定知识、资本与交换能否彼此接上</text>
+
+  <g font-family="sans-serif" text-anchor="middle" filter="url(#shadow)">
+    <rect x="110" y="205" width="650" height="128" rx="28" fill="#20303c"/>
+    <text x="435" y="258" font-size="34" font-weight="700" fill="#ffffff">可预期的权利与合同</text>
+    <text x="435" y="301" font-size="23" fill="#dce4e7">法治 · 承担损失 · 保留部分收益</text>
+
+    <rect x="840" y="205" width="650" height="128" rx="28" fill="#2f7d78"/>
+    <text x="1165" y="258" font-size="34" font-weight="700" fill="#ffffff">交换、进入与退出</text>
+    <text x="1165" y="301" font-size="23" fill="#d9eeec">交通通信 · 国际贸易 · 竞争反馈</text>
+  </g>
+
+  <g stroke="#65727b" stroke-width="5" fill="none" marker-end="url(#arrow)">
+    <path d="M 435 335 C 455 375, 500 390, 560 412"/>
+    <path d="M 1165 335 C 1145 375, 1100 390, 1040 412"/>
+  </g>
+
+  <g font-family="sans-serif" text-anchor="middle" filter="url(#shadow)">
+    <rect x="112" y="420" width="390" height="152" rx="26" fill="#d96b3b"/>
+    <text x="307" y="482" font-size="33" font-weight="700" fill="#ffffff">人力资本</text>
+    <text x="307" y="526" font-size="22" fill="#fff4ef">识字 · 技能 · 判断 · 组织</text>
+
+    <rect x="605" y="420" width="390" height="152" rx="26" fill="#cf9f2e"/>
+    <text x="800" y="482" font-size="33" font-weight="700" fill="#ffffff">知识与技术</text>
+    <text x="800" y="526" font-size="22" fill="#fff8df">试错 · 模仿 · 创新 · 扩散</text>
+
+    <rect x="1098" y="420" width="390" height="152" rx="26" fill="#7d6b91"/>
+    <text x="1293" y="482" font-size="33" font-weight="700" fill="#ffffff">物质与金融资本</text>
+    <text x="1293" y="526" font-size="22" fill="#f3edf6">储蓄 · 设备 · 外来投资</text>
+  </g>
+
+  <g stroke="#65727b" stroke-width="5" fill="none" marker-end="url(#arrow)">
+    <path d="M 307 575 C 360 630, 445 647, 555 661"/>
+    <path d="M 800 575 L 800 646"/>
+    <path d="M 1293 575 C 1240 630, 1155 647, 1045 661"/>
+  </g>
+
+  <g font-family="sans-serif" text-anchor="middle" filter="url(#shadow)">
+    <rect x="420" y="654" width="760" height="126" rx="63" fill="#ffffff" stroke="#20303c" stroke-width="5"/>
+    <text x="800" y="707" font-size="36" font-weight="700" fill="#20303c">更高生产率与人均实际产出</text>
+    <text x="800" y="750" font-size="23" fill="#66727a">收入提高 → 更多学习、储蓄与下一轮试错</text>
+  </g>
+
+  <path d="M 1168 762 C 1380 830, 1510 690, 1472 346" fill="none" stroke="#65727b" stroke-width="4" stroke-dasharray="12 10" marker-end="url(#arrow)"/>
+  <text x="1370" y="825" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#66727a">反馈，而非单向保证</text>
+
+  <text x="94" y="858" font-family="sans-serif" font-size="22" fill="#7d655d">阅读提醒：跨国相关性需要结合具体机制和历史，不能单独证明因果。</text>
+</svg>

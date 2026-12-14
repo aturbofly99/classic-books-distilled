@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">粮食增产的系统结构</title><desc id="desc">育种、投入品、基础设施、市场和公共能力共同把遗传潜力转为可获得的营养。</desc>
+  <defs><marker id="f" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#2563eb"/></marker></defs>
+  <rect width="1600" height="900" fill="#f8fafc"/><text x="90" y="92" font-family="sans-serif" font-size="42" font-weight="700" fill="#0f172a">高产种子只是起点，不是完整答案</text>
+  <g font-family="sans-serif" text-anchor="middle"><rect x="90" y="250" width="245" height="170" rx="25" fill="#dcfce7"/><text x="212" y="320" font-size="29" font-weight="700" fill="#166534">育种</text><text x="212" y="365" font-size="22" fill="#334155">高产 · 抗病</text>
+  <rect x="385" y="250" width="245" height="170" rx="25" fill="#fef3c7"/><text x="507" y="320" font-size="29" font-weight="700" fill="#92400e">农艺投入</text><text x="507" y="365" font-size="22" fill="#334155">肥水 · 防治</text>
+  <rect x="680" y="250" width="245" height="170" rx="25" fill="#dbeafe"/><text x="802" y="320" font-size="29" font-weight="700" fill="#1e3a8a">基础设施</text><text x="802" y="365" font-size="22" fill="#334155">路 · 仓 · 冷链</text>
+  <rect x="975" y="250" width="245" height="170" rx="25" fill="#ccfbf1"/><text x="1097" y="320" font-size="29" font-weight="700" fill="#115e59">市场与贸易</text><text x="1097" y="365" font-size="22" fill="#334155">价格 · 信贷</text>
+  <rect x="1270" y="250" width="245" height="170" rx="25" fill="#ede9fe"/><text x="1392" y="320" font-size="29" font-weight="700" fill="#5b21b6">公共能力</text><text x="1392" y="365" font-size="22" fill="#334155">研发 · 推广</text></g>
+  <g stroke="#2563eb" stroke-width="5" marker-end="url(#f)"><line x1="335" y1="335" x2="375" y2="335"/><line x1="630" y1="335" x2="670" y2="335"/><line x1="925" y1="335" x2="965" y2="335"/><line x1="1220" y1="335" x2="1260" y2="335"/></g>
+  <rect x="230" y="540" width="1140" height="170" rx="30" fill="#ffffff" stroke="#86efac" stroke-width="4"/><text x="800" y="610" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="700" fill="#166534">单位土地的稳定营养产出</text><text x="800" y="665" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#334155">只有进入家庭并形成多样饮食，产量才转成粮食安全</text>
+  <text x="800" y="800" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#9a3412">任何一环断裂：好种子也可能没有收成，全球余粮也可能仍有人饥饿</text>
+</svg>

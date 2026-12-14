@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">四层分散与容错</title>
+  <desc id="desc">资产、行业、个股和时间四层分散分别防范市场、产业、公司和时点错误，共同避免一个错误解释全部资本。</desc>
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="100" y="95" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="600" fill="#16324F">分散不是多买几只股票，而是拆开错误来源</text>
+  <text x="100" y="145" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" fill="#5E6C76">每一层都防范一种不同的集中风险</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <rect x="110" y="245" width="315" height="410" rx="26" fill="#16324F"/>
+    <text x="267" y="320" text-anchor="middle" font-size="32" font-weight="600" fill="#FFFFFF">资产</text>
+    <text x="267" y="380" text-anchor="middle" font-size="23" fill="#DCE7EC">股票 · 债券 · 现金</text>
+    <text x="267" y="445" text-anchor="middle" font-size="22" fill="#DCE7EC">防：整个市场失灵</text>
+    <text x="267" y="535" text-anchor="middle" font-size="25" font-weight="600" fill="#FFFFFF">不把全部资本</text>
+    <text x="267" y="575" text-anchor="middle" font-size="25" font-weight="600" fill="#FFFFFF">押在一种天气</text>
+
+    <rect x="465" y="245" width="315" height="410" rx="26" fill="#335C67"/>
+    <text x="622" y="320" text-anchor="middle" font-size="32" font-weight="600" fill="#FFFFFF">行业</text>
+    <text x="622" y="380" text-anchor="middle" font-size="23" fill="#E3EDF0">不同需求与周期</text>
+    <text x="622" y="445" text-anchor="middle" font-size="22" fill="#E3EDF0">防：产业共同冲击</text>
+    <text x="622" y="535" text-anchor="middle" font-size="25" font-weight="600" fill="#FFFFFF">十只同类股票</text>
+    <text x="622" y="575" text-anchor="middle" font-size="25" font-weight="600" fill="#FFFFFF">仍可能只有一种风险</text>
+
+    <rect x="820" y="245" width="315" height="410" rx="26" fill="#1F6F5B"/>
+    <text x="977" y="320" text-anchor="middle" font-size="32" font-weight="600" fill="#FFFFFF">个股</text>
+    <text x="977" y="380" text-anchor="middle" font-size="23" fill="#E8F2EE">控制单一权重</text>
+    <text x="977" y="445" text-anchor="middle" font-size="22" fill="#E8F2EE">防：公司判断错误</text>
+    <text x="977" y="535" text-anchor="middle" font-size="25" font-weight="600" fill="#FFFFFF">一家公司失败</text>
+    <text x="977" y="575" text-anchor="middle" font-size="25" font-weight="600" fill="#FFFFFF">不能摧毁组合</text>
+
+    <rect x="1175" y="245" width="315" height="410" rx="26" fill="#B56A2D"/>
+    <text x="1332" y="320" text-anchor="middle" font-size="32" font-weight="600" fill="#FFFFFF">时间</text>
+    <text x="1332" y="380" text-anchor="middle" font-size="23" fill="#FFF1E4">分批投入与退出</text>
+    <text x="1332" y="445" text-anchor="middle" font-size="22" fill="#FFF1E4">防：买卖时点错误</text>
+    <text x="1332" y="535" text-anchor="middle" font-size="25" font-weight="600" fill="#FFFFFF">把大决定拆成</text>
+    <text x="1332" y="575" text-anchor="middle" font-size="25" font-weight="600" fill="#FFFFFF">多个可更新的小决定</text>
+  </g>
+  <rect x="265" y="740" width="1070" height="90" rx="22" fill="#E9E1CF"/>
+  <text x="800" y="797" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="28" font-weight="600" fill="#16324F">分散的精义：不让同一个假设决定全部结果</text>
+</svg>

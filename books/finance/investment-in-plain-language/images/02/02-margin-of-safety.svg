@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">安全边际的五层检查</title>
+  <desc id="desc">投资安全由资金、资产、价格、组合和行为五层共同构成，便宜价格只是其中一层。</desc>
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="100" y="95" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="600" fill="#16324F">安全边际不只在买入价格里</text>
+  <text x="100" y="145" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" fill="#5E6C76">坏情景发生后仍能生存，才是真正的安全</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <rect x="170" y="690" width="1260" height="100" rx="20" fill="#16324F"/>
+    <text x="800" y="752" text-anchor="middle" font-size="30" font-weight="600" fill="#FFFFFF">资金安全｜不用短期生活底线冒险</text>
+    <rect x="250" y="565" width="1100" height="100" rx="20" fill="#335C67"/>
+    <text x="800" y="627" text-anchor="middle" font-size="30" font-weight="600" fill="#FFFFFF">行为安全｜波动不会迫使自己破坏计划</text>
+    <rect x="330" y="440" width="940" height="100" rx="20" fill="#476A8A"/>
+    <text x="800" y="502" text-anchor="middle" font-size="30" font-weight="600" fill="#FFFFFF">组合安全｜单一错误不能摧毁全部资本</text>
+    <rect x="410" y="315" width="780" height="100" rx="20" fill="#1F6F5B"/>
+    <text x="800" y="377" text-anchor="middle" font-size="30" font-weight="600" fill="#FFFFFF">资产安全｜企业能在逆境中继续运转</text>
+    <rect x="490" y="190" width="620" height="100" rx="20" fill="#D9973F"/>
+    <text x="800" y="252" text-anchor="middle" font-size="30" font-weight="600" fill="#FFFFFF">价格安全｜买价没有透支好未来</text>
+  </g>
+  <text x="1260" y="250" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" fill="#A34A28">“便宜”只解决这一层</text>
+  <path d="M1225 245 H1135" stroke="#A34A28" stroke-width="4"/>
+</svg>

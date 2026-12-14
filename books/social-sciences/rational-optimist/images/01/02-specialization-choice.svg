@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">消费多样化与生产专业化</title>
+  <desc id="desc">个人生产范围缩小，经交换网络转化为更多消费选择，同时增加相互依赖。</desc>
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#2563eb"/></marker></defs>
+  <rect width="1600" height="900" fill="#f8fafc"/>
+  <text x="90" y="92" font-family="sans-serif" font-size="42" font-weight="700" fill="#0f172a">现代繁荣的悖论</text>
+  <rect x="90" y="165" width="390" height="520" rx="30" fill="#eff6ff"/>
+  <text x="285" y="225" text-anchor="middle" font-family="sans-serif" font-size="31" font-weight="700" fill="#1e3a8a">个人生产</text>
+  <text x="285" y="280" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#2563eb">范围越来越窄</text>
+  <rect x="155" y="340" width="260" height="78" rx="18" fill="#ffffff"/><text x="285" y="389" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#334155">一项职业</text>
+  <rect x="155" y="445" width="260" height="78" rx="18" fill="#ffffff"/><text x="285" y="494" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#334155">少数技能</text>
+  <rect x="155" y="550" width="260" height="78" rx="18" fill="#ffffff"/><text x="285" y="599" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#334155">高熟练度</text>
+  <line x1="505" y1="425" x2="685" y2="425" stroke="#2563eb" stroke-width="6" marker-end="url(#a)"/>
+  <circle cx="800" cy="425" r="116" fill="#0f766e"/>
+  <text x="800" y="410" text-anchor="middle" font-family="sans-serif" font-size="31" font-weight="700" fill="#ffffff">交换</text>
+  <text x="800" y="455" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#ccfbf1">可信网络</text>
+  <line x1="915" y1="425" x2="1095" y2="425" stroke="#2563eb" stroke-width="6" marker-end="url(#a)"/>
+  <rect x="1120" y="165" width="390" height="520" rx="30" fill="#ecfdf5"/>
+  <text x="1315" y="225" text-anchor="middle" font-family="sans-serif" font-size="31" font-weight="700" fill="#166534">个人消费</text>
+  <text x="1315" y="280" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#15803d">种类越来越多</text>
+  <rect x="1185" y="340" width="260" height="78" rx="18" fill="#ffffff"/><text x="1315" y="389" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#334155">产品与服务</text>
+  <rect x="1185" y="445" width="260" height="78" rx="18" fill="#ffffff"/><text x="1315" y="494" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#334155">职业与生活</text>
+  <rect x="1185" y="550" width="260" height="78" rx="18" fill="#ffffff"/><text x="1315" y="599" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#334155">更大选择集</text>
+  <rect x="235" y="750" width="1130" height="82" rx="18" fill="#fff7ed"/>
+  <text x="800" y="802" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#9a3412">收益：效率与自由　　代价：更深依赖；韧性取决于替代、冗余、标准与追责</text>
+</svg>

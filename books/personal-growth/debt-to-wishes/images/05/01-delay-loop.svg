@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#64748B"/></marker></defs>
+<rect width="1600" height="900" fill="#0B1020"/><rect x="60" y="55" width="12" height="105" rx="6" fill="#6EE7B7"/>
+<text x="100" y="105" fill="#F8FAFC" font-family="Arial,'PingFang SC'" font-size="46" font-weight="700">行动与结果之间存在延迟区</text>
+<text x="100" y="155" fill="#94A3B8" font-family="Arial,'PingFang SC'" font-size="25">延迟需要指标，不需要无限期解释</text>
+<g font-family="Arial,'PingFang SC'">
+  <rect x="100" y="310" width="245" height="190" rx="26" fill="#121A2B" stroke="#6EE7B7" stroke-width="3"/>
+  <circle cx="145" cy="355" r="22" fill="#6EE7B7"/><text x="145" y="364" text-anchor="middle" fill="#0B1020" font-size="24" font-weight="700">1</text>
+  <text x="222" y="425" text-anchor="middle" fill="#F4F7FB" font-size="27" font-weight="700">开始行动</text>
+  <rect x="485" y="310" width="245" height="190" rx="26" fill="#121A2B" stroke="#60A5FA" stroke-width="3"/>
+  <circle cx="530" cy="355" r="22" fill="#60A5FA"/><text x="530" y="364" text-anchor="middle" fill="#0B1020" font-size="24" font-weight="700">2</text>
+  <text x="607" y="425" text-anchor="middle" fill="#F4F7FB" font-size="27" font-weight="700">领先指标</text>
+  <rect x="870" y="310" width="245" height="190" rx="26" fill="#121A2B" stroke="#FBBF24" stroke-width="3"/>
+  <circle cx="915" cy="355" r="22" fill="#FBBF24"/><text x="915" y="364" text-anchor="middle" fill="#0B1020" font-size="24" font-weight="700">3</text>
+  <text x="992" y="425" text-anchor="middle" fill="#F4F7FB" font-size="27" font-weight="700">结果延迟</text>
+  <rect x="1255" y="310" width="245" height="190" rx="26" fill="#121A2B" stroke="#F472B6" stroke-width="3"/>
+  <circle cx="1300" cy="355" r="22" fill="#F472B6"/><text x="1300" y="364" text-anchor="middle" fill="#0B1020" font-size="24" font-weight="700">4</text>
+  <text x="1377" y="425" text-anchor="middle" fill="#F4F7FB" font-size="27" font-weight="700">阶段复盘</text>
+  <path d="M360 405H467" stroke="#64748B" stroke-width="5" marker-end="url(#a)"/>
+  <path d="M745 405H852" stroke="#64748B" stroke-width="5" marker-end="url(#a)"/>
+  <path d="M1130 405H1237" stroke="#64748B" stroke-width="5" marker-end="url(#a)"/>
+<rect x="180" y="625" width="1240" height="125" rx="28" fill="#102A27" stroke="#34D399" stroke-width="2"/>
+<text x="800" y="700" text-anchor="middle" fill="#D1FAE5" font-size="30" font-weight="700">没有改善时：修改机制，而非推迟验收</text>
+<text x="1500" y="840" text-anchor="end" fill="#475569" font-size="20">《从负债2000万到心想事成每一天》精读 · 09</text>
+</g></svg>

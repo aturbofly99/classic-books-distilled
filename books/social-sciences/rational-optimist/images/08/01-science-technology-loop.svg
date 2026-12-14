@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">科学与技术的双向循环</title><desc id="desc">实践提出问题并制造仪器，科学解释原理并提供方法，工程试验再形成产品和新问题。</desc>
+  <defs><marker id="i" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#0f766e"/></marker></defs>
+  <rect width="1600" height="900" fill="#f8fafc"/><text x="90" y="92" font-family="sans-serif" font-size="42" font-weight="700" fill="#0f172a">创新不是“科学输入、产品输出”的直线</text>
+  <g font-family="sans-serif" text-anchor="middle"><rect x="115" y="335" width="350" height="180" rx="28" fill="#fef3c7"/><text x="290" y="400" font-size="31" font-weight="700" fill="#92400e">实践与需求</text><text x="290" y="450" font-size="24" fill="#334155">故障 · 病痛 · 成本</text>
+  <rect x="625" y="150" width="350" height="180" rx="28" fill="#dbeafe"/><text x="800" y="215" font-size="31" font-weight="700" fill="#1e3a8a">科学研究</text><text x="800" y="265" font-size="24" fill="#334155">理论 · 测量 · 人才</text>
+  <rect x="1135" y="335" width="350" height="180" rx="28" fill="#ccfbf1"/><text x="1310" y="400" font-size="31" font-weight="700" fill="#115e59">工程试验</text><text x="1310" y="450" font-size="24" fill="#334155">原型 · 反馈 · 放大</text>
+  <rect x="625" y="560" width="350" height="180" rx="28" fill="#dcfce7"/><text x="800" y="625" font-size="31" font-weight="700" fill="#166534">产品与工具</text><text x="800" y="675" font-size="24" fill="#334155">扩散 · 新仪器 · 数据</text></g>
+  <g fill="none" stroke="#0f766e" stroke-width="6" marker-end="url(#i)"><path d="M440 340C520 270 575 235 615 225"/><path d="M985 225C1065 255 1120 300 1160 335"/><path d="M1160 525C1080 600 1020 630 985 642"/><path d="M615 642C520 600 445 540 420 510"/></g>
+  <circle cx="800" cy="430" r="105" fill="#0f766e"/><text x="800" y="420" text-anchor="middle" font-family="sans-serif" font-size="29" font-weight="700" fill="#ffffff">双向喂养</text><text x="800" y="462" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#ccfbf1">长期累积</text>
+  <text x="800" y="825" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#475569">公共研究扩大可探索空间，企业与用户把知识变成可用方案</text>
+</svg>

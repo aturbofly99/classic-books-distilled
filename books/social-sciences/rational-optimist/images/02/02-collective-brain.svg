@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">集体大脑的四个条件</title><desc id="desc">创新能力取决于有效规模、连接结构、传承技术和认知多样性，过度隔离或过度同步都会降低表现。</desc>
+  <rect width="1600" height="900" fill="#f8fafc"/><text x="90" y="92" font-family="sans-serif" font-size="42" font-weight="700" fill="#0f172a">集体大脑 ≠ 单纯“人多”</text>
+  <circle cx="800" cy="455" r="150" fill="#1d4ed8"/><text x="800" y="440" text-anchor="middle" font-family="sans-serif" font-size="35" font-weight="700" fill="#ffffff">累积创新</text><text x="800" y="490" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#dbeafe">保存 · 组合 · 试错</text>
+  <g font-family="sans-serif" text-anchor="middle"><rect x="120" y="175" width="440" height="170" rx="28" fill="#dbeafe"/><text x="340" y="240" font-size="30" font-weight="700" fill="#1e3a8a">有效规模</text><text x="340" y="292" font-size="24" fill="#334155">真正能相互学习的人数</text>
+  <rect x="1040" y="175" width="440" height="170" rx="28" fill="#ccfbf1"/><text x="1260" y="240" font-size="30" font-weight="700" fill="#115e59">连接结构</text><text x="1260" y="292" font-size="24" fill="#334155">局部试验 + 跨群体桥梁</text>
+  <rect x="120" y="600" width="440" height="170" rx="28" fill="#fef3c7"/><text x="340" y="665" font-size="30" font-weight="700" fill="#92400e">传承技术</text><text x="340" y="717" font-size="24" fill="#334155">语言、文字、标准与存档</text>
+  <rect x="1040" y="600" width="440" height="170" rx="28" fill="#ede9fe"/><text x="1260" y="665" font-size="30" font-weight="700" fill="#5b21b6">认知多样性</text><text x="1260" y="717" font-size="24" fill="#334155">不同技能、经验与模型</text></g>
+  <g stroke="#94a3b8" stroke-width="5"><line x1="545" y1="325" x2="680" y2="390"/><line x1="1055" y1="325" x2="920" y2="390"/><line x1="545" y1="625" x2="680" y2="520"/><line x1="1055" y1="625" x2="920" y2="520"/></g>
+  <text x="800" y="835" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#9a3412">风险：太少连接会丢技能；连接过密、信息同质会过早收敛</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">手机如何降低交易摩擦</title><desc id="desc">移动通信把价格信息、匹配、支付和信用连接起来，降低浪费并扩大市场，同时依赖电力与治理基础。</desc>
+  <defs><marker id="m" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#2563eb"/></marker></defs>
+  <rect width="1600" height="900" fill="#f8fafc"/><text x="90" y="92" font-family="sans-serif" font-size="42" font-weight="700" fill="#0f172a">一部手机跨过四道市场摩擦</text>
+  <g font-family="sans-serif" text-anchor="middle"><rect x="80" y="260" width="290" height="210" rx="28" fill="#dbeafe"/><text x="225" y="330" font-size="30" font-weight="700" fill="#1e3a8a">价格信息</text><text x="225" y="385" font-size="23" fill="#334155">哪里缺货？</text><text x="225" y="425" font-size="23" fill="#334155">哪里报价更好？</text>
+  <rect x="460" y="260" width="290" height="210" rx="28" fill="#ccfbf1"/><text x="605" y="330" font-size="30" font-weight="700" fill="#115e59">供需匹配</text><text x="605" y="385" font-size="23" fill="#334155">调整路线与时间</text><text x="605" y="425" font-size="23" fill="#334155">减少等待和浪费</text>
+  <rect x="840" y="260" width="290" height="210" rx="28" fill="#dcfce7"/><text x="985" y="330" font-size="30" font-weight="700" fill="#166534">移动支付</text><text x="985" y="385" font-size="23" fill="#334155">收款、汇款与储蓄</text><text x="985" y="425" font-size="23" fill="#334155">减少现金风险</text>
+  <rect x="1220" y="260" width="290" height="210" rx="28" fill="#ede9fe"/><text x="1365" y="330" font-size="30" font-weight="700" fill="#5b21b6">交易记录</text><text x="1365" y="385" font-size="23" fill="#334155">形成信用线索</text><text x="1365" y="425" font-size="23" fill="#334155">扩大经营半径</text></g>
+  <g stroke="#2563eb" stroke-width="5" marker-end="url(#m)"><line x1="370" y1="365" x2="450" y2="365"/><line x1="750" y1="365" x2="830" y2="365"/><line x1="1130" y1="365" x2="1210" y2="365"/></g>
+  <rect x="170" y="600" width="1260" height="150" rx="26" fill="#fff7ed"/><text x="800" y="655" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#9a3412">数字市场仍需要公共底座</text><text x="800" y="705" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#7c2d12">电力 · 频谱 · 身份 · 代理网络 · 竞争 · 反诈骗与消费者保护</text>
+</svg>

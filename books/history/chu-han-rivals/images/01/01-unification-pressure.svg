@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#64748B"/></marker></defs>
+<rect width="1600" height="900" fill="#09111F"/><rect x="60" y="52" width="12" height="110" rx="6" fill="#F59E0B"/>
+<text x="100" y="105" fill="#F8FAFC" font-family="Arial,'PingFang SC'" font-size="46" font-weight="700">统一帝国的双面结构</text>
+<text x="100" y="157" fill="#94A3B8" font-family="Arial,'PingFang SC'" font-size="25">同一套能力既创造整合，也放大压力</text>
+<g font-family="Arial,'PingFang SC'">
+  <rect x="100" y="302" width="245" height="198" rx="24" fill="#141B2D" stroke="#F59E0B" stroke-width="3"/>
+  <circle cx="142" cy="348" r="21" fill="#F59E0B"/><text x="142" y="357" text-anchor="middle" fill="#09111F" font-size="23" font-weight="700">1</text>
+  <text x="222" y="423" text-anchor="middle" fill="#F8FAFC" font-size="26" font-weight="700">统一尺度</text>
+  <rect x="485" y="302" width="245" height="198" rx="24" fill="#141B2D" stroke="#60A5FA" stroke-width="3"/>
+  <circle cx="527" cy="348" r="21" fill="#60A5FA"/><text x="527" y="357" text-anchor="middle" fill="#09111F" font-size="23" font-weight="700">2</text>
+  <text x="607" y="423" text-anchor="middle" fill="#F8FAFC" font-size="26" font-weight="700">跨区动员</text>
+  <rect x="870" y="302" width="245" height="198" rx="24" fill="#141B2D" stroke="#34D399" stroke-width="3"/>
+  <circle cx="912" cy="348" r="21" fill="#34D399"/><text x="912" y="357" text-anchor="middle" fill="#09111F" font-size="23" font-weight="700">3</text>
+  <text x="992" y="423" text-anchor="middle" fill="#F8FAFC" font-size="26" font-weight="700">高压征发</text>
+  <rect x="1255" y="302" width="245" height="198" rx="24" fill="#141B2D" stroke="#F472B6" stroke-width="3"/>
+  <circle cx="1297" cy="348" r="21" fill="#F472B6"/><text x="1297" y="357" text-anchor="middle" fill="#09111F" font-size="23" font-weight="700">4</text>
+  <text x="1377" y="423" text-anchor="middle" fill="#F8FAFC" font-size="26" font-weight="700">社会透支</text>
+  <path d="M360 401H467" stroke="#64748B" stroke-width="5" marker-end="url(#a)"/>
+  <path d="M745 401H852" stroke="#64748B" stroke-width="5" marker-end="url(#a)"/>
+  <path d="M1130 401H1237" stroke="#64748B" stroke-width="5" marker-end="url(#a)"/>
+<rect x="175" y="628" width="1250" height="126" rx="28" fill="#2A2112" stroke="#F59E0B" stroke-width="2"/>
+<text x="800" y="704" text-anchor="middle" fill="#FEF3C7" font-size="31" font-weight="700">基础设施可继承，动员强度必须调整</text>
+<text x="1490" y="840" text-anchor="end" fill="#475569" font-size="20">《楚汉双雄》精读 · 01</text>
+</g></svg>

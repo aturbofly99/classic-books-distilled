@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">从财富目标到生活结果</title>
+  <desc id="desc">投资应从生活目标出发，经过现金底线、资产配置、企业与价格、仓位与纪律，最终回到家庭安全、时间自由和选择能力。</desc>
+  <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#335C67"/></marker></defs>
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="100" y="95" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="600" fill="#16324F">投资的终点必须回到生活</text>
+  <text x="100" y="145" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" fill="#5E6C76">如果账户增长破坏了家庭、睡眠与选择，方法就偏离了目标</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <rect x="80" y="310" width="260" height="200" rx="24" fill="#16324F"/>
+    <text x="210" y="382" text-anchor="middle" font-size="30" font-weight="600" fill="#FFFFFF">生活目标</text>
+    <text x="210" y="430" text-anchor="middle" font-size="21" fill="#DCE7EC">未来要过怎样的生活</text>
+    <text x="210" y="465" text-anchor="middle" font-size="21" fill="#DCE7EC">钱在何时派什么用场</text>
+
+    <rect x="400" y="310" width="260" height="200" rx="24" fill="#DDEBE5"/>
+    <text x="530" y="382" text-anchor="middle" font-size="30" font-weight="600" fill="#1F6F5B">保护底线</text>
+    <text x="530" y="430" text-anchor="middle" font-size="21" fill="#16324F">应急资金 · 保险</text>
+    <text x="530" y="465" text-anchor="middle" font-size="21" fill="#16324F">不借钱投资</text>
+
+    <rect x="720" y="310" width="260" height="200" rx="24" fill="#E4E8EF"/>
+    <text x="850" y="382" text-anchor="middle" font-size="30" font-weight="600" fill="#476A8A">建立系统</text>
+    <text x="850" y="430" text-anchor="middle" font-size="21" fill="#16324F">价值 · 价格 · 配置</text>
+    <text x="850" y="465" text-anchor="middle" font-size="21" fill="#16324F">仓位 · 复核</text>
+
+    <rect x="1040" y="310" width="260" height="200" rx="24" fill="#F3DFC7"/>
+    <text x="1170" y="382" text-anchor="middle" font-size="30" font-weight="600" fill="#B56A2D">长期执行</text>
+    <text x="1170" y="430" text-anchor="middle" font-size="21" fill="#16324F">持续投入 · 允许波动</text>
+    <text x="1170" y="465" text-anchor="middle" font-size="21" fill="#16324F">证据改变才调整</text>
+
+    <rect x="1360" y="310" width="170" height="200" rx="24" fill="#1F6F5B"/>
+    <text x="1445" y="370" text-anchor="middle" font-size="28" font-weight="600" fill="#FFFFFF">生活结果</text>
+    <text x="1445" y="420" text-anchor="middle" font-size="20" fill="#E8F2EE">安全</text>
+    <text x="1445" y="455" text-anchor="middle" font-size="20" fill="#E8F2EE">自由</text>
+    <text x="1445" y="490" text-anchor="middle" font-size="20" fill="#E8F2EE">选择能力</text>
+  </g>
+  <g stroke="#335C67" stroke-width="5" fill="none" marker-end="url(#arrow)">
+    <path d="M340 410 H380"/><path d="M660 410 H700"/><path d="M980 410 H1020"/><path d="M1300 410 H1340"/>
+  </g>
+  <path d="M1445 540 C1445 730 250 760 210 540" stroke="#335C67" stroke-width="5" stroke-dasharray="10 10" fill="none" marker-end="url(#arrow)"/>
+  <text x="800" y="700" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="27" font-weight="600" fill="#16324F">生活变化会反过来改变目标、期限与风险承受力</text>
+  <rect x="295" y="770" width="1010" height="75" rx="18" fill="#E9E1CF"/>
+  <text x="800" y="818" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="26" font-weight="600" fill="#16324F">财富是实现生活目标的工具，不是把欲望无限抬高的计分板</text>
+</svg>

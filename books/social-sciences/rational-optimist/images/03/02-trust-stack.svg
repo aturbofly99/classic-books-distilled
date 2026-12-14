@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">陌生人合作的四层底座</title><desc id="desc">从行为倾向、重复关系、正式制度到政治约束，四层共同支撑可扩展信任。</desc>
+  <rect width="1600" height="900" fill="#f8fafc"/><text x="90" y="92" font-family="sans-serif" font-size="42" font-weight="700" fill="#0f172a">可扩展信任，需要四层共同承重</text>
+  <g font-family="sans-serif"><rect x="180" y="155" width="1240" height="130" rx="22" fill="#ede9fe"/><text x="230" y="215" font-size="30" font-weight="700" fill="#5b21b6">4　政治约束</text><text x="560" y="215" font-size="25" fill="#334155">规则制定者也受约束；言论、结社与权利可纠错</text><text x="560" y="255" font-size="22" fill="#7c3aed">失效：财富或权力可以任意改规则</text>
+  <rect x="240" y="315" width="1120" height="130" rx="22" fill="#dbeafe"/><text x="290" y="375" font-size="30" font-weight="700" fill="#1d4ed8">3　正式制度</text><text x="620" y="375" font-size="25" fill="#334155">合同、司法、货币、审计、监管与标准</text><text x="620" y="415" font-size="22" fill="#2563eb">失效：纸面规则选择性执行</text>
+  <rect x="300" y="475" width="1000" height="130" rx="22" fill="#ccfbf1"/><text x="350" y="535" font-size="30" font-weight="700" fill="#0f766e">2　关系与声誉</text><text x="680" y="535" font-size="25" fill="#334155">重复交易、行业规范、评价与共同体</text><text x="680" y="575" font-size="22" fill="#0f766e">失效：身份可随时更换，坏行为不可见</text>
+  <rect x="360" y="635" width="880" height="130" rx="22" fill="#dcfce7"/><text x="410" y="695" font-size="30" font-weight="700" fill="#166534">1　行为基础</text><text x="710" y="695" font-size="25" fill="#334155">同情、公平感、互惠与惩罚欺骗</text><text x="710" y="735" font-size="22" fill="#15803d">局限：对熟人和本群体更强</text></g>
+  <text x="800" y="835" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#475569">下层让合作发生，上层让合作跨越熟人圈并可持续</text>
+</svg>

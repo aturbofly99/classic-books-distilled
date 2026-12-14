@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">贸易的两本账</title><desc id="desc">贸易的分散消费者收益与集中地区损失需分别核算，调整政策决定总收益是否包容。</desc>
+  <rect width="1600" height="900" fill="#f8fafc"/><text x="90" y="92" font-family="sans-serif" font-size="42" font-weight="700" fill="#0f172a">贸易增加总量，不会自动完成补偿</text>
+  <rect x="90" y="175" width="660" height="500" rx="30" fill="#ecfdf5"/><text x="420" y="245" text-anchor="middle" font-family="sans-serif" font-size="33" font-weight="700" fill="#166534">分散收益</text><g font-family="sans-serif" font-size="25" fill="#334155"><text x="150" y="330">✓ 更低消费价格</text><text x="150" y="395">✓ 更多品种与投入品</text><text x="150" y="460">✓ 出口与规模市场</text><text x="150" y="525">✓ 知识和竞争扩散</text></g>
+  <rect x="850" y="175" width="660" height="500" rx="30" fill="#fff7ed"/><text x="1180" y="245" text-anchor="middle" font-family="sans-serif" font-size="33" font-weight="700" fill="#9a3412">集中损失</text><g font-family="sans-serif" font-size="25" fill="#334155"><text x="910" y="330">× 工厂与岗位关闭</text><text x="910" y="395">× 地区税基和房价下降</text><text x="910" y="460">× 技能难以快速迁移</text><text x="910" y="525">× 社区长期适应成本</text></g>
+  <rect x="260" y="735" width="1080" height="90" rx="20" fill="#dbeafe"/><text x="800" y="792" text-anchor="middle" font-family="sans-serif" font-size="26" fill="#1e3a8a">桥梁：教育与转岗 · 社会保险 · 住房与迁移 · 地区投资 · 竞争政策</text>
+</svg>

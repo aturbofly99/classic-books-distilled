@@ -35,15 +35,18 @@
 | 书籍 | 作者 | 主题 | 状态 |
 |---|---|---|---|
 | [《一本书读懂财报》](books/finance/understanding-financial-statements/) | 肖星 | 三张财务报表、财务分析、商业模式、价值与风险 | 8 篇已完成 |
+| [《肖星的财务思维课》](books/finance/financial-thinking-course/) | 肖星 | 业务流程、财务痕迹、经营诊断与管理决策 | 20 章与 3 个附录已核读 |
 | [《门口的野蛮人》](books/finance/barbarians-at-the-gate/) | 布赖恩·伯勒、约翰·希利亚尔 | 公司治理、杠杆收购、华尔街金融史 | 5 篇已完成 |
 | [《段永平投资问答录（商业逻辑篇）》](books/finance/duan-yongping-business-logic/) | 雪球专刊编，@Zliya 整理 | 商业模式、企业文化、产品、品牌、长期主义 | 5 篇已完成 |
 | [《投资至简》](books/finance/investment-simplicity/) | 静逸投资 | 价值投资、商业模式、护城河、检查清单 | 9 篇已完成 |
+| [《投资要义》（增订版）](books/finance/investment-essentials/) | 刘诚 | 估值、低估分散、股债配置、投资工具与价值兑现 | 6 篇已完成 |
+| [《投资大白话（雪球「岛」系列）》](books/finance/investment-in-plain-language/) | 我是腾腾爸 | 价值投资、企业估值、仓位容错、市场失衡与投资心理 | 7 篇已完成 |
 | [《奥马哈之雾（珍藏版）》](books/finance/fog-of-omaha/) | 任俊杰、朱晓芸 | 价值投资、企业分析、护城河、安全边际与长期复利 | 9 篇已完成 |
 | [《失落的百年致富圣经》](books/finance/lost-century-wealth-classics/) | 华勒思·华特斯、P. T. 巴纳姆、乔治·克拉森 | 财富观、商业经营、储蓄复利与风险控制 | 10 篇已完成 |
 | [《富爸爸穷爸爸》](books/finance/rich-dad-poor-dad/) | 罗伯特·清崎 | 财务教育、现金流、资产与负债、投资能力 | 5 篇已完成 |
 | [《富爸爸：房地产投资指南》](books/finance/rich-dad-real-estate-guide/) | 罗伯特·清崎主编 | 房地产分析、融资、运营、开发增值与风险控制 | 12 篇已完成 |
 | [《哈佛极简经济学》](books/finance/harvard-minimalist-economics/) | 斯凯恩 | 稀缺、价格、企业、博弈、宏观经济与国际贸易 | 8 篇已完成 |
-| [《经济学的思维方式（第13版）》](books/finance/economic-way-of-thinking/) | 保罗·海恩、彼得·勃特克、大卫·普雷契特科 | 社会协作、价格信号、企业家、制度、货币与增长 | 8 篇初稿，待全文复核 |
+| [《经济学的思维方式（第13版）》](books/finance/economic-way-of-thinking/) | 保罗·海恩、彼得·勃特克、大卫·普雷契特科 | 社会协作、价格信号、企业家、制度、货币与增长 | 8 篇，全文复核完成 |
 | [《周期、估值与人性》](books/finance/cycle-valuation-human-nature/) | 凌鹏 | A 股史、投资周期、估值、市场风格与行为 | 5 篇已完成 |
 | [《长期的力量》](books/finance/the-power-of-long-term/) | 梁宇峰 | 投资体系、基本面研究、估值、行为偏差 | 5 篇已完成 |
 | [《十年轮回》](books/finance/ten-year-cycle-financial-crises/) | 沈联涛 | 亚洲金融危机、全球资本流动、银行、监管与治理 | 15 篇已完成 |
@@ -62,6 +65,9 @@
 | [《祥瑞：王莽和他的时代》](books/history/auspicious-omens-wang-mang/) | 张向荣 | 王莽、新朝、经学政治、祥瑞与两汉制度转型 | 8 篇已完成 |
 | [《神奇的北魏》](books/history/marvelous-northern-wei/) | 张小泱 | 国家形成、太和改革、六镇起事与北朝转型 | 9 篇已完成 |
 | [《曾国藩传（张宏杰全新增补版）》](books/history/zeng-guofan-zhang-hongjie/) | 张宏杰 | 自我改造、湘军组织、战后治理、洋务外交与家风 | 12 篇已完成 |
+| [《楚汉双雄》](books/history/chu-han-rivals/) | 渤海小吏 | 秦亡、楚汉战争、后勤、联盟政治与组织能力 | 9 篇已完成 |
+| [《饥饿的盛世：乾隆时代的得与失》](books/history/hungry-prosperity/) | 张宏杰 | 乾隆朝的增长、集权、边疆战争、文字狱、腐败与外交 | 9 篇已完成 |
+| [《先秦诸子（2024）》](books/history/pre-qin-thinkers/) | 易中天 | 礼乐秩序、儒墨道法、个人边界、人性与制度约束 | 8 篇已完成 |
 
 ### [社会科学](books/social-sciences/)
 
@@ -73,6 +79,8 @@
 | [《我在深圳当市长》](books/social-sciences/mayor-of-shenzhen/) | 李子彬 | 城市转型、科技产业、政府改革、国企与基础设施 | 12 篇已完成 |
 | [《李光耀观天下》](books/social-sciences/one-mans-view-of-the-world/) | 李光耀 | 大国格局、地区发展、新加坡治理与全球风险 | 10 篇已完成 |
 | [《把自己作为方法》](books/social-sciences/self-as-method/) | 项飙、吴琦 | 个人经验问题化、悬浮、人的再生产、阶层流动与共同体 | 7 篇已完成 |
+| [《理性乐观派（典藏版）》](books/social-sciences/rational-optimist/) | 马特·里德利 | 交换、集体智慧、繁荣、创新、风险与气候 | 12 篇已完成 |
+| [《历史深处的忧虑：近距离看美国之一》](books/social-sciences/worries-deep-in-history/) | 林达 | 公民权、权力约束、表达自由、刑事审判与共同生活 | 11 篇已完成 |
 
 ### [个人成长](books/personal-growth/)
 
@@ -86,6 +94,7 @@
 | [《纳瓦尔宝典》](books/personal-growth/the-almanack-of-naval-ravikant/) | 埃里克·乔根森（编） | 财富、判断力、幸福、个人自由 | 5 篇已完成 |
 | [《向上生长》](books/personal-growth/upward-growth/) | 九边 | 学习、阶层、习惯、职业与财富判断 | 5 篇已完成 |
 | [《罗素论幸福》](books/personal-growth/conquest-of-happiness/) | 伯特兰·罗素 | 幸福、外向关切、爱、工作与生活尺度 | 8 篇正文精读已完成 |
+| [《从负债2000万到心想事成每一天》](books/personal-growth/debt-to-wishes/) | 小池浩 | 自我对话、目标、行动、感恩、负债与关系支持 | 7 篇已完成 |
 
 ### [商业与职场](books/business-career/)
 
@@ -169,4 +178,3 @@
 本仓库中的文章和原创信息图是对相关书籍的评论、分析与知识整理，不包含原书全文，也不能替代购买和阅读原书。
 
 书名、原文引用及其他第三方材料的版权归各自权利人所有。除特别标注外，本仓库原创文章和图表采用 [CC BY-NC-SA 4.0](LICENSE) 许可。
-

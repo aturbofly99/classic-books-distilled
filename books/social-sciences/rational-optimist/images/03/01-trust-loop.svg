@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">从一次交易到可信合作</title><desc id="desc">可观察行为、稳定身份和未来交易形成声誉反馈，使守约成为长期有利策略。</desc>
+  <defs><marker id="t" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#0f766e"/></marker></defs>
+  <rect width="1600" height="900" fill="#f8fafc"/><text x="90" y="92" font-family="sans-serif" font-size="42" font-weight="700" fill="#0f172a">信任不是口号，而是反馈结构</text>
+  <g font-family="sans-serif" text-anchor="middle"><rect x="600" y="150" width="400" height="135" rx="26" fill="#dbeafe"/><text x="800" y="210" font-size="29" font-weight="700" fill="#1e3a8a">行为可被观察</text><text x="800" y="252" font-size="23" fill="#334155">质量、履约与投诉留下记录</text>
+  <rect x="1080" y="375" width="400" height="135" rx="26" fill="#ccfbf1"/><text x="1280" y="435" font-size="29" font-weight="700" fill="#115e59">身份持续存在</text><text x="1280" y="477" font-size="23" fill="#334155">不能低成本换壳逃责</text>
+  <rect x="600" y="615" width="400" height="135" rx="26" fill="#dcfce7"/><text x="800" y="675" font-size="29" font-weight="700" fill="#166534">未来交易重要</text><text x="800" y="717" font-size="23" fill="#334155">复购、合作与融资仍在后面</text>
+  <rect x="120" y="375" width="400" height="135" rx="26" fill="#fef3c7"/><text x="320" y="435" font-size="29" font-weight="700" fill="#92400e">守约获得回报</text><text x="320" y="477" font-size="23" fill="#334155">信誉降低下一次交易成本</text></g>
+  <g fill="none" stroke="#0f766e" stroke-width="6" marker-end="url(#t)"><path d="M980 260C1110 290 1210 325 1260 365"/><path d="M1260 520C1200 600 1080 655 1010 675"/><path d="M590 680C470 635 360 575 330 520"/><path d="M335 365C420 285 540 240 590 225"/></g>
+  <circle cx="800" cy="450" r="112" fill="#0f766e"/><text x="800" y="440" text-anchor="middle" font-family="sans-serif" font-size="32" font-weight="700" fill="#ffffff">可信合作</text><text x="800" y="482" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#ccfbf1">陌生人也能交易</text>
+  <text x="800" y="835" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#9a3412">匿名、一次性、不可追责的市场会切断这条循环</text>
+</svg>

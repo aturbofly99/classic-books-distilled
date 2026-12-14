@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">模仿与交换的差别</title><desc id="desc">模仿沿传承链复制知识，交换使不同知识横向连接并产生重组。</desc>
+  <defs><marker id="b" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#64748b"/></marker><marker id="g" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#0f766e"/></marker></defs>
+  <rect width="1600" height="900" fill="#f8fafc"/><text x="90" y="92" font-family="sans-serif" font-size="42" font-weight="700" fill="#0f172a">保存知识，与组合知识</text>
+  <rect x="90" y="155" width="675" height="630" rx="28" fill="#f1f5f9"/>
+  <text x="427" y="220" text-anchor="middle" font-family="sans-serif" font-size="32" font-weight="700" fill="#334155">模仿：纵向传承</text>
+  <g font-family="sans-serif" font-size="25" text-anchor="middle"><circle cx="427" cy="325" r="62" fill="#cbd5e1"/><text x="427" y="334" fill="#0f172a">一代</text><circle cx="427" cy="490" r="62" fill="#cbd5e1"/><text x="427" y="499" fill="#0f172a">二代</text><circle cx="427" cy="655" r="62" fill="#cbd5e1"/><text x="427" y="664" fill="#0f172a">三代</text></g>
+  <line x1="427" y1="390" x2="427" y2="423" stroke="#64748b" stroke-width="5" marker-end="url(#b)"/><line x1="427" y1="555" x2="427" y2="588" stroke="#64748b" stroke-width="5" marker-end="url(#b)"/>
+  <text x="427" y="750" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#475569">强项：保真　弱点：同一做法反复复制</text>
+  <rect x="835" y="155" width="675" height="630" rx="28" fill="#ecfdf5"/>
+  <text x="1172" y="220" text-anchor="middle" font-family="sans-serif" font-size="32" font-weight="700" fill="#166534">交换：横向重组</text>
+  <g font-family="sans-serif" font-size="23" text-anchor="middle"><circle cx="995" cy="355" r="68" fill="#99f6e4"/><text x="995" y="364" fill="#134e4a">材料</text><circle cx="1348" cy="355" r="68" fill="#99f6e4"/><text x="1348" y="364" fill="#134e4a">工具</text><circle cx="995" cy="630" r="68" fill="#99f6e4"/><text x="995" y="639" fill="#134e4a">需求</text><circle cx="1348" cy="630" r="68" fill="#99f6e4"/><text x="1348" y="639" fill="#134e4a">技法</text><circle cx="1172" cy="492" r="82" fill="#0f766e"/><text x="1172" y="501" fill="#ffffff" font-weight="700">新组合</text></g>
+  <g stroke="#0f766e" stroke-width="5" marker-end="url(#g)"><line x1="1045" y1="399" x2="1100" y2="444"/><line x1="1298" y1="399" x2="1243" y2="444"/><line x1="1045" y1="586" x2="1100" y2="541"/><line x1="1298" y1="586" x2="1243" y2="541"/></g>
+  <text x="1172" y="750" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#166534">不同知识相遇，组合空间随网络扩张</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">贪婪与恐惧如何自我强化</title>
+  <desc id="desc">上涨带来确信和加仓，估值透支后损失触发恐惧和卖出，价格继续下跌又强化悲观；计划、仓位与证据复核可以中断循环。</desc>
+  <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#335C67"/></marker></defs>
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="100" y="95" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="600" fill="#16324F">情绪会把价格运动误认成事实</text>
+  <text x="100" y="145" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" fill="#5E6C76">上涨奖励冒险，下跌唤醒旧伤，两个方向都可能自我强化</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <circle cx="800" cy="450" r="120" fill="#16324F"/>
+    <text x="800" y="435" text-anchor="middle" font-size="33" font-weight="600" fill="#FFFFFF">情绪循环</text>
+    <text x="800" y="482" text-anchor="middle" font-size="22" fill="#DCE7EC">价格被当成证据</text>
+
+    <rect x="180" y="220" width="360" height="155" rx="24" fill="#DDEBE5"/>
+    <text x="360" y="280" text-anchor="middle" font-size="29" font-weight="600" fill="#1F6F5B">价格上涨</text>
+    <text x="360" y="328" text-anchor="middle" font-size="22" fill="#16324F">成功感压低风险意识</text>
+    <rect x="1060" y="220" width="360" height="155" rx="24" fill="#F3DFC7"/>
+    <text x="1240" y="280" text-anchor="middle" font-size="29" font-weight="600" fill="#B56A2D">乐观加仓</text>
+    <text x="1240" y="328" text-anchor="middle" font-size="22" fill="#16324F">更高价格被解释为更安全</text>
+    <rect x="1060" y="585" width="360" height="155" rx="24" fill="#F0D5CD"/>
+    <text x="1240" y="645" text-anchor="middle" font-size="29" font-weight="600" fill="#A34A28">损失与恐惧</text>
+    <text x="1240" y="693" text-anchor="middle" font-size="22" fill="#16324F">旧伤把未来想成灾难</text>
+    <rect x="180" y="585" width="360" height="155" rx="24" fill="#E4E8EF"/>
+    <text x="360" y="645" text-anchor="middle" font-size="29" font-weight="600" fill="#476A8A">悲观卖出</text>
+    <text x="360" y="693" text-anchor="middle" font-size="22" fill="#16324F">更低价格被解释为更危险</text>
+  </g>
+  <g stroke="#335C67" stroke-width="5" fill="none" marker-end="url(#arrow)">
+    <path d="M540 295 C720 170 880 170 1040 295"/>
+    <path d="M1240 375 V565"/>
+    <path d="M1060 665 C850 800 700 800 560 665"/>
+    <path d="M360 585 V395"/>
+  </g>
+  <rect x="590" y="715" width="420" height="95" rx="22" fill="#1F6F5B"/>
+  <text x="800" y="755" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="25" font-weight="600" fill="#FFFFFF">中断循环</text>
+  <text x="800" y="790" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="20" fill="#E8F2EE">预案 · 仓位 · 证据复核</text>
+</svg>

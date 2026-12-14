@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">国家、行业、企业三层体系</title>
+  <desc id="desc">投资选择由国家制度与经济基础、行业结构与需求寿命、企业质量与价格三层依次筛选，任何单项指标都不能跳过前两层。</desc>
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="100" y="95" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="600" fill="#16324F">从大环境到具体价格，选择顺序不能倒置</text>
+  <text x="100" y="145" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" fill="#5E6C76">三层体系的价值，是防止一个便宜指标遮住更大的风险</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <polygon points="800,200 1080,440 520,440" fill="#1F6F5B"/>
+    <text x="800" y="330" text-anchor="middle" font-size="34" font-weight="600" fill="#FFFFFF">企业</text>
+    <text x="800" y="375" text-anchor="middle" font-size="22" fill="#E8F2EE">盈利 · 资产 · 治理 · 价格</text>
+    <polygon points="520,460 1080,460 1280,650 320,650" fill="#476A8A"/>
+    <text x="800" y="535" text-anchor="middle" font-size="34" font-weight="600" fill="#FFFFFF">行业</text>
+    <text x="800" y="585" text-anchor="middle" font-size="22" fill="#E8EDF3">需求寿命 · 竞争结构 · 资本回报</text>
+    <polygon points="320,670 1280,670 1450,820 150,820" fill="#16324F"/>
+    <text x="800" y="735" text-anchor="middle" font-size="34" font-weight="600" fill="#FFFFFF">国家与制度</text>
+    <text x="800" y="785" text-anchor="middle" font-size="22" fill="#DCE7EC">产权 · 市场规则 · 经济与金融基础</text>
+  </g>
+  <text x="1270" y="305" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" font-weight="600" fill="#A34A28">不能从低 PE 直接跳到买入</text>
+  <path d="M1250 320 L1090 395" stroke="#A34A28" stroke-width="4" fill="none"/>
+</svg>

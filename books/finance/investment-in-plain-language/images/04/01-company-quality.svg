@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">企业质量的四问</title>
+  <desc id="desc">判断企业质量要同时考察客户付费、竞争壁垒、再投资效率和股东价值归属，四问共同决定一门生意能否耐久。</desc>
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <text x="100" y="95" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="600" fill="#16324F">好企业不是一组漂亮比率，而是四个机制同时成立</text>
+  <text x="100" y="145" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" fill="#5E6C76">每一问都能把“好生意”从口号变成可调查的对象</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <rect x="110" y="225" width="650" height="240" rx="26" fill="#DDEBE5"/>
+    <text x="160" y="290" font-size="31" font-weight="600" fill="#1F6F5B">1 客户为什么持续付钱？</text>
+    <text x="160" y="345" font-size="24" fill="#16324F">需求是否耐久，产品是否真正解决问题</text>
+    <text x="160" y="390" font-size="24" fill="#16324F">复购、提价与替代成本来自哪里</text>
+
+    <rect x="840" y="225" width="650" height="240" rx="26" fill="#E4E8EF"/>
+    <text x="890" y="290" font-size="31" font-weight="600" fill="#476A8A">2 竞争者为什么抢不走？</text>
+    <text x="890" y="345" font-size="24" fill="#16324F">品牌、技术、网络或成本优势是否可复制</text>
+    <text x="890" y="390" font-size="24" fill="#16324F">竞争会不会把超额利润拉回平均</text>
+
+    <rect x="110" y="520" width="650" height="240" rx="26" fill="#F3DFC7"/>
+    <text x="160" y="585" font-size="31" font-weight="600" fill="#B56A2D">3 增长需要多少新资本？</text>
+    <text x="160" y="640" font-size="24" fill="#16324F">新增收入是否必须同步增加重资产与负债</text>
+    <text x="160" y="685" font-size="24" fill="#16324F">再投资回报能否高于资本成本</text>
+
+    <rect x="840" y="520" width="650" height="240" rx="26" fill="#E9E1CF"/>
+    <text x="890" y="585" font-size="31" font-weight="600" fill="#7A5C2E">4 成果怎样归属股东？</text>
+    <text x="890" y="640" font-size="24" fill="#16324F">分红、回购与留存利润是否理性</text>
+    <text x="890" y="685" font-size="24" fill="#16324F">治理是否保护小股东的经济利益</text>
+  </g>
+</svg>
