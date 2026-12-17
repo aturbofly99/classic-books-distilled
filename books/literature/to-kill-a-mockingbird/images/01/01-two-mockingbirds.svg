@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#9CA3AF"/></marker></defs>
+  <rect width="1600" height="900" fill="#101418"/>
+  <text x="90" y="90" fill="#F5F1E8" font-family="Arial,'PingFang SC'" font-size="46" font-weight="700">两只“知更鸟”：同一种凝视，不同的权力后果</text>
+  <text x="90" y="138" fill="#9CA3AF" font-family="Arial,'PingFang SC'" font-size="24">小说把儿童传闻与种族偏见写成彼此映照的认识结构</text>
+  <g font-family="Arial,'PingFang SC'">
+    <rect x="90" y="205" width="660" height="475" rx="30" fill="#182028" stroke="#D6A85F" stroke-width="3"/>
+    <text x="420" y="270" text-anchor="middle" fill="#F1C879" font-size="38" font-weight="700">布·拉德利</text>
+    <text x="150" y="340" fill="#9CA3AF" font-size="24">别人给他的名字</text><text x="390" y="340" fill="#F5F1E8" font-size="27">怪人、幽灵、危险邻居</text>
+    <path d="M185 390H655" stroke="#4B5563" stroke-width="4" marker-end="url(#a)"/>
+    <text x="150" y="450" fill="#9CA3AF" font-size="24">逐渐出现的事实</text><text x="390" y="450" fill="#F5F1E8" font-size="27">礼物、毯子、最终救援</text>
+    <path d="M185 500H655" stroke="#4B5563" stroke-width="4" marker-end="url(#a)"/>
+    <text x="150" y="565" fill="#9CA3AF" font-size="24">结局</text><text x="390" y="565" fill="#7DD3A8" font-size="27" font-weight="700">相遇纠正想象，他被保护</text>
+    <rect x="850" y="205" width="660" height="475" rx="30" fill="#182028" stroke="#D16C6C" stroke-width="3"/>
+    <text x="1180" y="270" text-anchor="middle" fill="#F08B8B" font-size="38" font-weight="700">汤姆·鲁滨逊</text>
+    <text x="910" y="340" fill="#9CA3AF" font-size="24">别人给他的名字</text><text x="1150" y="340" fill="#F5F1E8" font-size="27">危险黑人、越界者、罪犯</text>
+    <path d="M945 390H1415" stroke="#4B5563" stroke-width="4" marker-end="url(#a)"/>
+    <text x="910" y="450" fill="#9CA3AF" font-size="24">法庭出现的事实</text><text x="1150" y="450" fill="#F5F1E8" font-size="27">伤势、左臂、证词漏洞</text>
+    <path d="M945 500H1415" stroke="#4B5563" stroke-width="4" marker-end="url(#a)"/>
+    <text x="910" y="565" fill="#9CA3AF" font-size="24">结局</text><text x="1150" y="565" fill="#F08B8B" font-size="27" font-weight="700">制度拒绝事实，他被杀死</text>
+    <rect x="240" y="735" width="1120" height="95" rx="24" fill="#252117" stroke="#D6A85F" stroke-width="2"/>
+    <text x="800" y="794" text-anchor="middle" fill="#F5E6C8" font-size="30" font-weight="700">传闻制造怪物；权力决定怪物想象会不会变成判决和死亡</text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#7C8798"/></marker></defs>
+  <rect width="1600" height="900" fill="#101418"/>
+  <text x="90" y="92" fill="#F5F1E8" font-family="Arial,'PingFang SC'" font-size="46" font-weight="700">偏见怎样把漏洞百出的指控变成有罪判决</text>
+  <text x="90" y="140" fill="#9CA3AF" font-family="Arial,'PingFang SC'" font-size="24">偏见不是证据缺席，而是预先安排证据的重量</text>
+  <g font-family="Arial,'PingFang SC'">
+    <g fill="#182028" stroke-width="3">
+      <rect x="70" y="285" width="260" height="230" rx="26" stroke="#D6A85F"/>
+      <rect x="370" y="285" width="260" height="230" rx="26" stroke="#D6A85F"/>
+      <rect x="670" y="285" width="260" height="230" rx="26" stroke="#D16C6C"/>
+      <rect x="970" y="285" width="260" height="230" rx="26" stroke="#D16C6C"/>
+      <rect x="1270" y="285" width="260" height="230" rx="26" stroke="#D16C6C"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="200" y="350" fill="#F1C879" font-size="29" font-weight="700">既有等级</text><text x="200" y="402" fill="#F5F1E8" font-size="23">白人证词默认</text><text x="200" y="437" fill="#F5F1E8" font-size="23">比黑人可信</text>
+      <text x="500" y="350" fill="#F1C879" font-size="29" font-weight="700">套用刻板印象</text><text x="500" y="402" fill="#F5F1E8" font-size="23">身份先生成</text><text x="500" y="437" fill="#F5F1E8" font-size="23">危险故事</text>
+      <text x="800" y="350" fill="#F08B8B" font-size="29" font-weight="700">证据被降权</text><text x="800" y="402" fill="#F5F1E8" font-size="23">伤势与左臂</text><text x="800" y="437" fill="#F5F1E8" font-size="23">无法改变预设</text>
+      <text x="1100" y="350" fill="#F08B8B" font-size="29" font-weight="700">陪审团服从</text><text x="1100" y="402" fill="#F5F1E8" font-size="23">维护共同体</text><text x="1100" y="437" fill="#F5F1E8" font-size="23">高于判断事实</text>
+      <text x="1400" y="350" fill="#F08B8B" font-size="29" font-weight="700">制度完成暴力</text><text x="1400" y="402" fill="#F5F1E8" font-size="23">有罪、监禁</text><text x="1400" y="437" fill="#F5F1E8" font-size="23">最终死亡</text>
+    </g>
+    <g stroke="#7C8798" stroke-width="5" marker-end="url(#a)">
+      <path d="M335 400H360"/><path d="M635 400H660"/><path d="M935 400H960"/><path d="M1235 400H1260"/>
+    </g>
+    <rect x="190" y="625" width="1220" height="125" rx="28" fill="#352020" stroke="#D16C6C" stroke-width="2"/>
+    <text x="800" y="681" text-anchor="middle" fill="#F7C5C5" font-size="29" font-weight="700">事实回答“发生了什么”</text>
+    <text x="800" y="720" text-anchor="middle" fill="#F5F1E8" font-size="27">权力却在回答：谁有资格让自己的事实被相信</text>
+  </g>
+</svg>
