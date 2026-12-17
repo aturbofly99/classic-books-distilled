@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+<title id="title">货物越多，共同单位能省去多少次报价？</title><desc id="desc">只计算不重复的报价种类。商品的品质、路费与能否成交仍需另行判断。</desc>
+<defs><marker id="arrow" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 L13 7 L1 13 Z" fill="#106D65"/></marker></defs>
+<g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#FAF8F0"/>
+<rect x="0" y="0" width="1600" height="12" rx="0" fill="#173447"/>
+<rect x="80" y="57" width="14" height="34" rx="0" fill="#106D65"/>
+<text x="116" y="85" text-anchor="start" font-size="30" fill="#106D65" font-weight="600">人类简史    /    05    从苹果换鞋到跨境结算</text>
+<text x="1520" y="85" text-anchor="end" font-size="30" fill="#516975" font-weight="600">图  05  ·  01</text>
+<text x="80" y="176" text-anchor="start" font-size="57" fill="#173447" font-weight="700">货物越多，共同单位能省去多少次报价？</text>
+<path d="M80 215 H1520" fill="none" stroke="#BCCBC6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 769 H1520" fill="none" stroke="#BCCBC6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="94" cy="829" r="12" fill="#A34026"/>
+<text x="128" y="841" text-anchor="start" font-size="34" fill="#173447" font-weight="500">只计算不重复的报价种类。商品的品质、路费与能否成交仍需另行判断。</text>
+<path d="M800 258 V730" fill="none" stroke="#BCCBC6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="275" text-anchor="middle" font-size="39" fill="#173447" font-weight="650">商品之间两两报价</text>
+<path d="M240 382 L440 335" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240 382 L640 382" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240 382 L640 560" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240 382 L440 607" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240 382 L240 560" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440 335 L640 382" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440 335 L640 560" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440 335 L440 607" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440 335 L240 560" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M640 382 L640 560" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M640 382 L440 607" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M640 382 L240 560" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M640 560 L440 607" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M640 560 L240 560" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440 607 L240 560" fill="none" stroke="#BB7358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="240" cy="382" r="38" fill="#173447"/>
+<text x="240" y="394" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="600">鞋</text>
+<circle cx="440" cy="335" r="38" fill="#173447"/>
+<text x="440" y="347" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="600">米</text>
+<circle cx="640" cy="382" r="38" fill="#173447"/>
+<text x="640" y="394" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="600">盐</text>
+<circle cx="640" cy="560" r="38" fill="#173447"/>
+<text x="640" y="572" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="600">布</text>
+<circle cx="440" cy="607" r="38" fill="#173447"/>
+<text x="440" y="619" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="600">茶</text>
+<circle cx="240" cy="560" r="38" fill="#173447"/>
+<text x="240" y="572" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="600">果</text>
+<text x="440" y="698" text-anchor="middle" font-size="37" fill="#A34026" font-weight="650">6 种商品  ·  15 组比价</text>
+<text x="440" y="744" text-anchor="middle" font-size="30" fill="#516975" font-weight="500">换成 100 种，需 4,950 组比价</text>
+<text x="1160" y="275" text-anchor="middle" font-size="39" fill="#173447" font-weight="650">用同一单位标价</text>
+<path d="M960 382 L1160 471" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1160 335 L1160 471" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1360 382 L1160 471" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1360 560 L1160 471" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1160 607 L1160 471" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M960 560 L1160 471" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1160" cy="471" r="58" fill="#106D65"/>
+<text x="1160" y="484" text-anchor="middle" font-size="40" fill="#ffffff" font-weight="700">钱</text>
+<circle cx="960" cy="382" r="38" fill="#173447"/>
+<text x="960" y="394" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="600">鞋</text>
+<circle cx="1160" cy="335" r="38" fill="#173447"/>
+<text x="1160" y="347" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="600">米</text>
+<circle cx="1360" cy="382" r="38" fill="#173447"/>
+<text x="1360" y="394" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="600">盐</text>
+<circle cx="1360" cy="560" r="38" fill="#173447"/>
+<text x="1360" y="572" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="600">布</text>
+<circle cx="1160" cy="607" r="38" fill="#173447"/>
+<text x="1160" y="619" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="600">茶</text>
+<circle cx="960" cy="560" r="38" fill="#173447"/>
+<text x="960" y="572" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="600">果</text>
+<text x="1160" y="698" text-anchor="middle" font-size="37" fill="#106D65" font-weight="650">6 种商品  ·  6 个标价</text>
+<text x="1160" y="744" text-anchor="middle" font-size="30" fill="#516975" font-weight="500">换成 100 种，需 100 个标价</text>
+</g>
+</svg>

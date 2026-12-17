@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+<title id="title">低效的机器，为什么先在矿井里站住脚？</title><desc id="desc">井口的条件给了机器改进的时间。效率提高以后，纺织、运输、农场也能使用新动力。</desc>
+<defs><marker id="arrow" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 L13 7 L1 13 Z" fill="#106D65"/></marker></defs>
+<g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#FAF8F0"/>
+<rect x="0" y="0" width="1600" height="12" rx="0" fill="#173447"/>
+<rect x="80" y="57" width="14" height="34" rx="0" fill="#106D65"/>
+<text x="116" y="85" text-anchor="start" font-size="30" fill="#106D65" font-weight="600">人类简史    /    10    从煤矿抽水到个人独立</text>
+<text x="1520" y="85" text-anchor="end" font-size="30" fill="#516975" font-weight="600">图  10  ·  01</text>
+<text x="80" y="176" text-anchor="start" font-size="57" fill="#173447" font-weight="700">低效的机器，为什么先在矿井里站住脚？</text>
+<path d="M80 215 H1520" fill="none" stroke="#BCCBC6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 769 H1520" fill="none" stroke="#BCCBC6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="94" cy="829" r="12" fill="#A34026"/>
+<text x="128" y="841" text-anchor="start" font-size="34" fill="#173447" font-weight="500">井口的条件给了机器改进的时间。效率提高以后，纺织、运输、农场也能使用新动力。</text>
+<path d="M640 347 H958" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1240 452 V538" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M960 642 H642" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M360 538 V452" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="100" y="263" width="520" height="168" rx="24" fill="#ffffff"/>
+<circle cx="155" cy="347" r="29" fill="#106D65"/>
+<text x="155" y="358" text-anchor="middle" font-size="31" fill="#ffffff" font-weight="700">1</text>
+<text x="390" y="339" text-anchor="middle" font-size="39" fill="#173447" font-weight="650">煤多且就近可得</text>
+<text x="390" y="397" text-anchor="middle" font-size="33" fill="#516975" font-weight="500">能接受较高的燃料消耗</text>
+<rect x="980" y="263" width="520" height="168" rx="24" fill="#E0EFE8"/>
+<circle cx="1035" cy="347" r="29" fill="#106D65"/>
+<text x="1035" y="358" text-anchor="middle" font-size="31" fill="#ffffff" font-weight="700">2</text>
+<text x="1270" y="339" text-anchor="middle" font-size="39" fill="#173447" font-weight="650">蒸汽机带动水泵</text>
+<text x="1270" y="397" text-anchor="middle" font-size="33" fill="#516975" font-weight="500">持续排出矿井积水</text>
+<rect x="980" y="558" width="520" height="168" rx="24" fill="#ffffff"/>
+<circle cx="1035" cy="642" r="29" fill="#106D65"/>
+<text x="1035" y="653" text-anchor="middle" font-size="31" fill="#ffffff" font-weight="700">3</text>
+<text x="1270" y="634" text-anchor="middle" font-size="39" fill="#173447" font-weight="650">更深的煤层可开采</text>
+<text x="1270" y="692" text-anchor="middle" font-size="33" fill="#516975" font-weight="500">扩大可用的燃料来源</text>
+<rect x="100" y="558" width="520" height="168" rx="24" fill="#E0EFE8"/>
+<circle cx="155" cy="642" r="29" fill="#106D65"/>
+<text x="155" y="653" text-anchor="middle" font-size="31" fill="#ffffff" font-weight="700">4</text>
+<text x="390" y="634" text-anchor="middle" font-size="39" fill="#173447" font-weight="650">开采支持继续抽水</text>
+<text x="390" y="692" text-anchor="middle" font-size="33" fill="#516975" font-weight="500">也值得再改进效率</text>
+<rect x="572" y="439" width="456" height="112" rx="72" fill="#F7E6D9"/>
+<text x="800" y="484" text-anchor="middle" font-size="38" fill="#A34026" font-weight="700">矿井的特殊条件</text>
+<text x="800" y="530" text-anchor="middle" font-size="33" fill="#A34026" font-weight="500">燃料就在机器旁</text>
+</g>
+</svg>

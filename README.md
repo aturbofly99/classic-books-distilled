@@ -47,6 +47,7 @@
 | [《富爸爸：房地产投资指南》](books/finance/rich-dad-real-estate-guide/) | 罗伯特·清崎主编 | 房地产分析、融资、运营、开发增值与风险控制 | 12 篇已完成 |
 | [《哈佛极简经济学》](books/finance/harvard-minimalist-economics/) | 斯凯恩 | 稀缺、价格、企业、博弈、宏观经济与国际贸易 | 8 篇已完成 |
 | [《经济学的思维方式（第13版）》](books/finance/economic-way-of-thinking/) | 保罗·海恩、彼得·勃特克、大卫·普雷契特科 | 社会协作、价格信号、企业家、制度、货币与增长 | 8 篇，全文复核完成 |
+| [《经济学通识课》](books/finance/a-little-history-of-economics/) | 尼尔·基什特尼 | 经济思想史、市场与国家、增长、危机、分配 | 8 篇已完成 |
 | [《周期、估值与人性》](books/finance/cycle-valuation-human-nature/) | 凌鹏 | A 股史、投资周期、估值、市场风格与行为 | 5 篇已完成 |
 | [《长期的力量》](books/finance/the-power-of-long-term/) | 梁宇峰 | 投资体系、基本面研究、估值、行为偏差 | 5 篇已完成 |
 | [《十年轮回》](books/finance/ten-year-cycle-financial-crises/) | 沈联涛 | 亚洲金融危机、全球资本流动、银行、监管与治理 | 15 篇已完成 |
@@ -68,6 +69,9 @@
 | [《楚汉双雄》](books/history/chu-han-rivals/) | 渤海小吏 | 秦亡、楚汉战争、后勤、联盟政治与组织能力 | 9 篇已完成 |
 | [《饥饿的盛世：乾隆时代的得与失》](books/history/hungry-prosperity/) | 张宏杰 | 乾隆朝的增长、集权、边疆战争、文字狱、腐败与外交 | 9 篇已完成 |
 | [《先秦诸子（2024）》](books/history/pre-qin-thinkers/) | 易中天 | 礼乐秩序、儒墨道法、个人边界、人性与制度约束 | 8 篇已完成 |
+| [《跌荡一百年：中国企业1870—1977》](books/history/chinese-enterprise-1870-1977/) | 吴晓波 | 近代企业、官商关系、国家主义、计划体系与企业家命运 | 10 篇已完成 |
+| [《翦商：殷周之变与华夏新生》](books/history/jianshang/) | 李硕 | 人祭、商周革命、天命、分封与华夏共同体 | 11 篇已完成 |
+| [《人类简史：从动物到上帝》](books/history/sapiens/) | 尤瓦尔·赫拉利 | 认知革命、农业与分工、帝国与科学、个体幸福 | 12 篇已完成 |
 
 ### [社会科学](books/social-sciences/)
 
@@ -89,6 +93,7 @@
 | [《认知觉醒》](books/personal-growth/cognitive-awakening/) | 周岭 | 元认知、学习力、行动力、情绪管理 | 8 篇已完成 |
 | [《内在动机》](books/personal-growth/inner-motivation/) | 爱德华·L. 德西、理查德·弗拉斯特 | 内在动机、自主、胜任、联结与自我接纳 | 7 篇已完成 |
 | [《关键对话：如何高效能沟通（原书第2版）》](books/personal-growth/crucial-conversations-2/) | 科里·帕特森等 | 关键对话、安全感、情绪解释、倾听与行动 | 6 篇已完成 |
+| [《依恋与12种亲子关系力》](books/personal-growth/attachment-parent-child-skills/) | 张琳琳 | 依恋、亲子关系、接纳、边界、情绪与自主 | 7 篇已完成 |
 | [《塔勒布智慧箴言录》](books/personal-growth/bed-of-procrustes/) | 纳西姆·尼古拉斯·塔勒布 | 认识论谦逊、减法知识、随机性、脆弱性与自由 | 6 篇已完成 |
 | [《世界是我们的课堂》](books/personal-growth/world-is-our-classroom/) | 张华 | 全人教育、真实学习、主体性、品格与幸福 | 7 篇已完成 |
 | [《阅人无数》](books/personal-growth/rapport-four-ways/) | 劳伦斯·艾莉森、艾米丽·艾莉森 | 困难沟通、亲和关系、冲突与合作 | 8 篇已完成 |

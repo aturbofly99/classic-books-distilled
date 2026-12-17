@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+<title id="title">很少捕猎，也可能改变整个种群</title><desc id="desc">假设幼兽补充刚好抵消原有死亡。各地实际原因与时间仍需分别查证。</desc>
+<defs><marker id="arrow" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 L13 7 L1 13 Z" fill="#106D65"/></marker></defs>
+<g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#FAF8F0"/>
+<rect x="0" y="0" width="1600" height="12" rx="0" fill="#173447"/>
+<rect x="80" y="57" width="14" height="34" rx="0" fill="#106D65"/>
+<text x="116" y="85" text-anchor="start" font-size="30" fill="#106D65" font-weight="600">人类简史    /    02    从合葬墓到巨兽消失</text>
+<text x="1520" y="85" text-anchor="end" font-size="30" fill="#516975" font-weight="600">图  02  ·  02</text>
+<text x="80" y="176" text-anchor="start" font-size="57" fill="#173447" font-weight="700">很少捕猎，也可能改变整个种群</text>
+<path d="M80 215 H1520" fill="none" stroke="#BCCBC6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 769 H1520" fill="none" stroke="#BCCBC6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="94" cy="829" r="12" fill="#A34026"/>
+<text x="128" y="841" text-anchor="start" font-size="34" fill="#173447" font-weight="500">假设幼兽补充刚好抵消原有死亡。各地实际原因与时间仍需分别查证。</text>
+<path d="M385 490 H426 M426 322 V658 M1174 322 V658" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1174 490 H1214" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="80" y="390" width="305" height="200" rx="25" fill="#173447"/>
+<rect x="1220" y="390" width="300" height="200" rx="25" fill="#F7E6D9"/>
+<text x="232" y="475" text-anchor="middle" font-size="38" fill="#ffffff" font-weight="650">繁殖慢的种群</text>
+<text x="232" y="539" text-anchor="middle" font-size="32" fill="#DCEDEB" font-weight="500">幼兽长大要很久</text>
+<text x="1370" y="475" text-anchor="middle" font-size="38" fill="#A34026" font-weight="650">几代以后</text>
+<text x="1370" y="539" text-anchor="middle" font-size="32" fill="#A34026" font-weight="500">补充赶不上损失</text>
+<path d="M426 322 H470" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1124 322 H1174" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="476" y="251" width="648" height="142" rx="16" fill="#ffffff"/>
+<rect x="476" y="251" width="268" height="142" rx="16" fill="#E0EFE8"/>
+<text x="610" y="334" text-anchor="middle" font-size="36" fill="#106D65" font-weight="650">人类迁入</text>
+<text x="934" y="312" text-anchor="middle" font-size="34" fill="#173447" font-weight="600">额外的捕猎</text>
+<text x="934" y="365" text-anchor="middle" font-size="31" fill="#516975" font-weight="500">成年个体减少</text>
+<path d="M426 490 H470" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1124 490 H1174" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="476" y="419" width="648" height="142" rx="16" fill="#ffffff"/>
+<rect x="476" y="419" width="268" height="142" rx="16" fill="#E0EFE8"/>
+<text x="610" y="502" text-anchor="middle" font-size="36" fill="#106D65" font-weight="650">用火改变植被</text>
+<text x="934" y="480" text-anchor="middle" font-size="34" fill="#173447" font-weight="600">食物与藏身处变化</text>
+<text x="934" y="533" text-anchor="middle" font-size="31" fill="#516975" font-weight="500">幼兽更难长大</text>
+<path d="M426 658 H470" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1124 658 H1174" fill="none" stroke="#106D65" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="476" y="587" width="648" height="142" rx="16" fill="#ffffff"/>
+<rect x="476" y="587" width="268" height="142" rx="16" fill="#E0EFE8"/>
+<text x="610" y="670" text-anchor="middle" font-size="36" fill="#106D65" font-weight="650">气候波动</text>
+<text x="934" y="648" text-anchor="middle" font-size="34" fill="#173447" font-weight="600">水源与草场改变</text>
+<text x="934" y="701" text-anchor="middle" font-size="31" fill="#516975" font-weight="500">恢复更加困难</text>
+</g>
+</svg>

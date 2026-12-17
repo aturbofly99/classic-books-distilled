@@ -17,6 +17,7 @@
 | [《富爸爸：房地产投资指南》](rich-dad-real-estate-guide/) | 房地产分析、融资、运营、开发增值与风险控制 | 12 篇已完成 |
 | [《哈佛极简经济学》](harvard-minimalist-economics/) | 稀缺、价格、企业、博弈与宏观经济 | 8 篇已完成 |
 | [《经济学的思维方式（第13版）》](economic-way-of-thinking/) | 社会协作、价格信号、企业家、制度、货币与增长 | 8 篇，全文复核完成 |
+| [《经济学通识课》](a-little-history-of-economics/) | 经济思想史、市场与国家、增长、危机、分配 | 8 篇已完成 |
 | [《周期、估值与人性》](cycle-valuation-human-nature/) | A 股史、周期、估值与市场行为 | 5 篇已完成 |
 | [《长期的力量》](the-power-of-long-term/) | 投资体系、基本面研究与行为偏差 | 5 篇已完成 |
 | [《十年轮回》](ten-year-cycle-financial-crises/) | 亚洲金融危机、全球资本流动、银行、监管与治理 | 15 篇已完成 |
