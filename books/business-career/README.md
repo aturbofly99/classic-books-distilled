@@ -5,7 +5,7 @@
 | 书籍 | 核心主题 | 状态 |
 |---|---|---|
 | [《不拘一格》](no-rules-rules/) | 人才密度、坦诚反馈、自由与责任、组织创新 | 8 篇已完成 |
-| [《步步争先》](how-to-win-in-a-winner-take-all-world/) | 复合能力、数据思维与职业选择 | 5 篇已完成 |
+| [《步步争先》](how-to-win-in-a-winner-take-all-world/) | 复合能力、数据思维与职业选择 | 5 篇专题整理；待全文核订 |
 | [《个人品牌打造》](personal-brand-building/) | 定位、产品、流量、营销与交付 | 7 篇已完成 |
 | [《做难而正确的事》](fall-in-love-with-the-problem-not-the-solution/) | 问题验证、产品市场契合、增长、团队与退出 | 7 篇已完成 |
 | [《低风险创业》](low-risk-entrepreneurship/) | 需求洞察、MVP、反脆弱、团队、口碑与指数增长 | 7 篇已完成 |

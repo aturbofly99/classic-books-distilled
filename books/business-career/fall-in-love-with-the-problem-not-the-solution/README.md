@@ -1,5 +1,7 @@
 # 《做难而正确的事》精读系列
 
+[全书总览草稿（待原书复核）](00-全书总览.md)
+
 - **原书**：《做难而正确的事》
 - **英文名**：*Fall in Love with the Problem, Not the Solution*
 - **作者**：尤里·莱文（Uri Levine）
